@@ -24,6 +24,16 @@ A covenant summary is a few hours of careful reading per deal. AI can draft one 
 | 6. Route | Verified and high-confidence answers go to the tear sheet; the rest go to review | `src/verify.mjs` |
 | 7. Grade | Answers are scored against the answer key, with the reviewer blind to which model wrote each one | `eval/` |
 
+```mermaid
+flowchart LR
+  A[EDGAR agreement] --> B[Parse: sections + definitions]
+  B --> C[7 context packs]
+  C --> D[Model: value, section, quote, confidence]
+  D --> E{Quote verified in cited section<br/>and high confidence?}
+  E -- yes --> F[Tear sheet]
+  E -- no --> G[Analyst review] --> F
+```
+
 Defined terms are where credit agreements hide their meaning. A covenant that says "Consolidated EBITDA" depends on a definition that can run 15,000 characters, so each pack carries the definitions its fields depend on. Packs also keep inputs short and focused: long-context studies such as *Lost in the Middle* (Liu et al., 2023) found that models use information in the middle of long inputs less reliably.
 
 ## Fields
@@ -49,7 +59,17 @@ npm run parse && node src/cli.mjs packs                            # sections, d
 npm test
 node src/run.mjs --model anthropic --dry-run                       # token and cost estimate, no API calls
 LLM_API_KEY=... node src/run.mjs --model anthropic                 # real run (set model_id in config/models.json)
+python eval/tearsheet.py --model anthropic --agreement sinclair_2025  # Excel tear sheet with citations and review flags
+python eval/grade.py sheet --key answer_keys/<key>.xlsx           # blind grading sheet
+python eval/grade.py score --key answer_keys/<key>.xlsx           # scorecard
 ```
+
+## Docs
+
+- [Evaluation methodology](docs/methodology.md): answer key, blind grading, metrics, limitations
+- [Analyst SOP](docs/sop.md): running the agent and working the review queue
+- [Governance](docs/governance.md): data handling, review rules, audit trail, change control
+- [Running it in Cassidy](cassidy/port-plan.md): the same pipeline as a Cassidy Workflow
 
 ## Layout
 
