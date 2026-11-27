@@ -1,0 +1,54 @@
+// Run with: npm test   (needs the agreements in data/raw; run `npm run fetch` first)
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import { flatten, parseAgreement, parseToc } from '../src/agreement.mjs';
+import { citedSectionLabel, normalizeForMatch, route, verifyQuote } from '../src/verify.mjs';
+
+const raw = (slug) => `data/raw/${slug}.htm`;
+const have = ['sinclair_2025', 'ranpak_2024', 'artivion_2024'].every((s) => existsSync(raw(s)));
+
+test('section labels normalize the way citations are written', () => {
+  assert.equal(citedSectionLabel('Section 6.10(a)(ii)'), '6.10');
+  assert.equal(citedSectionLabel('1.01 "Consolidated EBITDA"'), '1.1');
+  assert.equal(citedSectionLabel('none'), null);
+});
+
+test('quote matching ignores curly quotes, dashes and spacing', () => {
+  assert.equal(normalizeForMatch('the “Floor”  —  0.00%'), normalizeForMatch('the "Floor" - 0.00%'));
+});
+
+test('table of contents entries are read with their titles', () => {
+  const toc = parseToc('SECTION 6.12 Covenant Suspension SECTION 6.13 Priming Financing/Liability Management Transactions ARTICLE VII');
+  assert.equal(toc.get('6.13').title, 'Priming Financing/Liability Management Transactions');
+});
+
+test('flatten keeps line starts aligned with the joined text', () => {
+  const f = flatten(['SECTION 1.01 Defined Terms.', 'Body']);
+  assert.equal(f.text.slice(f.lineStarts[1]), 'Body');
+});
+
+test('routing sends only verified, high-confidence answers straight through', () => {
+  assert.equal(route({ found: true, confidence: 'high' }, { status: 'verified' }), 'auto');
+  assert.equal(route({ found: true, confidence: 'medium' }, { status: 'verified' }), 'review');
+  assert.equal(route({ found: false, confidence: 'high' }, { status: 'no_answer' }), 'review');
+});
+
+test('parses all three agreements into numbered sections and definitions', { skip: !have }, () => {
+  const expect = {
+    sinclair_2025: { minSections: 110, minDefs: 450, mustHave: ['6.10', '6.13', '2.20', '9.2'] },
+    ranpak_2024: { minSections: 110, minDefs: 450, mustHave: ['6.15', '2.22', '6.4', '9.2'] },
+    artivion_2024: { minSections: 140, minDefs: 300, mustHave: ['6.7', '2.24', '2.14', '10.5'] },
+  };
+  for (const [slug, e] of Object.entries(expect)) {
+    const doc = parseAgreement(readFileSync(raw(slug), 'utf8'));
+    assert.ok(doc.sections.length >= e.minSections, `${slug}: ${doc.sections.length} sections`);
+    assert.ok(doc.definitions.length >= e.minDefs, `${slug}: ${doc.definitions.length} definitions`);
+    const labels = new Set(doc.sections.map((s) => s.label));
+    for (const l of e.mustHave) assert.ok(labels.has(l), `${slug}: missing section ${l}`);
+    // Every quote taken from a section verifies against that section.
+    const s = doc.sections.find((x) => x.label === e.mustHave[0]);
+    const quote = s.text.slice(40, 160);
+    assert.equal(verifyQuote(doc, { found: true, section: s.label, quote }).status, 'verified');
+  }
+});

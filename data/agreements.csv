@@ -1,0 +1,4 @@
+id,slug,company,document,dated,agent,structure,edgar_url
+1,sinclair_2025,"Sinclair Television Group, Inc.",Credit Agreement,2025-02-12,"JPMorgan Chase Bank, N.A.","Broadly syndicated; multi-lien structure after the 2025 liability-management transaction",https://www.sec.gov/Archives/edgar/data/912752/000119312525025610/d933368dex101.htm
+2,ranpak_2024,Ranpak Corp.,First Lien Credit Agreement,2024-12-19,,"Sponsor-style syndicated term loan and revolver; U.S. and Dutch borrowers",https://www.sec.gov/Archives/edgar/data/1712463/000095010324018007/dp222355_ex1001.htm
+3,artivion_2024,"Artivion, Inc.",Credit and Guaranty Agreement,2024-01-18,Ares Capital Corporation,Private credit (direct lending); term loan with delayed draw and revolver,https://www.sec.gov/Archives/edgar/data/784199/000095015724000061/ex10-1.htm

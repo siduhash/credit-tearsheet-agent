@@ -1,0 +1,562 @@
+[
+  {
+    "group": "A",
+    "name": "Parties & facilities",
+    "fields": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5"
+    ],
+    "chars": 31453,
+    "est_tokens": 7863,
+    "excerpts": [
+      {
+        "ref": "Title page and preamble",
+        "chars": 6503,
+        "truncated": false
+      },
+      {
+        "ref": "Section 1.2 (Classification of Loans and Borrowings)",
+        "chars": 475,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.1 (Commitments)",
+        "chars": 1417,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.2 (Loans and Borrowings)",
+        "chars": 3116,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.8 (Termination and Reduction of Commitments)",
+        "chars": 2178,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.10 (Amortization of Term Loans)",
+        "chars": 2607,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Applicable Borrower Indebtedness” (Section 1.1)",
+        "chars": 89,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Borrower” (Section 1.1)",
+        "chars": 59,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Borrower Materials” (Section 1.1)",
+        "chars": 63,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Borrower Offer of Specified Discount Prepayment” (Section 1.1)",
+        "chars": 193,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Borrower Solicitation of Discount Range Prepayment Offers” (Section 1.1)",
+        "chars": 282,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Borrower Solicitation of Discounted Prepayment Offers” (Section 1.1)",
+        "chars": 263,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Purchasing Borrower Party” (Section 1.1)",
+        "chars": 69,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Successor Borrower” (Section 1.1)",
+        "chars": 78,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Designated Parent Contribution” (Section 1.1)",
+        "chars": 168,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Parent” (Section 1.1)",
+        "chars": 70,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Parent Entity” (Section 1.1)",
+        "chars": 470,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Permitted Parent” (Section 1.1)",
+        "chars": 371,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Administrative Agent” (Section 1.1)",
+        "chars": 84,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Discounted Prepayment Effective Date” (Section 1.1)",
+        "chars": 463,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Effective Date” (Section 1.1)",
+        "chars": 41,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Additional/Replacement Revolving Commitment” (Section 1.1)",
+        "chars": 103,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Applicable Revolving Commitment Fee Rate” (Section 1.1)",
+        "chars": 3909,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Incremental Revolving Commitment Increase” (Section 1.1)",
+        "chars": 101,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Other Revolving Commitments” (Section 1.1)",
+        "chars": 206,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Revolving Commitment” (Section 1.1)",
+        "chars": 1025,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Other Term Commitments” (Section 1.1)",
+        "chars": 158,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term Commitments” (Section 1.1)",
+        "chars": 87,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Discounted Term Loan Prepayment” (Section 1.1)",
+        "chars": 98,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Existing Term Loans” (Section 1.1)",
+        "chars": 236,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Incremental Term Loans” (Section 1.1)",
+        "chars": 3676,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Other Term Loans” (Section 1.1)",
+        "chars": 131,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Required Term Loan Lenders” (Section 1.1)",
+        "chars": 530,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term Loans” (Section 1.1)",
+        "chars": 116,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Third Lien Term Loans” (Section 1.1)",
+        "chars": 197,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Latest Maturity Date” (Section 1.1)",
+        "chars": 340,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Latest Second Out Maturity Date” (Section 1.1)",
+        "chars": 252,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Revolving Maturity Date” (Section 1.1)",
+        "chars": 1121,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term B-6 Loan Maturity Date” (Section 1.1)",
+        "chars": 54,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term B-7 Loan Maturity Date” (Section 1.1)",
+        "chars": 54,
+        "truncated": false
+      }
+    ],
+    "omitted": []
+  },
+  {
+    "group": "B",
+    "name": "Pricing & repayment",
+    "fields": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ],
+    "chars": 71617,
+    "est_tokens": 17904,
+    "excerpts": [
+      {
+        "ref": "Section 1.8 (Interest Rates; Benchmark Notification)",
+        "chars": 2166,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.7 (Interest Elections)",
+        "chars": 3172,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.9 (Repayment of Loans; Evidence of Debt)",
+        "chars": 2720,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.10 (Amortization of Term Loans)",
+        "chars": 2607,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.11 (Prepayment of Loans)",
+        "chars": 37734,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.12 (Fees)",
+        "chars": 4386,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.13 (Interest)",
+        "chars": 3182,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.14 (Alternate Rate of Interest)",
+        "chars": 7525,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Applicable Rate” (Section 1.1)",
+        "chars": 473,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Adjusted Term SOFR Rate” (Section 1.1)",
+        "chars": 1676,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “CME Term SOFR Administrator” (Section 1.1)",
+        "chars": 195,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term SOFR Determination Day” (Section 1.1)",
+        "chars": 112,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term SOFR Rate” (Section 1.1)",
+        "chars": 397,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term SOFR Reference Rate” (Section 1.1)",
+        "chars": 997,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Floor” (Section 1.1)",
+        "chars": 366,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Applicable Revolving Commitment Fee Rate” (Section 1.1)",
+        "chars": 3909,
+        "truncated": false
+      }
+    ],
+    "omitted": []
+  },
+  {
+    "group": "C",
+    "name": "Financial covenant",
+    "fields": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "chars": 7231,
+    "est_tokens": 1808,
+    "excerpts": [
+      {
+        "ref": "Section 6.10 (Financial Covenant)",
+        "chars": 666,
+        "truncated": false
+      },
+      {
+        "ref": "Section 7.2 (Right to Cure)",
+        "chars": 3496,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “First Lien Leverage Ratio” (Section 1.1)",
+        "chars": 422,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “First Out First Lien Leverage Ratio” (Section 1.1)",
+        "chars": 932,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Total Leverage Ratio” (Section 1.1)",
+        "chars": 402,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Interest Coverage Ratio” (Section 1.1)",
+        "chars": 418,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Test Period” (Section 1.1)",
+        "chars": 839,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Cure Amount” (Section 1.1)",
+        "chars": 56,
+        "truncated": false
+      }
+    ],
+    "omitted": []
+  },
+  {
+    "group": "D",
+    "name": "EBITDA definition",
+    "fields": [
+      "D1",
+      "D2"
+    ],
+    "chars": 15002,
+    "est_tokens": 3751,
+    "excerpts": [
+      {
+        "ref": "Definition of “Consolidated EBITDA” (Section 1.1)",
+        "chars": 13573,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Acquired EBITDA” (Section 1.1)",
+        "chars": 455,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Cumulative EBITDA” (Section 1.1)",
+        "chars": 297,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Disposed EBITDA” (Section 1.1)",
+        "chars": 677,
+        "truncated": false
+      }
+    ],
+    "omitted": []
+  },
+  {
+    "group": "E",
+    "name": "Debt capacity",
+    "fields": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "chars": 75019,
+    "est_tokens": 18755,
+    "excerpts": [
+      {
+        "ref": "Section 2.20 (Incremental Credit Extension)",
+        "chars": 12052,
+        "truncated": false
+      },
+      {
+        "ref": "Section 3.15 (Senior Indebtedness)",
+        "chars": 227,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.1 (Indebtedness; Certain Equity Securities)",
+        "chars": 32548,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.8 (Restricted Payments; Certain Payments of Indebtedness)",
+        "chars": 25784,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Incremental Cap” (Section 1.1)",
+        "chars": 4315,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Incremental Equivalent Debt” (Section 1.1)",
+        "chars": 93,
+        "truncated": false
+      }
+    ],
+    "omitted": []
+  },
+  {
+    "group": "F",
+    "name": "Restricted payments & sweeps",
+    "fields": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "chars": 78227,
+    "est_tokens": 19557,
+    "excerpts": [
+      {
+        "ref": "Section 2.11 (Prepayment of Loans)",
+        "chars": 37734,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.8 (Restricted Payments; Certain Payments of Indebtedness)",
+        "chars": 25784,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Available Amount” (Section 1.1)",
+        "chars": 1644,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Excess Cash Flow” (Section 1.1)",
+        "chars": 9017,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “ECF Percentage” (Section 1.1)",
+        "chars": 688,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Net Proceeds” (Section 1.1)",
+        "chars": 3360,
+        "truncated": false
+      }
+    ],
+    "omitted": []
+  },
+  {
+    "group": "G",
+    "name": "Liability-management protections (stretch)",
+    "fields": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "chars": 58268,
+    "est_tokens": 14567,
+    "excerpts": [
+      {
+        "ref": "Section 2.18 (Payments Generally; Pro Rata Treatment; Sharing of Setoffs)",
+        "chars": 8765,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.21 (Refinancing Amendments)",
+        "chars": 4315,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.4 (Investments, Loans, Advances, Guarantees and Acquisitions)",
+        "chars": 13573,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.13 (Priming Financing/Liability Management Transactions)",
+        "chars": 1246,
+        "truncated": false
+      },
+      {
+        "ref": "Section 9.2 (Waivers; Amendments)",
+        "chars": 20305,
+        "truncated": false
+      },
+      {
+        "ref": "Section 9.14 (Release of Liens and Guarantees)",
+        "chars": 5244,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Material Intellectual Property” (Section 1.1)",
+        "chars": 243,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Converted Unrestricted Subsidiary” (Section 1.1)",
+        "chars": 126,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Unrestricted Subsidiary” (Section 1.1)",
+        "chars": 251,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Excluded Subsidiary” (Section 1.1)",
+        "chars": 2304,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Priming Financing/Liability Management Transaction” (Section 1.1)",
+        "chars": 1896,
+        "truncated": false
+      }
+    ],
+    "omitted": []
+  }
+]
