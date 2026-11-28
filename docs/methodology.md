@@ -4,9 +4,9 @@ The question is not "can a model read a credit agreement fast" but "which of its
 
 ## Ground truth
 
-- **Answer key built by hand.** For the first agreement (Sinclair), the analyst fills the 28-field key from the agreement alone, with no AI tools, logging each working session in the template's Timer tab. That time is the manual baseline.
-- **Format.** For each field: whether the term exists (Y/N), the value as it would appear on a tear sheet, and the section. "Not in this agreement" is a real answer and is graded like a value.
-- **Agreements 2 and 3 (Ranpak, Artivion)** are graded by adjudication instead of a pre-built key: the grader checks each answer against the agreement, starting from the quoted clause and cited section. This is faster but can anchor the grader on the models' answers and can miss an error every model shares, so their results are reported separately from the blind-keyed agreement.
+- **Answer keys built by hand.** For all three agreements, the analyst filled the 28-field key from the agreement alone, with no AI tools. The keys were finished before any model was run, so no model output could influence them.
+- **Manual baseline.** The three keys took about 4–8 hours in total. That figure is the analyst's estimate after the fact, not a session log.
+- **Format.** For each field: whether the term exists (Y/N), the value as it would appear on a tear sheet, the section(s), and notes on judgment calls. "Not in this agreement" is a real answer and is graded like a value.
 
 ## Grading
 
@@ -37,6 +37,7 @@ The question is not "can a model read a credit agreement fast" but "which of its
 ## Limitations
 
 - Three agreements and 28 fields per model is a small sample, so differences of a few points between models are noise.
-- One grader. Ambiguous fields (scope of a covenant, MFN exceptions) can reasonably be read more than one way; notes in the grading sheet record those calls.
+- One grader, who also wrote the keys. Ambiguous fields (scope of a covenant, MFN exceptions) can reasonably be read more than one way; notes in the key and the grading sheet record those calls, and any key corrections are logged as Key error with the reason.
+- The manual time is an estimate, not a log.
 - Context packs choose sections by title and definitions by name. A term buried in an unexpected section can be left out of a pack, and the model is told when an excerpt was truncated or omitted.
 - Results hold for the model versions and date recorded in each run file, at temperature 0. They should be re-run when a model changes.

@@ -66,11 +66,12 @@ def load_key(path, agreements):
                 "notes": str(ws.cell(r, 10).value or "").strip(),
             }
         keys[a["slug"]] = rows if any(v["present"] for v in rows.values()) else None
-        tm = wb["Timer"]
         total = 0.0
-        for r in range(3, tm.max_row + 1):
-            if tm.cell(r, 1).value == tab_name(a) and tm.cell(r, 3).value and tm.cell(r, 4).value:
-                total += (tm.cell(r, 4).value - tm.cell(r, 3).value).total_seconds() / 60
+        if "Timer" in wb.sheetnames:
+            tm = wb["Timer"]
+            for r in range(3, tm.max_row + 1):
+                if tm.cell(r, 1).value == tab_name(a) and tm.cell(r, 3).value and tm.cell(r, 4).value:
+                    total += (tm.cell(r, 4).value - tm.cell(r, 3).value).total_seconds() / 60
         minutes[a["slug"]] = round(total) if total else None
     return keys, minutes
 
@@ -106,6 +107,11 @@ def run_stats(model, slug):
 def section_label(text):
     m = re.search(r"(\d{1,2})\.(\d{1,3})", text or "")
     return f"{int(m.group(1))}.{int(m.group(2))}" if m else None
+
+
+def section_labels(text):
+    """All section labels in a cell such as '6.10; 7.01(d)' -> {'6.10', '7.1'}."""
+    return {f"{int(a)}.{int(b)}" for a, b in re.findall(r"(\d{1,2})\.(\d{1,3})", text or "")}
 
 
 def numbers(text):
@@ -265,7 +271,7 @@ def cmd_score(key_path):
         core = [i for i in scored if not i["stretch"]]
         found = [i for i in items if i["ans"].get("found")]
         auto = [i for i in scored if i["ans"].get("route") == "auto"]
-        keyed = [i for i in found if i["key"] and i["key"]["present"] == "Y" and section_label(i["key"]["section"])]
+        keyed = [i for i in found if i["key"] and i["key"]["present"] == "Y" and section_labels(i["key"]["section"])]
 
         def acc(xs, strict=False):
             if not xs:
@@ -289,7 +295,7 @@ def cmd_score(key_path):
             "invented_values": len([i for i in scored if i["verdict"] == "Wrong" and i["ans"].get("found") and i["key"] and i["key"]["present"] == "N"]),
             "missed_values": len([i for i in scored if i["verdict"] == "Wrong" and not i["ans"].get("found")]),
             "quotes_verified_in_cited_section": round(len([i for i in found if i["ans"].get("check", {}).get("status") == "verified"]) / len(found), 3) if found else None,
-            "section_matches_key": round(len([i for i in keyed if section_label(i["ans"].get("section")) == section_label(i["key"]["section"])]) / len(keyed), 3) if keyed else None,
+            "section_matches_key": round(len([i for i in keyed if section_label(i["ans"].get("section")) in section_labels(i["key"]["section"])]) / len(keyed), 3) if keyed else None,
             "auto_accepted": len(auto),
             "auto_accepted_share": round(len(auto) / len(scored), 3) if scored else None,
             "auto_accepted_errors": len([i for i in auto if i["verdict"] != "Correct"]),

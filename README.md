@@ -2,7 +2,7 @@
 
 Turns a 200-page leveraged credit agreement into a one-page tear sheet in which every field carries its section number and the exact clause it came from. It then measures how often each model gets each field right against an answer key built by hand.
 
-> **Status (Nov 2026): in progress.** Parsing, context packs, quote verification and the run harness are built and tested on three agreements. The model comparison and results come next.
+> **Status (Nov 2026): in progress.** Parsing, context packs, quote verification, grading and the tear-sheet export are built and tested. Hand-built answer keys for all three agreements (84 fields) are complete. The model comparison and results come next.
 
 ## Why
 
@@ -10,7 +10,7 @@ A covenant summary is a few hours of careful reading per deal. AI can draft one 
 
 - **Every answer cites its source.** The model returns the section number and a verbatim quote, and code checks that the quote really appears in that section.
 - **Uncertain answers go to a person.** Only answers with a verified quote and high confidence go straight onto the tear sheet. Everything else, including every "not in this agreement", is sent for review.
-- **It is measured, not demoed.** Each model is graded field by field against a hand-built answer key, and the manual time is logged as the baseline.
+- **It is measured, not demoed.** Each model is graded field by field against answer keys built by hand before any model ran. The manual baseline is about 4–8 hours for the three agreements (estimated).
 
 ## How it works
 
