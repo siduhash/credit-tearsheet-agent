@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:55:25.459Z",
+  "attempts": [
+    {
+      "ms": 44522,
+      "usage": {
+        "prompt_tokens": 7835,
+        "completion_tokens": 3172,
+        "total_tokens": 11007,
+        "cost": 0.071085,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.071085,
+          "upstream_inference_prompt_cost": 0.023505,
+          "upstream_inference_completions_cost": 0.04758
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2522,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"A1\", \"found\": true, \"value\": \"Artivion, Inc.\", \"section\": \"Preamble\", \"quote\": \"This CREDIT AND GUARANTY AGREEMENT, dated as of January 18, 2024 (this “Agreement”), is entered into by and among ARTIVION, INC., a Delaware corporation (the “Borrower”)\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A2\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"high\", \"note\": \"No Holdings or parent guarantor is party to the agreement; only the Borrower and its Guarantor Subsidiaries are obligors. \\\"Parent\\\" in Section 1.1 is only a generic definition.\"}, {\"field_id\": \"A3\", \"found\": true, \"value\": \"Ares Capital Corporation\", \"section\": \"Preamble\", \"quote\": \"ARES CAPITAL CORPORATION, as administrative agent (together with its permitted successors in such capacity, the “Administrative Agent”)\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A4\", \"found\": true, \"value\": \"2024-01-18\", \"section\": \"Preamble\", \"quote\": \"This CREDIT AND GUARANTY AGREEMENT, dated as of January 18, 2024 (this “Agreement”)\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A5\", \"found\": true, \"value\": \"Initial Term Loans | term loan | $190mm | 2030-01-18; Delayed Draw Term Loans | delayed-draw term loan | $100mm | 2030-01-18; Revolving Credit Commitments | revolver | $60mm | 2030-01-18\", \"section\": \"Recitals; 1.1 \\\"Term Loan Maturity Date\\\", \\\"Revolving Credit Commitment Termination Date\\\"; 2.1; 2.2\", \"quote\": \"WHEREAS, the Lenders have agreed to extend certain credit facilities to the Borrower, in an aggregate principal amount of $350,000,000, consisting of (a) $190,000,000 in aggregate principal amount of Initial Term Loans, (b) $100,000,000 in aggregate principal amount of Delayed Draw Term Loan Commitments and (c) $60,000,000 in aggregate principal amount of Revolving Credit Commitments;\", \"confidence\": \"high\", \"note\": \"Delayed Draw Term Loan Commitments terminate on the earliest of July 2, 2025, termination under Section 2.13(c) or 8.2, or full draw (Section 2.1(b)). Upon borrowing, Delayed Draw Term Loans constitute Initial Term Loans maturing January 18, 2030.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Artivion, Inc.",
+        "section": "Preamble",
+        "quote": "This CREDIT AND GUARANTY AGREEMENT, dated as of January 18, 2024 (this “Agreement”), is entered into by and among ARTIVION, INC., a Delaware corporation (the “Borrower”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "high",
+        "note": "No Holdings or parent guarantor is party to the agreement; only the Borrower and its Guarantor Subsidiaries are obligors. \"Parent\" in Section 1.1 is only a generic definition."
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "Ares Capital Corporation",
+        "section": "Preamble",
+        "quote": "ARES CAPITAL CORPORATION, as administrative agent (together with its permitted successors in such capacity, the “Administrative Agent”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2024-01-18",
+        "section": "Preamble",
+        "quote": "This CREDIT AND GUARANTY AGREEMENT, dated as of January 18, 2024 (this “Agreement”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "Initial Term Loans | term loan | $190mm | 2030-01-18; Delayed Draw Term Loans | delayed-draw term loan | $100mm | 2030-01-18; Revolving Credit Commitments | revolver | $60mm | 2030-01-18",
+        "section": "Recitals; 1.1 \"Term Loan Maturity Date\", \"Revolving Credit Commitment Termination Date\"; 2.1; 2.2",
+        "quote": "WHEREAS, the Lenders have agreed to extend certain credit facilities to the Borrower, in an aggregate principal amount of $350,000,000, consisting of (a) $190,000,000 in aggregate principal amount of Initial Term Loans, (b) $100,000,000 in aggregate principal amount of Delayed Draw Term Loan Commitments and (c) $60,000,000 in aggregate principal amount of Revolving Credit Commitments;",
+        "confidence": "high",
+        "note": "Delayed Draw Term Loan Commitments terminate on the earliest of July 2, 2025, termination under Section 2.13(c) or 8.2, or full draw (Section 2.1(b)). Upon borrowing, Delayed Draw Term Loans constitute Initial Term Loans maturing January 18, 2030."
+      }
+    ]
+  }
+}

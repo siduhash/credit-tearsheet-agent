@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:56:51.616Z",
+  "attempts": [
+    {
+      "ms": 61135,
+      "usage": {
+        "prompt_tokens": 3856,
+        "completion_tokens": 4828,
+        "total_tokens": 8684,
+        "cost": 0.083988,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.083988,
+          "upstream_inference_prompt_cost": 0.011568,
+          "upstream_inference_completions_cost": 0.07242
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4446,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"D1\", \"found\": true, \"value\": \"20% of Consolidated Adjusted EBITDA (before giving effect to such add-backs; excludes Reg S-X amounts)\", \"section\": \"1.1 \\\"Consolidated Adjusted EBITDA\\\"\", \"quote\": \"subclauses (b)(xxi) and (b)(xxii) (other than amounts permitted in accordance with Regulation S-X as in effect prior to December 31, 2020), when aggregated with any adjustments pursuant to clause (b) of the definition of “Pro Forma”, will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause).\", \"confidence\": \"high\", \"note\": \"Cap aggregates run-rate cost savings/synergies under (b)(xxi), related undertaking costs under (b)(xxii), and Pro Forma Basis clause (b) adjustments, excluding Regulation S-X (pre-Dec 31, 2020) amounts.\"}, {\"field_id\": \"D2\", \"found\": true, \"value\": \"18 months (for actions to be taken; no separate realization window)\", \"section\": \"1.1 \\\"Consolidated Adjusted EBITDA\\\"\", \"quote\": \"(B) actions relating to any acquisition, disposition or operational change committed to be taken or expected to be taken no later than 18 months after such acquisition, disposition or operational change\", \"confidence\": \"medium\", \"note\": \"The 18-month period applies to when actions are committed or expected to be taken (after the relevant transaction/change, or after the Closing Date for Transactions and pre-Closing acquisitions); no separate deadline for realizing the savings is specified.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Consolidated Adjusted EBITDA (before giving effect to such add-backs; excludes Reg S-X amounts)",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+        "quote": "subclauses (b)(xxi) and (b)(xxii) (other than amounts permitted in accordance with Regulation S-X as in effect prior to December 31, 2020), when aggregated with any adjustments pursuant to clause (b) of the definition of “Pro Forma”, will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause).",
+        "confidence": "high",
+        "note": "Cap aggregates run-rate cost savings/synergies under (b)(xxi), related undertaking costs under (b)(xxii), and Pro Forma Basis clause (b) adjustments, excluding Regulation S-X (pre-Dec 31, 2020) amounts."
+      },
+      {
+        "field_id": "D2",
+        "found": true,
+        "value": "18 months (for actions to be taken; no separate realization window)",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+        "quote": "(B) actions relating to any acquisition, disposition or operational change committed to be taken or expected to be taken no later than 18 months after such acquisition, disposition or operational change",
+        "confidence": "medium",
+        "note": "The 18-month period applies to when actions are committed or expected to be taken (after the relevant transaction/change, or after the Closing Date for Transactions and pre-Closing acquisitions); no separate deadline for realizing the savings is specified."
+      }
+    ]
+  }
+}

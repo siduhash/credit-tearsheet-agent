@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:38:27.187Z",
+  "attempts": [
+    {
+      "ms": 5593,
+      "usage": {
+        "prompt_tokens": 3696,
+        "completion_tokens": 410,
+        "total_tokens": 4106,
+        "cost": 0.0133385,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 3693,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0133385,
+          "upstream_inference_prompt_cost": 0.0092385,
+          "upstream_inference_completions_cost": 0.0041
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 105,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"D1\",\n      \"found\": true,\n      \"value\": \"20% of Test Period Consolidated Adjusted EBITDA before the add-backs, in aggregate with related implementation costs and clause (b) pro forma adjustments; excludes amounts permitted under Regulation S-X as in effect before December 31, 2020.\",\n      \"section\": \"1.1 \\\"Consolidated Adjusted EBITDA\\\"\",\n      \"quote\": \"will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause).\",\n      \"confidence\": \"high\",\n      \"note\": \"The proviso applies the cap jointly to subclauses (b)(xxi) and (b)(xxii) and clause (b) pro forma adjustments, subject to the Regulation S-X carve-out.\"\n    },\n    {\n      \"field_id\": \"D2\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"high\",\n      \"note\": \"No separate realization deadline is stated. The 18-month window in Section 1.1, clause (b)(xxi), applies to taking the underlying actions, not to realizing the savings. The savings are modeled as if realized on the first day of the Test Period.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Test Period Consolidated Adjusted EBITDA before the add-backs, in aggregate with related implementation costs and clause (b) pro forma adjustments; excludes amounts permitted under Regulation S-X as in effect before December 31, 2020.",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+        "quote": "will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause).",
+        "confidence": "high",
+        "note": "The proviso applies the cap jointly to subclauses (b)(xxi) and (b)(xxii) and clause (b) pro forma adjustments, subject to the Regulation S-X carve-out."
+      },
+      {
+        "field_id": "D2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "high",
+        "note": "No separate realization deadline is stated. The 18-month window in Section 1.1, clause (b)(xxi), applies to taking the underlying actions, not to realizing the savings. The savings are modeled as if realized on the first day of the Test Period."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:45:49.898Z",
+  "attempts": [
+    {
+      "ms": 6430,
+      "usage": {
+        "prompt_tokens": 3640,
+        "completion_tokens": 384,
+        "total_tokens": 4024,
+        "cost": 0.0042097,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 3637,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0042097,
+          "upstream_inference_prompt_cost": 0.0003697,
+          "upstream_inference_completions_cost": 0.00384
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 98,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"D1\",\n      \"found\": true,\n      \"value\": \"20% of Consolidated EBITDA for the period, before clause (b) add-backs. Applies to post-Effective Date actions, excluding amounts already included in pre-Effective Date EBITDA and qualifying contractual retransmission revenue.\",\n      \"section\": \"1.1 \\\"Consolidated EBITDA\\\"\",\n      \"quote\": \"shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).\",\n      \"confidence\": \"high\",\n      \"note\": \"The revenue exception covers specifically identifiable and measurable contractual retransmission revenue from contracts acquired in Acquisition Transactions or broadcast-industry Investments. The cap also counts covered amounts otherwise included through Consolidated Net Income or other EBITDA adjustments.\"\n    },\n    {\n      \"field_id\": \"D2\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"medium\",\n      \"note\": \"Clause (b)’s 12-full-month window after final consummation governs which actions qualify, not when the projected savings must be realized. Qualifying savings may be added back until fully realized, net of actual benefits.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Consolidated EBITDA for the period, before clause (b) add-backs. Applies to post-Effective Date actions, excluding amounts already included in pre-Effective Date EBITDA and qualifying contractual retransmission revenue.",
+        "section": "1.1 \"Consolidated EBITDA\"",
+        "quote": "shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).",
+        "confidence": "high",
+        "note": "The revenue exception covers specifically identifiable and measurable contractual retransmission revenue from contracts acquired in Acquisition Transactions or broadcast-industry Investments. The cap also counts covered amounts otherwise included through Consolidated Net Income or other EBITDA adjustments."
+      },
+      {
+        "field_id": "D2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "Clause (b)’s 12-full-month window after final consummation governs which actions qualify, not when the projected savings must be realized. Qualifying savings may be added back until fully realized, net of actual benefits."
+      }
+    ]
+  }
+}

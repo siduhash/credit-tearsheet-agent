@@ -1,0 +1,74 @@
+{
+  "group": "C",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:48:10.216Z",
+  "attempts": [
+    {
+      "ms": 5934,
+      "usage": {
+        "prompt_tokens": 4781,
+        "completion_tokens": 889,
+        "total_tokens": 5670,
+        "cost": 0.018452,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.018452,
+          "upstream_inference_prompt_cost": 0.009562,
+          "upstream_inference_completions_cost": 0.00889
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"C1\",\"found\":true,\"value\":\"Maximum First Lien Leverage Ratio (Consolidated First Lien Debt to Consolidated Adjusted EBITDA), tested as a maximum.\",\"section\":\"6.15(a)\",\"quote\":\"the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.\",\"confidence\":\"high\",\"note\":\"\"},{\"field_id\":\"C2\",\"found\":true,\"value\":\"<= 7.65:1.00; no step-downs stated.\",\"section\":\"6.15(a)\",\"quote\":\"the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.\",\"confidence\":\"high\",\"note\":\"Single level; no step-down in excerpt.\"},{\"field_id\":\"C3\",\"found\":true,\"value\":\"Springing covenant for the Revolving Facility only. Tested on the last day of a Test Period (from the first full Fiscal Quarter after Closing) only when the Revolving Facility Test Condition is satisfied: Revolving Loans (incl. Swingline) plus unreimbursed LC Disbursements, net of Unrestricted Cash (netting capped at $35,000,000), exceed 40% of Total Revolving Credit Commitment. Undrawn LCs are excluded.\",\"section\":\"6.15(a)\",\"quote\":\"On the last day of any Test Period ending on or after the last day of the first full Fiscal Quarter ending after the Closing Date on which the Revolving Facility Test Condition is then satisfied\",\"confidence\":\"medium\",\"note\":\"The 40% threshold and the $35,000,000 netting cap come from the Revolving Facility Test Condition definition. Beneficiary is inferred from the revolver-based trigger and the Revolving Lender/Issuing Bank cure provisions.\"},{\"field_id\":\"C4\",\"found\":true,\"value\":\"5 total over the term (plus 1 more after an Extension under 2.23 once the Initial Revolving Facility is no longer outstanding); at least 2 quarters in any 4 consecutive without a cure; Cure Amount limited to the amount needed to comply (no overcure). The cure may be applied as an EBITDA increase or a reduction of Revolving Loans.\",\"section\":\"6.15(b)\",\"quote\":\"(i) in each four consecutive Fiscal Quarter period there shall be at least two Fiscal Quarters (which may, but are not required to be, consecutive) in which the Cure Right is not exercised\",\"confidence\":\"high\",\"note\":\"Total limit is in clause (ii) and the amount limit in clause (iii). Together these imply at most 2 cures in any 4 consecutive quarters.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "C1",
+        "found": true,
+        "value": "Maximum First Lien Leverage Ratio (Consolidated First Lien Debt to Consolidated Adjusted EBITDA), tested as a maximum.",
+        "section": "6.15(a)",
+        "quote": "the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "C2",
+        "found": true,
+        "value": "<= 7.65:1.00; no step-downs stated.",
+        "section": "6.15(a)",
+        "quote": "the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.",
+        "confidence": "high",
+        "note": "Single level; no step-down in excerpt."
+      },
+      {
+        "field_id": "C3",
+        "found": true,
+        "value": "Springing covenant for the Revolving Facility only. Tested on the last day of a Test Period (from the first full Fiscal Quarter after Closing) only when the Revolving Facility Test Condition is satisfied: Revolving Loans (incl. Swingline) plus unreimbursed LC Disbursements, net of Unrestricted Cash (netting capped at $35,000,000), exceed 40% of Total Revolving Credit Commitment. Undrawn LCs are excluded.",
+        "section": "6.15(a)",
+        "quote": "On the last day of any Test Period ending on or after the last day of the first full Fiscal Quarter ending after the Closing Date on which the Revolving Facility Test Condition is then satisfied",
+        "confidence": "medium",
+        "note": "The 40% threshold and the $35,000,000 netting cap come from the Revolving Facility Test Condition definition. Beneficiary is inferred from the revolver-based trigger and the Revolving Lender/Issuing Bank cure provisions."
+      },
+      {
+        "field_id": "C4",
+        "found": true,
+        "value": "5 total over the term (plus 1 more after an Extension under 2.23 once the Initial Revolving Facility is no longer outstanding); at least 2 quarters in any 4 consecutive without a cure; Cure Amount limited to the amount needed to comply (no overcure). The cure may be applied as an EBITDA increase or a reduction of Revolving Loans.",
+        "section": "6.15(b)",
+        "quote": "(i) in each four consecutive Fiscal Quarter period there shall be at least two Fiscal Quarters (which may, but are not required to be, consecutive) in which the Cure Right is not exercised",
+        "confidence": "high",
+        "note": "Total limit is in clause (ii) and the amount limit in clause (iii). Together these imply at most 2 cures in any 4 consecutive quarters."
+      }
+    ]
+  }
+}

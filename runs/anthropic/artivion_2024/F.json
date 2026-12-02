@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:48:32.642Z",
+  "attempts": [
+    {
+      "ms": 7759,
+      "usage": {
+        "prompt_tokens": 22134,
+        "completion_tokens": 1204,
+        "total_tokens": 23338,
+        "cost": 0.056308,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.056308,
+          "upstream_inference_prompt_cost": 0.044268,
+          "upstream_inference_completions_cost": 0.01204
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"F1\",\"found\":true,\"value\":\"$10,000,000 fixed-dollar general RP basket (no EBITDA grower), subject to no Default or Event of Default\",\"section\":\"6.4(i)\",\"quote\":\"(i) as long as no Default or Event of Default has occurred and is continuing at such time or would result after giving effect thereto, Restricted Junior Payments in an aggregate amount not to exceed $10,000,000.\",\"confidence\":\"high\",\"note\":\"Separate ratio-based RP basket in 6.4(g) at Total Net Leverage <= 3.00x, and Available Amount basket in 6.4(f).\"},{\"field_id\":\"F2\",\"found\":true,\"value\":\"Starter: $10,000,000; + Cumulative Retained ECF (Retained ECF % = 100% minus ECF Percentage); + equity issuance proceeds (non-Disqualified); + retained Waivable Mandatory Prepayments; + proceeds of Investments sold (capped at original); + debt/Disqualified stock converted to equity; + returns on Investments (capped at original); minus RJPs under 6.4(f) and Investments under 6.6(l). Usage requires no EoD and Total Net Leverage <= 4.00x.\",\"section\":\"1.1 \\\"Available Amount\\\"\",\"quote\":\"“Available Amount” means, as at any date of determination, an amount equal to: (a) the sum (and, in the case of clauses (ii) through (vii) below, received or retained, as applicable, after the Closing Date and prior to such date of determination), without duplication, of: (i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;\",\"confidence\":\"high\",\"note\":\"No CNI-based component. Leverage condition is from 6.4(f). Summarized from several clauses and the Cumulative Retained ECF and Retained ECF Percentage definitions.\"},{\"field_id\":\"F3\",\"found\":true,\"value\":\"50% of ECF (less voluntary prepayment credits), first tested for FY ending 12/31/2025; steps down to 25% at Total Net Leverage <4.00x and >=3.50x; 0% at <3.50x (step-downs require no Default/EoD)\",\"section\":\"2.14(d)\",\"quote\":\"is (i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.\",\"confidence\":\"high\",\"note\":\"Leverage metric is Total Net Leverage Ratio, not First Lien. The 50% base is stated in the same section. The step-down proviso is not cleanly closed in the text.\"},{\"field_id\":\"F4\",\"found\":true,\"value\":\"100% of Net Cash Proceeds above $5,000,000 per year from Asset Sales under 6.8(e); 365-day reinvestment period, plus 180 days if a binding commitment is entered into; pending reinvestment, proceeds may prepay Revolving Loans\",\"section\":\"2.14(a)\",\"quote\":\"in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f)); provided that: (i) the Borrower will have the option, directly or through one or more Subsidiaries, to invest such Net Cash Proceeds within three hundred sixty-five (365) days of receipt thereof\",\"confidence\":\"high\",\"note\":\"No leverage-based step-downs. Prepayment is due by the fifth Business Day after receipt of proceeds exceeding the threshold. The 180-day extension is in subclause (ii).\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": true,
+        "value": "$10,000,000 fixed-dollar general RP basket (no EBITDA grower), subject to no Default or Event of Default",
+        "section": "6.4(i)",
+        "quote": "(i) as long as no Default or Event of Default has occurred and is continuing at such time or would result after giving effect thereto, Restricted Junior Payments in an aggregate amount not to exceed $10,000,000.",
+        "confidence": "high",
+        "note": "Separate ratio-based RP basket in 6.4(g) at Total Net Leverage <= 3.00x, and Available Amount basket in 6.4(f)."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "Starter: $10,000,000; + Cumulative Retained ECF (Retained ECF % = 100% minus ECF Percentage); + equity issuance proceeds (non-Disqualified); + retained Waivable Mandatory Prepayments; + proceeds of Investments sold (capped at original); + debt/Disqualified stock converted to equity; + returns on Investments (capped at original); minus RJPs under 6.4(f) and Investments under 6.6(l). Usage requires no EoD and Total Net Leverage <= 4.00x.",
+        "section": "1.1 \"Available Amount\"",
+        "quote": "“Available Amount” means, as at any date of determination, an amount equal to: (a) the sum (and, in the case of clauses (ii) through (vii) below, received or retained, as applicable, after the Closing Date and prior to such date of determination), without duplication, of: (i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;",
+        "confidence": "high",
+        "note": "No CNI-based component. Leverage condition is from 6.4(f). Summarized from several clauses and the Cumulative Retained ECF and Retained ECF Percentage definitions."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% of ECF (less voluntary prepayment credits), first tested for FY ending 12/31/2025; steps down to 25% at Total Net Leverage <4.00x and >=3.50x; 0% at <3.50x (step-downs require no Default/EoD)",
+        "section": "2.14(d)",
+        "quote": "is (i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.",
+        "confidence": "high",
+        "note": "Leverage metric is Total Net Leverage Ratio, not First Lien. The 50% base is stated in the same section. The step-down proviso is not cleanly closed in the text."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% of Net Cash Proceeds above $5,000,000 per year from Asset Sales under 6.8(e); 365-day reinvestment period, plus 180 days if a binding commitment is entered into; pending reinvestment, proceeds may prepay Revolving Loans",
+        "section": "2.14(a)",
+        "quote": "in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f)); provided that: (i) the Borrower will have the option, directly or through one or more Subsidiaries, to invest such Net Cash Proceeds within three hundred sixty-five (365) days of receipt thereof",
+        "confidence": "high",
+        "note": "No leverage-based step-downs. Prepayment is due by the fifth Business Day after receipt of proceeds exceeding the threshold. The 180-day extension is in subclause (ii)."
+      }
+    ]
+  }
+}

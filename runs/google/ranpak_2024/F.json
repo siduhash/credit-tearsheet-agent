@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:54:08.489Z",
+  "attempts": [
+    {
+      "ms": 69864,
+      "usage": {
+        "prompt_tokens": 16186,
+        "completion_tokens": 4507,
+        "total_tokens": 20693,
+        "cost": 0.116163,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.116163,
+          "upstream_inference_prompt_cost": 0.048558,
+          "upstream_inference_completions_cost": 0.067605
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3472,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"F1\", \"found\": true, \"value\": \"greater of $42.5mm and 50% of Consolidated Adjusted EBITDA (less Available RP Capacity Amount utilization)\", \"section\": \"6.04(a)(x)\", \"quote\": \"the Borrower may make additional Restricted Payments in an aggregate amount not to exceed (A) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period minus (B) any utilization of the Available RP Capacity Amount in reliance on unused capacity under immediately preceding clause (A);\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"F2\", \"found\": true, \"value\": \"starter: greater of $42.5mm and 50% Consolidated Adjusted EBITDA; + CNI Growth Amount (min 0 per quarter); + equity proceeds, debt-to-equity conversions, Disposition proceeds, Investment/Unrestricted Sub returns & redesignations, Declined Proceeds, Retained Asset Sale Proceeds\", \"section\": \"1.01 \\\"Available Amount\\\"\", \"quote\": \"(i) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period; plus (ii) the CNI Growth Amount (provided that, notwithstanding the foregoing, the amount in respect of this clause (ii) shall at no time be less than zero in any given Fiscal Quarter);\", \"confidence\": \"low\", \"note\": \"The definition of \\\"CNI Growth Amount\\\" was omitted from the provided excerpts, so its exact percentage or formula cannot be verified.\"}, {\"field_id\": \"F3\", \"found\": true, \"value\": \"50% / 25% / 0% at First Lien Leverage Ratio > 3.85x / > 3.60x to <= 3.85x / <= 3.60x (only excess over greater of $12.75mm and 15% Consolidated Adjusted EBITDA)\", \"section\": \"2.11(b)(i); 1.01 \\\"Required Excess Cash Flow Percentage\\\"\", \"quote\": \"“Required Excess Cash Flow Percentage” means, as of any date of determination, (a) if the First Lien Leverage Ratio is greater than 3.85:1.00, 50%, (b) if the First Lien Leverage Ratio is less than or equal to 3.85:1.00 and greater than 3.60:1.00, 25% and (c) if the First Lien Leverage Ratio is less than or equal to 3.60:1.00, 0%;\", \"confidence\": \"high\", \"note\": \"Begins with the Fiscal Year ending December 31, 2025; subject to dollar-for-dollar ECF Deductions and a threshold of the greater of $12.75mm and 15% of Consolidated Adjusted EBITDA.\"}, {\"field_id\": \"F4\", \"found\": true, \"value\": \"100% / 25% / 0% at First Lien Leverage Ratio > 3.85x / > 3.60x to <= 3.85x / <= 3.60x; 18-month reinvestment (+6 months if committed; 12-month lookback); thresholds: >$12.75mm/15% EBITDA per transaction and >$21.25mm/25% EBITDA annual\", \"section\": \"2.11(b)(ii); 1.01 \\\"Required Net Proceeds Percentage\\\"\", \"quote\": \"“Required Net Proceeds Percentage” means, as of any date of determination, (a) if the First Lien Leverage Ratio is greater than 3.85:1.00, 100%, (b) if the First Lien Leverage Ratio is less than or equal to 3.85:1.00 and greater than 3.60:1.00, 25% and (c) if the First Lien Leverage Ratio is less than or equal to 3.60:1.00, 0%;\", \"confidence\": \"high\", \"note\": \"Section 2.11(b)(ii) provides an 18-month Reinvestment Period (+6 months if committed, or +6 months if a commitment is cancelled/terminated, plus a 12-month lookback) and thresholds of the greater of $12.75mm/15% Consolidated Adjusted EBITDA per transaction and $21.25mm/25% per Fiscal Year.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": true,
+        "value": "greater of $42.5mm and 50% of Consolidated Adjusted EBITDA (less Available RP Capacity Amount utilization)",
+        "section": "6.04(a)(x)",
+        "quote": "the Borrower may make additional Restricted Payments in an aggregate amount not to exceed (A) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period minus (B) any utilization of the Available RP Capacity Amount in reliance on unused capacity under immediately preceding clause (A);",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "starter: greater of $42.5mm and 50% Consolidated Adjusted EBITDA; + CNI Growth Amount (min 0 per quarter); + equity proceeds, debt-to-equity conversions, Disposition proceeds, Investment/Unrestricted Sub returns & redesignations, Declined Proceeds, Retained Asset Sale Proceeds",
+        "section": "1.01 \"Available Amount\"",
+        "quote": "(i) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period; plus (ii) the CNI Growth Amount (provided that, notwithstanding the foregoing, the amount in respect of this clause (ii) shall at no time be less than zero in any given Fiscal Quarter);",
+        "confidence": "low",
+        "note": "The definition of \"CNI Growth Amount\" was omitted from the provided excerpts, so its exact percentage or formula cannot be verified."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% at First Lien Leverage Ratio > 3.85x / > 3.60x to <= 3.85x / <= 3.60x (only excess over greater of $12.75mm and 15% Consolidated Adjusted EBITDA)",
+        "section": "2.11(b)(i); 1.01 \"Required Excess Cash Flow Percentage\"",
+        "quote": "“Required Excess Cash Flow Percentage” means, as of any date of determination, (a) if the First Lien Leverage Ratio is greater than 3.85:1.00, 50%, (b) if the First Lien Leverage Ratio is less than or equal to 3.85:1.00 and greater than 3.60:1.00, 25% and (c) if the First Lien Leverage Ratio is less than or equal to 3.60:1.00, 0%;",
+        "confidence": "high",
+        "note": "Begins with the Fiscal Year ending December 31, 2025; subject to dollar-for-dollar ECF Deductions and a threshold of the greater of $12.75mm and 15% of Consolidated Adjusted EBITDA."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% / 25% / 0% at First Lien Leverage Ratio > 3.85x / > 3.60x to <= 3.85x / <= 3.60x; 18-month reinvestment (+6 months if committed; 12-month lookback); thresholds: >$12.75mm/15% EBITDA per transaction and >$21.25mm/25% EBITDA annual",
+        "section": "2.11(b)(ii); 1.01 \"Required Net Proceeds Percentage\"",
+        "quote": "“Required Net Proceeds Percentage” means, as of any date of determination, (a) if the First Lien Leverage Ratio is greater than 3.85:1.00, 100%, (b) if the First Lien Leverage Ratio is less than or equal to 3.85:1.00 and greater than 3.60:1.00, 25% and (c) if the First Lien Leverage Ratio is less than or equal to 3.60:1.00, 0%;",
+        "confidence": "high",
+        "note": "Section 2.11(b)(ii) provides an 18-month Reinvestment Period (+6 months if committed, or +6 months if a commitment is cancelled/terminated, plus a 12-month lookback) and thresholds of the greater of $12.75mm/15% Consolidated Adjusted EBITDA per transaction and $21.25mm/25% per Fiscal Year."
+      }
+    ]
+  }
+}

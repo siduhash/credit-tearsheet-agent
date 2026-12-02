@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:37:31.350Z",
+  "attempts": [
+    {
+      "ms": 10564,
+      "usage": {
+        "prompt_tokens": 20964,
+        "completion_tokens": 1197,
+        "total_tokens": 22161,
+        "cost": 0.053898,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.053898,
+          "upstream_inference_prompt_cost": 0.041928,
+          "upstream_inference_completions_cost": 0.01197
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"G1\",\"found\":true,\"value\":\"Partial / Limited. No express IP-specific blocker restricting transfer of Material Intellectual Property to Unrestricted Subsidiaries was found (the term is defined but no operative use appears in the excerpts). Section 6.13 bars any Investment, sale, transfer or disposition in furtherance of a Priming Financing/Liability Management Transaction, and Unrestricted Subsidiary investments are capped at $50mm.\",\"section\":\"6.13\",\"quote\":\"The Borrower shall not, and shall not permit any of its Subsidiaries to, enter into any Priming Financing/Liability Management Transaction or make any Investment, sale, transfer or disposition of assets or Restricted Payment in connection with or in furtherance of a Priming Financing/Liability Management Transaction.\",\"confidence\":\"low\",\"note\":\"Excerpts define \\\"Material Intellectual Property\\\" but do not show it used in any covenant (e.g., Section 5.15 or 6.05 not provided). The general LME anti-layering covenant is the only related protection, so a J.Crew-specific blocker is not confirmed and the answer may sit in omitted text.\"},{\"field_id\":\"G2\",\"found\":true,\"value\":\"Yes. Subordinating Loans in payment or lien priority requires consent of each affected Lender, and changes to the Section 2.18(c) pro rata sharing require consent of each directly and adversely affected Lender. Waterfall priority changes need a 90% affected-lender vote.\",\"section\":\"9.02(c)\",\"quote\":\"(viii) change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby,\",\"confidence\":\"medium\",\"note\":\"Clause (ix)(A)-(B) requires each affected Lender for payment and lien subordination. Clause (ix)(C) lowering payment priority of First/Second Out needs more than 90% of affected Lenders, not all. The exception for offering pro rata participation in the senior debt and Required Revolving Lender consent can waive these protections. Pro rata sharing changes in connection with buybacks, Incremental Facility Amendments or Refinancing Amendments need only Required Lenders.\"},{\"field_id\":\"G3\",\"found\":true,\"value\":\"Yes. A Subsidiary Loan Party that ceases to be wholly-owned is not released unless the cause is a bona fide ordinary-course joint venture with an unaffiliated third party that is otherwise permitted. Release also requires a permitted Investment.\",\"section\":\"9.14\",\"quote\":\"(ii) if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents unless the transaction or transactions that caused such Subsidiary Loan Party to cease to be wholly-owned by the Borrower or a Subsidiary Loan Party is in connection with a bona fide joint venture in the ordinary course of business with a Person that is a third party that is not an Affiliate of the Loan Parties, and which is otherwise permitted under this Agreement\",\"confidence\":\"high\",\"note\":\"Protection is conditional, not absolute: the joint-venture carve-out permits release. The release is also tied to the deemed new Investment being permitted. Separately, clause (iii) blocks release just from becoming an Excluded Subsidiary.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Partial / Limited. No express IP-specific blocker restricting transfer of Material Intellectual Property to Unrestricted Subsidiaries was found (the term is defined but no operative use appears in the excerpts). Section 6.13 bars any Investment, sale, transfer or disposition in furtherance of a Priming Financing/Liability Management Transaction, and Unrestricted Subsidiary investments are capped at $50mm.",
+        "section": "6.13",
+        "quote": "The Borrower shall not, and shall not permit any of its Subsidiaries to, enter into any Priming Financing/Liability Management Transaction or make any Investment, sale, transfer or disposition of assets or Restricted Payment in connection with or in furtherance of a Priming Financing/Liability Management Transaction.",
+        "confidence": "low",
+        "note": "Excerpts define \"Material Intellectual Property\" but do not show it used in any covenant (e.g., Section 5.15 or 6.05 not provided). The general LME anti-layering covenant is the only related protection, so a J.Crew-specific blocker is not confirmed and the answer may sit in omitted text."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes. Subordinating Loans in payment or lien priority requires consent of each affected Lender, and changes to the Section 2.18(c) pro rata sharing require consent of each directly and adversely affected Lender. Waterfall priority changes need a 90% affected-lender vote.",
+        "section": "9.02(c)",
+        "quote": "(viii) change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby,",
+        "confidence": "medium",
+        "note": "Clause (ix)(A)-(B) requires each affected Lender for payment and lien subordination. Clause (ix)(C) lowering payment priority of First/Second Out needs more than 90% of affected Lenders, not all. The exception for offering pro rata participation in the senior debt and Required Revolving Lender consent can waive these protections. Pro rata sharing changes in connection with buybacks, Incremental Facility Amendments or Refinancing Amendments need only Required Lenders."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes. A Subsidiary Loan Party that ceases to be wholly-owned is not released unless the cause is a bona fide ordinary-course joint venture with an unaffiliated third party that is otherwise permitted. Release also requires a permitted Investment.",
+        "section": "9.14",
+        "quote": "(ii) if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents unless the transaction or transactions that caused such Subsidiary Loan Party to cease to be wholly-owned by the Borrower or a Subsidiary Loan Party is in connection with a bona fide joint venture in the ordinary course of business with a Person that is a third party that is not an Affiliate of the Loan Parties, and which is otherwise permitted under this Agreement",
+        "confidence": "high",
+        "note": "Protection is conditional, not absolute: the joint-venture carve-out permits release. The release is also tied to the deemed new Investment being permitted. Separately, clause (iii) blocks release just from becoming an Excluded Subsidiary."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:38:39.563Z",
+  "attempts": [
+    {
+      "ms": 12376,
+      "usage": {
+        "prompt_tokens": 11966,
+        "completion_tokens": 892,
+        "total_tokens": 12858,
+        "cost": 0.0388335,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 11963,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0388335,
+          "upstream_inference_prompt_cost": 0.0299135,
+          "upstream_inference_completions_cost": 0.00892
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 104,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"F1\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"The excerpts reference Section 6.4 but omit its operative text, so a standalone general restricted-payments basket cannot be verified.\"\n    },\n    {\n      \"field_id\": \"F2\",\n      \"found\": true,\n      \"value\": \"Starter: $10mm; plus cumulative retained ECF, eligible net cash equity proceeds, retained waivable mandatory prepayments, eligible debt/disqualified stock conversions and related proceeds, and qualifying investment sale proceeds and returns; less RPs under 6.4(f) and investments under 6.6(l).\",\n      \"section\": \"1.1 \\\"Available Amount\\\"\",\n      \"quote\": \"“Available Amount” means, as at any date of determination, an amount equal to: (a) the sum (and, in the case of clauses (ii) through (vii) below, received or retained, as applicable, after the Closing Date and prior to such date of determination), without duplication, of: (i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;\",\n      \"confidence\": \"medium\",\n      \"note\": \"Cumulative retained ECF uses 100% less the applicable sweep percentage, net of specified debt payments used to reduce the sweep for fiscal years ending after December 31, 2025. Qualifying investment proceeds and returns are capped at original cost, and returns included in Consolidated Adjusted EBITDA are excluded.\"\n    },\n    {\n      \"field_id\": \"F3\",\n      \"found\": true,\n      \"value\": \"50% / 25% / 0% at year-end pro forma Total Net Leverage Ratio ≥4.00x / ≥3.50x and <4.00x / <3.50x. Step-downs require no continuing Default or Event of Default. Starts FY ended December 31, 2025; percentage applies after eligible voluntary debt payment deductions.\",\n      \"section\": \"2.14(d)\",\n      \"quote\": \"(i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.\",\n      \"confidence\": \"medium\",\n      \"note\": \"The base 50% rate and first sweep year are stated earlier in the same subsection.\"\n    },\n    {\n      \"field_id\": \"F4\",\n      \"found\": true,\n      \"value\": \"100% of Section 6.8(e) asset-sale Net Cash Proceeds above $5mm annually; no leverage step-down. Reinvestment within 365 days of receipt, plus 180 days if a binding commitment is entered into within the initial period and a copy is provided to the Administrative Agent.\",\n      \"section\": \"2.14(a)\",\n      \"quote\": \"the Borrower will prepay, or cause to be prepaid, the Term Loans in accordance with Section 2.15(b) in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f));\",\n      \"confidence\": \"medium\",\n      \"note\": \"The preceding language sets the annual threshold; clauses (i) and (ii) set the reinvestment windows. Sections 2.15(b), (e) and (f) address pari passu sharing, lender waiver and foreign repatriation.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "The excerpts reference Section 6.4 but omit its operative text, so a standalone general restricted-payments basket cannot be verified."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "Starter: $10mm; plus cumulative retained ECF, eligible net cash equity proceeds, retained waivable mandatory prepayments, eligible debt/disqualified stock conversions and related proceeds, and qualifying investment sale proceeds and returns; less RPs under 6.4(f) and investments under 6.6(l).",
+        "section": "1.1 \"Available Amount\"",
+        "quote": "“Available Amount” means, as at any date of determination, an amount equal to: (a) the sum (and, in the case of clauses (ii) through (vii) below, received or retained, as applicable, after the Closing Date and prior to such date of determination), without duplication, of: (i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;",
+        "confidence": "medium",
+        "note": "Cumulative retained ECF uses 100% less the applicable sweep percentage, net of specified debt payments used to reduce the sweep for fiscal years ending after December 31, 2025. Qualifying investment proceeds and returns are capped at original cost, and returns included in Consolidated Adjusted EBITDA are excluded."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% at year-end pro forma Total Net Leverage Ratio ≥4.00x / ≥3.50x and <4.00x / <3.50x. Step-downs require no continuing Default or Event of Default. Starts FY ended December 31, 2025; percentage applies after eligible voluntary debt payment deductions.",
+        "section": "2.14(d)",
+        "quote": "(i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.",
+        "confidence": "medium",
+        "note": "The base 50% rate and first sweep year are stated earlier in the same subsection."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% of Section 6.8(e) asset-sale Net Cash Proceeds above $5mm annually; no leverage step-down. Reinvestment within 365 days of receipt, plus 180 days if a binding commitment is entered into within the initial period and a copy is provided to the Administrative Agent.",
+        "section": "2.14(a)",
+        "quote": "the Borrower will prepay, or cause to be prepaid, the Term Loans in accordance with Section 2.15(b) in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f));",
+        "confidence": "medium",
+        "note": "The preceding language sets the annual threshold; clauses (i) and (ii) set the reinvestment windows. Sections 2.15(b), (e) and (f) address pari passu sharing, lender waiver and foreign repatriation."
+      }
+    ]
+  }
+}

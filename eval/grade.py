@@ -262,13 +262,13 @@ def cmd_sheet(key_path):
 
 
 # ---------- scoring ----------
-def cmd_score(key_path):
+def cmd_score(key_path, sheet_path=None):
     fields, groups = load_schema()
     agreements = load_agreements()
     keys, minutes = load_key(key_path, agreements)
     runs = load_runs()
     blind = json.loads(BLIND.read_text())
-    ws = load_workbook(SHEET)["Grade"]
+    ws = load_workbook(sheet_path or SHEET)["Grade"]
     graded = {}
     for r in range(2, ws.max_row + 1):
         rid = ws.cell(r, 1).value
@@ -339,5 +339,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("cmd", choices=["sheet", "score"])
     p.add_argument("--key", required=True)
+    p.add_argument("--sheet", help="graded sheet to score (default: eval/grading_sheet.xlsx)")
     a = p.parse_args()
-    cmd_sheet(a.key) if a.cmd == "sheet" else cmd_score(a.key)
+    cmd_sheet(a.key) if a.cmd == "sheet" else cmd_score(a.key, a.sheet)

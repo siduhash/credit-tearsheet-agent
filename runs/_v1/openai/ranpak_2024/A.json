@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:37:51.645Z",
+  "attempts": [
+    {
+      "ms": 10050,
+      "usage": {
+        "prompt_tokens": 9666,
+        "completion_tokens": 838,
+        "total_tokens": 10504,
+        "cost": 0.0325435,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 9663,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0325435,
+          "upstream_inference_prompt_cost": 0.0241635,
+          "upstream_inference_completions_cost": 0.00838
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 220,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"A1\",\n      \"found\": true,\n      \"value\": \"Ranpak Corp.; Ranpak B.V.\",\n      \"section\": \"Title page\",\n      \"quote\": \"Ranpak Corp., as the Initial U.S. Borrower, RANPAK B.V., as the Initial Dutch Borrower\",\n      \"confidence\": \"high\",\n      \"note\": \"The preamble styles the Dutch borrower’s name as Ranpak B.V. No Additional Borrower is named in the excerpts.\"\n    },\n    {\n      \"field_id\": \"A2\",\n      \"found\": true,\n      \"value\": \"RANGER PLEDGOR LLC\",\n      \"section\": \"Preamble\",\n      \"quote\": \"RANGER PLEDGOR LLC, a Delaware limited liability company (“Initial Holdings”)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A3\",\n      \"found\": true,\n      \"value\": \"UBS AG, Stamford Branch\",\n      \"section\": \"Preamble\",\n      \"quote\": \"UBS AG, Stamford Branch (“UBS”), in its capacities as the Swingline Lender and as administrative agent for the Lenders and collateral agent for the Secured Parties (in its capacities as administrative agent and collateral agent, together with its successors and permitted assigns, the “Administrative Agent”)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A4\",\n      \"found\": true,\n      \"value\": \"2024-12-19\",\n      \"section\": \"Preamble\",\n      \"quote\": \"FIRST LIEN CREDIT AGREEMENT, dated as of December 19, 2024 (this “Agreement”)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A5\",\n      \"found\": true,\n      \"value\": \"Initial U.S. Borrower Term Loans | term loan | $250mm | 7 years after Closing Date\\nInitial Dutch Borrower Term Loans | term loan | $160mm | 7 years after Closing Date\\nInitial Revolving Facility | revolver | $50mm | 5 years after Closing Date\",\n      \"section\": \"2.01(a)\",\n      \"quote\": \"The Borrowers have requested that the Lenders extend credit in the form of (a) Initial Term Loans in an original aggregate principal amount equal to $410,000,000 and (b) a Revolving Facility with an available amount of $50,000,000, and the Lenders are willing to extend such credit on the terms and subject to the conditions set forth herein.\",\n      \"confidence\": \"medium\",\n      \"note\": \"Recital A states the aggregate term and revolver amounts. Section 1.01 supplies the two term commitment amounts and the maturity rules.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Ranpak Corp.; Ranpak B.V.",
+        "section": "Title page",
+        "quote": "Ranpak Corp., as the Initial U.S. Borrower, RANPAK B.V., as the Initial Dutch Borrower",
+        "confidence": "high",
+        "note": "The preamble styles the Dutch borrower’s name as Ranpak B.V. No Additional Borrower is named in the excerpts."
+      },
+      {
+        "field_id": "A2",
+        "found": true,
+        "value": "RANGER PLEDGOR LLC",
+        "section": "Preamble",
+        "quote": "RANGER PLEDGOR LLC, a Delaware limited liability company (“Initial Holdings”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "UBS AG, Stamford Branch",
+        "section": "Preamble",
+        "quote": "UBS AG, Stamford Branch (“UBS”), in its capacities as the Swingline Lender and as administrative agent for the Lenders and collateral agent for the Secured Parties (in its capacities as administrative agent and collateral agent, together with its successors and permitted assigns, the “Administrative Agent”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2024-12-19",
+        "section": "Preamble",
+        "quote": "FIRST LIEN CREDIT AGREEMENT, dated as of December 19, 2024 (this “Agreement”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "Initial U.S. Borrower Term Loans | term loan | $250mm | 7 years after Closing Date\nInitial Dutch Borrower Term Loans | term loan | $160mm | 7 years after Closing Date\nInitial Revolving Facility | revolver | $50mm | 5 years after Closing Date",
+        "section": "2.01(a)",
+        "quote": "The Borrowers have requested that the Lenders extend credit in the form of (a) Initial Term Loans in an original aggregate principal amount equal to $410,000,000 and (b) a Revolving Facility with an available amount of $50,000,000, and the Lenders are willing to extend such credit on the terms and subject to the conditions set forth herein.",
+        "confidence": "medium",
+        "note": "Recital A states the aggregate term and revolver amounts. Section 1.01 supplies the two term commitment amounts and the maturity rules."
+      }
+    ]
+  }
+}

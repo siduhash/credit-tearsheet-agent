@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:40:57.939Z",
+  "attempts": [
+    {
+      "ms": 53354,
+      "usage": {
+        "prompt_tokens": 9778,
+        "completion_tokens": 3865,
+        "total_tokens": 13643,
+        "cost": 0.087309,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.087309,
+          "upstream_inference_prompt_cost": 0.029334,
+          "upstream_inference_completions_cost": 0.057975
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3208,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"A1\", \"found\": true, \"value\": \"Ranpak Corp.; Ranpak B.V.\", \"section\": \"Title page; Preamble\", \"quote\": \"among Ranpak Corp., as the Initial U.S. Borrower, RANPAK B.V., as the Initial Dutch Borrower,\", \"confidence\": \"high\", \"note\": \"Defined in Section 1.01 as the U.S. Borrower and Dutch Borrower (and any Additional Borrower).\"}, {\"field_id\": \"A2\", \"found\": true, \"value\": \"RANGER PLEDGOR LLC\", \"section\": \"Preamble\", \"quote\": \"by and among RANGER PLEDGOR LLC, a Delaware limited liability company (“Initial Holdings”),\", \"confidence\": \"high\", \"note\": \"Party to the agreement as Initial Holdings (defined as Holdings in Section 1.01).\"}, {\"field_id\": \"A3\", \"found\": true, \"value\": \"UBS AG, Stamford Branch\", \"section\": \"Preamble\", \"quote\": \"UBS AG, Stamford Branch (“UBS”), in its capacities as the Swingline Lender and as administrative agent for the Lenders and collateral agent for the Secured Parties (in its capacities as administrative agent and collateral agent, together with its successors and permitted assigns, the “Administrative Agent”).\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A4\", \"found\": true, \"value\": \"2024-12-19\", \"section\": \"Preamble\", \"quote\": \"FIRST LIEN CREDIT AGREEMENT, dated as of December 19, 2024 (this “Agreement”),\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A5\", \"found\": true, \"value\": \"Initial U.S. Borrower Term Loans | term loan | $250mm | 7 years after Closing Date; Initial Dutch Borrower Term Loans | term loan | $160mm | 7 years after Closing Date; Initial Revolving Facility | revolver | $50mm | 5 years after Closing Date\", \"section\": \"Recitals; 1.01 \\\"Initial U.S. Borrower Term Loan Commitment\\\", \\\"Initial Dutch Borrower Term Loan Commitment\\\", \\\"Initial Term Loan Maturity Date\\\", \\\"Initial Revolving Credit Maturity Date\\\"\", \"quote\": \"The Borrowers have requested that the Lenders extend credit in the form of (a) Initial Term Loans in an original aggregate principal amount equal to $410,000,000 and (b) a Revolving Facility with an available amount of $50,000,000\", \"confidence\": \"medium\", \"note\": \"Combined Recitals with Section 1.01 definitions: Initial Term Loans ($410mm total) comprise $250mm Initial U.S. Borrower Term Loans and $160mm Initial Dutch Borrower Term Loans maturing 7 years after Closing Date; Initial Revolving Facility ($50mm) matures 5 years after Closing Date.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Ranpak Corp.; Ranpak B.V.",
+        "section": "Title page; Preamble",
+        "quote": "among Ranpak Corp., as the Initial U.S. Borrower, RANPAK B.V., as the Initial Dutch Borrower,",
+        "confidence": "high",
+        "note": "Defined in Section 1.01 as the U.S. Borrower and Dutch Borrower (and any Additional Borrower)."
+      },
+      {
+        "field_id": "A2",
+        "found": true,
+        "value": "RANGER PLEDGOR LLC",
+        "section": "Preamble",
+        "quote": "by and among RANGER PLEDGOR LLC, a Delaware limited liability company (“Initial Holdings”),",
+        "confidence": "high",
+        "note": "Party to the agreement as Initial Holdings (defined as Holdings in Section 1.01)."
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "UBS AG, Stamford Branch",
+        "section": "Preamble",
+        "quote": "UBS AG, Stamford Branch (“UBS”), in its capacities as the Swingline Lender and as administrative agent for the Lenders and collateral agent for the Secured Parties (in its capacities as administrative agent and collateral agent, together with its successors and permitted assigns, the “Administrative Agent”).",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2024-12-19",
+        "section": "Preamble",
+        "quote": "FIRST LIEN CREDIT AGREEMENT, dated as of December 19, 2024 (this “Agreement”),",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "Initial U.S. Borrower Term Loans | term loan | $250mm | 7 years after Closing Date; Initial Dutch Borrower Term Loans | term loan | $160mm | 7 years after Closing Date; Initial Revolving Facility | revolver | $50mm | 5 years after Closing Date",
+        "section": "Recitals; 1.01 \"Initial U.S. Borrower Term Loan Commitment\", \"Initial Dutch Borrower Term Loan Commitment\", \"Initial Term Loan Maturity Date\", \"Initial Revolving Credit Maturity Date\"",
+        "quote": "The Borrowers have requested that the Lenders extend credit in the form of (a) Initial Term Loans in an original aggregate principal amount equal to $410,000,000 and (b) a Revolving Facility with an available amount of $50,000,000",
+        "confidence": "medium",
+        "note": "Combined Recitals with Section 1.01 definitions: Initial Term Loans ($410mm total) comprise $250mm Initial U.S. Borrower Term Loans and $160mm Initial Dutch Borrower Term Loans maturing 7 years after Closing Date; Initial Revolving Facility ($50mm) matures 5 years after Closing Date."
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:37:46.980Z",
+  "attempts": [
+    {
+      "ms": 5820,
+      "usage": {
+        "prompt_tokens": 23639,
+        "completion_tokens": 822,
+        "total_tokens": 24461,
+        "cost": 0.055498,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.055498,
+          "upstream_inference_prompt_cost": 0.047278,
+          "upstream_inference_completions_cost": 0.00822
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"G1\",\"found\":false,\"value\":\"\",\"section\":\"\",\"quote\":\"\",\"confidence\":\"medium\",\"note\":\"The excerpts define Material Intellectual Property and Unrestricted Subsidiary but include no covenant (Section 5.10, Section 6.04/6.06 investments, or Dispositions) limiting transfer, exclusive license or designation of IP to Unrestricted Subsidiaries. Section 5.10 is referenced but not provided, so a blocker may exist in the missing text. Cannot confirm.\"},{\"field_id\":\"G2\",\"found\":true,\"value\":\"Yes, partially: each affected Lender must consent to changes to the Section 2.18(b) pro rata payment sharing. Lien or payment-priority subordination needs each non-Defaulting Lender's consent unless every Lender is offered a pro rata opportunity to participate in the priming debt.\",\"section\":\"9.02(b)\",\"quote\":\"(6) waive, amend or modify the provisions of Section 2.18(b) of this Agreement in a manner that would by its terms alter the pro rata sharing of payments required thereby\",\"confidence\":\"medium\",\"note\":\"Subordination protection (9.02(b)(B)(4)) requires each Lender's consent only if not offered a pro rata opportunity to participate, and excludes DIP financings. It covers all or substantially all Collateral or Loans. The Section 2.18(c) sharing provision is not expressly protected, and 9.02(b)(A)(6) has exceptions for Sections 2.22, 2.23, 9.02(c) and 9.05(g).\"},{\"field_id\":\"G3\",\"found\":true,\"value\":\"Yes, with conditions: a Subsidiary Guarantor is not released solely for ceasing to be Wholly-Owned unless it results from a bona fide JV disposition to a non-affiliate, not done to trigger release, and no Specified Event of Default exists.\",\"section\":\"9.22(c)\",\"quote\":\"no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary unless\",\"confidence\":\"medium\",\"note\":\"Excluded Subsidiary clause (a) covers non-Wholly-Owned Restricted Subsidiaries and 9.22(a)(i)(C) releases on becoming an Excluded Subsidiary. This may weaken the blocker, since a non-wholly owned guarantor could arguably be released on that basis.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "The excerpts define Material Intellectual Property and Unrestricted Subsidiary but include no covenant (Section 5.10, Section 6.04/6.06 investments, or Dispositions) limiting transfer, exclusive license or designation of IP to Unrestricted Subsidiaries. Section 5.10 is referenced but not provided, so a blocker may exist in the missing text. Cannot confirm."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes, partially: each affected Lender must consent to changes to the Section 2.18(b) pro rata payment sharing. Lien or payment-priority subordination needs each non-Defaulting Lender's consent unless every Lender is offered a pro rata opportunity to participate in the priming debt.",
+        "section": "9.02(b)",
+        "quote": "(6) waive, amend or modify the provisions of Section 2.18(b) of this Agreement in a manner that would by its terms alter the pro rata sharing of payments required thereby",
+        "confidence": "medium",
+        "note": "Subordination protection (9.02(b)(B)(4)) requires each Lender's consent only if not offered a pro rata opportunity to participate, and excludes DIP financings. It covers all or substantially all Collateral or Loans. The Section 2.18(c) sharing provision is not expressly protected, and 9.02(b)(A)(6) has exceptions for Sections 2.22, 2.23, 9.02(c) and 9.05(g)."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes, with conditions: a Subsidiary Guarantor is not released solely for ceasing to be Wholly-Owned unless it results from a bona fide JV disposition to a non-affiliate, not done to trigger release, and no Specified Event of Default exists.",
+        "section": "9.22(c)",
+        "quote": "no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary unless",
+        "confidence": "medium",
+        "note": "Excluded Subsidiary clause (a) covers non-Wholly-Owned Restricted Subsidiaries and 9.22(a)(i)(C) releases on becoming an Excluded Subsidiary. This may weaken the blocker, since a non-wholly owned guarantor could arguably be released on that basis."
+      }
+    ]
+  }
+}

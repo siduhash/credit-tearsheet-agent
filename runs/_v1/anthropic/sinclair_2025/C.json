@@ -1,0 +1,74 @@
+{
+  "group": "C",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:37:16.962Z",
+  "attempts": [
+    {
+      "ms": 6767,
+      "usage": {
+        "prompt_tokens": 4203,
+        "completion_tokens": 884,
+        "total_tokens": 5087,
+        "cost": 0.017246,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.017246,
+          "upstream_inference_prompt_cost": 0.008406,
+          "upstream_inference_completions_cost": 0.00884
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"C1\",\"found\":true,\"value\":\"Maximum First Out First Lien Leverage Ratio (First Out Debt net of unrestricted cash and Permitted Investments / Consolidated EBITDA for the Test Period)\",\"section\":\"6.10\",\"quote\":\"the Borrower will not permit the First Out First Lien Leverage Ratio as of the last day of a Test Period (commencing with the Test Period ending on or about June 30, 2025) to exceed 3.50 to 1.00\",\"confidence\":\"high\",\"note\":\"Ratio definition is in Section 1.1 \\\"First Out First Lien Leverage Ratio\\\". Section 7.02 calls it the \\\"Financial Performance Covenant\\\".\"},{\"field_id\":\"C2\",\"found\":true,\"value\":\"<= 3.50:1.00, first tested for the Test Period ending on or about June 30, 2025; no step-downs in the excerpts\",\"section\":\"6.10\",\"quote\":\"to exceed 3.50 to 1.00\",\"confidence\":\"high\",\"note\":\"No step-down language appears in Section 6.10 as excerpted.\"},{\"field_id\":\"C3\",\"found\":true,\"value\":\"Springing covenant for the benefit of the Revolving Lenders (waiver/amendment by Required Revolving Lenders). Tested at each Test Period end, but not applicable if Revolving Loans, Swingline Loans and Letters of Credit (cash collateralized or not) are <= 35% of the Revolving Credit Facility on that day.\",\"section\":\"6.10\",\"quote\":\"is equal to or less than 35% of the Revolving Credit Facility.\",\"confidence\":\"medium\",\"note\":\"Revolver-only benefit is inferred from the Required Revolving Lenders consent language. The text does not say whether undrawn or cash-collateralized letters of credit are excluded; the language reads \\\"whether cash collateralized or not\\\".\"},{\"field_id\":\"C4\",\"found\":true,\"value\":\"5 total over the life of the agreement; at least 2 fiscal quarters in every 4 consecutive quarters with no cure (so max 2 in any 4 quarters); cure amount capped at the amount needed to comply, so no overcure. The Cure Amount is added to Consolidated EBITDA.\",\"section\":\"7.02\",\"quote\":\"(i) in each four consecutive fiscal quarter period of the Borrower there shall be at least two fiscal quarters in which the Cure Right is not exercised, (ii) during the term of this Agreement, the Cure Right shall not be exercised more than five times\",\"confidence\":\"high\",\"note\":\"The no-overcure limit is in clause (iii): the Cure Amount shall be no greater than the amount required to comply.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "C1",
+        "found": true,
+        "value": "Maximum First Out First Lien Leverage Ratio (First Out Debt net of unrestricted cash and Permitted Investments / Consolidated EBITDA for the Test Period)",
+        "section": "6.10",
+        "quote": "the Borrower will not permit the First Out First Lien Leverage Ratio as of the last day of a Test Period (commencing with the Test Period ending on or about June 30, 2025) to exceed 3.50 to 1.00",
+        "confidence": "high",
+        "note": "Ratio definition is in Section 1.1 \"First Out First Lien Leverage Ratio\". Section 7.02 calls it the \"Financial Performance Covenant\"."
+      },
+      {
+        "field_id": "C2",
+        "found": true,
+        "value": "<= 3.50:1.00, first tested for the Test Period ending on or about June 30, 2025; no step-downs in the excerpts",
+        "section": "6.10",
+        "quote": "to exceed 3.50 to 1.00",
+        "confidence": "high",
+        "note": "No step-down language appears in Section 6.10 as excerpted."
+      },
+      {
+        "field_id": "C3",
+        "found": true,
+        "value": "Springing covenant for the benefit of the Revolving Lenders (waiver/amendment by Required Revolving Lenders). Tested at each Test Period end, but not applicable if Revolving Loans, Swingline Loans and Letters of Credit (cash collateralized or not) are <= 35% of the Revolving Credit Facility on that day.",
+        "section": "6.10",
+        "quote": "is equal to or less than 35% of the Revolving Credit Facility.",
+        "confidence": "medium",
+        "note": "Revolver-only benefit is inferred from the Required Revolving Lenders consent language. The text does not say whether undrawn or cash-collateralized letters of credit are excluded; the language reads \"whether cash collateralized or not\"."
+      },
+      {
+        "field_id": "C4",
+        "found": true,
+        "value": "5 total over the life of the agreement; at least 2 fiscal quarters in every 4 consecutive quarters with no cure (so max 2 in any 4 quarters); cure amount capped at the amount needed to comply, so no overcure. The Cure Amount is added to Consolidated EBITDA.",
+        "section": "7.02",
+        "quote": "(i) in each four consecutive fiscal quarter period of the Borrower there shall be at least two fiscal quarters in which the Cure Right is not exercised, (ii) during the term of this Agreement, the Cure Right shall not be exercised more than five times",
+        "confidence": "high",
+        "note": "The no-overcure limit is in clause (iii): the Cure Amount shall be no greater than the amount required to comply."
+      }
+    ]
+  }
+}

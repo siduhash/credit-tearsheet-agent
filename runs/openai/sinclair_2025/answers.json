@@ -1,0 +1,397 @@
+{
+  "agreement": "sinclair_2025",
+  "model": "openai/gpt-6.2-sol",
+  "provider": "OpenAI",
+  "answers": [
+    {
+      "field_id": "A1",
+      "found": true,
+      "value": "Sinclair Television Group, Inc.",
+      "section": "Preamble",
+      "quote": "SINCLAIR TELEVISION GROUP, INC., as the Borrower",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "preamble"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "A2",
+      "found": true,
+      "value": "Sinclair Broadcast Group, LLC",
+      "section": "Preamble",
+      "quote": "SINCLAIR BROADCAST GROUP, LLC, as Parent",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "preamble"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "A3",
+      "found": true,
+      "value": "JPMorgan Chase Bank, N.A.",
+      "section": "Preamble",
+      "quote": "JPMORGAN CHASE BANK, N.A., as Administrative Agent",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "preamble"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "A4",
+      "found": true,
+      "value": "2025-02-12",
+      "section": "Preamble",
+      "quote": "CREDIT AGREEMENT dated as of February 12, 2025",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "preamble"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "A5",
+      "found": true,
+      "value": "Revolving Commitments | revolver | 575 | 2030-02-12; springs to 91 days before maturity of any specified tranche with >$25mm then outstanding\nTerm B-6 Loans | term loan | 711.37337378 | 2029-12-31\nTerm B-7 Loans | term loan | 731.25 | 2030-12-31",
+      "section": "1.01 \"Revolving Maturity Date\"",
+      "quote": "“Revolving Maturity Date” means February 12, 2030;",
+      "confidence": "medium",
+      "note": "Section 2.01 establishes the facilities; closing amounts and term maturities are in the corresponding Section 1.01 definitions. The revolver springing test applies per tranche to the specified debt outstanding on the Effective Date: Term B-3 Loans, Term B-4 Loans, Existing Senior Unsecured Notes, First Out Facilities, 8.125% First Out First Lien Senior Secured Notes, and Second Out Debt. The test includes amendments, refinancings, and replacements and uses the applicable maturity as extended.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "B1",
+      "found": true,
+      "value": "Term B-6: S+330; Term B-7: S+410. No pricing grid or step-down.",
+      "section": "1.01 \"Applicable Rate\"",
+      "quote": "(b) with respect to any Term B-7 Loan, (i) 3.10% per annum in the case of an ABR Loan or (ii) 4.10% per annum in the case of a Term Benchmark Loan,",
+      "confidence": "medium",
+      "note": "Clause (a) sets the B-6 margin at 3.30%. The margins are added to Adjusted Term SOFR under 2.13(b). Separate 1-, 3- and 6-month benchmark adjustments are 11.448/26.161/42.826 bps for B-6 and 10/15/25 bps for B-7.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "B2",
+      "found": true,
+      "value": "S+200; no pricing grid.",
+      "section": "1.01 \"Applicable Rate\"",
+      "quote": "(c) with respect to any Revolving Loan, (i) 1.00% per annum in the case of an ABR Loan or (ii) 2.00% per annum in the case of a Term Benchmark Loan.",
+      "confidence": "high",
+      "note": "The margin is added to Adjusted Term SOFR under 2.13(b). Separate 1-, 3- and 6-month benchmark adjustments are 10/15/25 bps, respectively.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "B3",
+      "found": true,
+      "value": "0.00% (Term B-6 and Term B-7; applied to Adjusted Term SOFR).",
+      "section": "1.01 \"Floor\"",
+      "quote": "For the avoidance of doubt, the Floor for each of the Term B-6 Loans, Term B-7 Loans and Revolving Loans for each of the Adjusted Term SOFR Rate and Adjusted Daily Simple SOFR Rate shall be 0.00%.",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "B4",
+      "found": true,
+      "value": "50 bps p.a. until the §5.01(d) certificate is delivered. Thereafter by First Lien Leverage Ratio: >3.00x: 50 bps; >2.75x to ≤3.00x: 37.5 bps; ≤2.75x: 25 bps. The Agent or Required Lenders may apply 50 bps for late certification or a continuing Event of Default.",
+      "section": "1.01 \"Applicable Revolving Commitment Fee Rate\"",
+      "quote": "(B) if the First Lien Leverage Ratio as set forth in the most recent certificate of a Financial Officer received by the Administrative Agent pursuant to Section 5.01(d) is less than or equal to 3.00 to 1.00 and greater than 2.75 to 1.00, a percentage per annum equal to 0.375%",
+      "confidence": "medium",
+      "note": "Section 2.12(a) applies the fee to average daily unused commitments. Grid changes take effect on the first Business Day after certificate delivery.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "B5",
+      "found": true,
+      "value": "Term B-6 and Term B-7: 1.00% p.a. of original principal, paid quarterly (0.25% per installment) starting June 30, 2025; remaining balance due at each tranche’s maturity.",
+      "section": "2.10(a)",
+      "quote": "the Borrower shall repay Term B-6 Loan Borrowings and Term B-7 Loan Borrowings on the last Business Day of each of March, June, September and December (commencing on June 30, 2025)",
+      "confidence": "medium",
+      "note": "The annualized rate reflects four quarterly installments of 0.25% for each tranche under clauses (i)(A) and (ii)(A).",
+      "check": {
+        "status": "verified",
+        "where": "2.10"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "B6",
+      "found": true,
+      "value": "N/A — voluntary prepayments permitted at any time without premium or penalty; no soft call.",
+      "section": "2.11(a)(i)",
+      "quote": "The Borrower shall have the right at any time and from time to time to prepay any Borrowing in whole or in part, without premium or penalty.",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "2.11"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "C1",
+      "found": true,
+      "value": "First Out First Lien Leverage Ratio (maximum)",
+      "section": "6.10",
+      "quote": "the Borrower will not permit the First Out First Lien Leverage Ratio as of the last day of a Test Period (commencing with the Test Period ending on or about June 30, 2025) to exceed 3.50 to 1.00",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "6.10"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "C2",
+      "found": true,
+      "value": "<= 3.50:1.00 starting with the Test Period ending on or about June 30, 2025; no step-downs.",
+      "section": "6.10",
+      "quote": "the Borrower will not permit the First Out First Lien Leverage Ratio as of the last day of a Test Period (commencing with the Test Period ending on or about June 30, 2025) to exceed 3.50 to 1.00",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "6.10"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "C3",
+      "found": true,
+      "value": "Revolving Credit Facility only. Tested on the last day of each Test Period, starting with the period ending on or about June 30, 2025, only if aggregate Revolving Loans, Swingline Loans and Letters of Credit (including cash-collateralized letters of credit) exceed 35% of the Revolving Credit Facility.",
+      "section": "6.10",
+      "quote": "if on the last day of such Test Period the aggregate principal amount of Revolving Loans and/or Swingline Loans and/or Letters of Credit (whether cash collateralized or not) that are issued and/or outstanding) is equal to or less than 35% of the Revolving Credit Facility.",
+      "confidence": "medium",
+      "note": "Section 6.10 gives the Required Revolving Lenders written consent authority and states the usage threshold as an exception to testing.",
+      "check": {
+        "status": "verified",
+        "where": "6.10"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "C4",
+      "found": true,
+      "value": "5 cures total, no more than 2 in any 4 consecutive fiscal quarters, and no overcure.",
+      "section": "7.02",
+      "quote": "(ii) during the term of this Agreement, the Cure Right shall not be exercised more than five times and (iii) the Cure Amount shall be no greater than the amount required for purposes of complying with the Financial Performance Covenant and any amounts in excess thereof shall not be deemed to be a Cure Amount.",
+      "confidence": "medium",
+      "note": "Clause (i) requires at least two fiscal quarters without a cure in every four consecutive fiscal quarters.",
+      "check": {
+        "status": "verified",
+        "where": "7.2"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "D1",
+      "found": true,
+      "value": "20% of Consolidated EBITDA for the period, before clause (b) add-backs. Applies to post-Effective Date actions, excluding amounts already included in pre-Effective Date EBITDA and qualifying contractual retransmission revenue.",
+      "section": "1.1 \"Consolidated EBITDA\"",
+      "quote": "shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).",
+      "confidence": "high",
+      "note": "The revenue exception covers specifically identifiable and measurable contractual retransmission revenue from contracts acquired in Acquisition Transactions or broadcast-industry Investments. The cap also counts covered amounts otherwise included through Consolidated Net Income or other EBITDA adjustments.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "D2",
+      "found": false,
+      "value": "",
+      "section": "",
+      "quote": "",
+      "confidence": "medium",
+      "note": "Clause (b)’s 12-full-month window after final consummation governs which actions qualify, not when the projected savings must be realized. Qualifying savings may be added back until fully realized, net of actual benefits.",
+      "check": {
+        "status": "no_answer"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "E1",
+      "found": true,
+      "value": "No unrestricted fixed or EBITDA grower basket. Non-ratio capacity equals outstanding principal of the 5.125% Senior Unsecured Notes, solely to prepay an equal or greater principal amount of those notes substantially concurrently.",
+      "section": "1.01 \"Incremental Cap\"",
+      "quote": "solely to the extent the proceeds of such Indebtedness are used to prepay an equal or greater principal amount of the 5.125% Senior Unsecured Notes substantially concurrently with the incurrence of such Indebtedness",
+      "confidence": "high",
+      "note": "Clause (a) measures capacity by the notes outstanding at incurrence. Section 2.20(b)(D) requires incremental term loan proceeds using this capacity to be applied to repurchase or redeem those notes.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "E2",
+      "found": true,
+      "value": "Second Out: First Lien Leverage Ratio ≤ 3.75:1.00; Junior Lien: Secured Leverage Ratio ≤ 5.00:1.00; unsecured: Total Leverage Ratio ≤ 7.00:1.00 or Interest Coverage Ratio ≥ 2.00:1.00. Each test permits no worse than the pre-transaction ratio for Permitted Acquisitions or other permitted or not prohibited Investments.",
+      "section": "1.01 \"Incremental Cap\"",
+      "quote": "to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior",
+      "confidence": "medium",
+      "note": "The quote shows the Second Out threshold and the start of its no-worse-than alternative. Clause (b) separately specifies the Junior Lien and unsecured tests and their corresponding alternatives.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "E3",
+      "found": false,
+      "value": "",
+      "section": "",
+      "quote": "",
+      "confidence": "medium",
+      "note": "Section 2.20(b)(B) leaves any MFN terms to the Borrower and the applicable Additional Lenders, subject to prevailing market rates. It sets no contractual yield cushion, sunset or exceptions.",
+      "check": {
+        "status": "no_answer"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "E4",
+      "found": true,
+      "value": "$125mm outstanding cap for the Borrower and Subsidiary Loan Parties. Junior Lien and related maturity, pricing and terms restrictions apply, except for up to $50mm of ordinary-course debt within the cap.",
+      "section": "6.01(a)(xiv)",
+      "quote": "Indebtedness of the Borrower and the Subsidiary Loan Parties; provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000;",
+      "confidence": "medium",
+      "note": "The $50mm ordinary-course carveout waives conditions (A)–(D), not the affiliate funding restriction or the prohibition on priming financings and liability management transactions.",
+      "check": {
+        "status": "verified",
+        "where": "6.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "F1",
+      "found": true,
+      "value": "$25mm aggregate for RPs to Parent, shared with junior debt prepayments under §6.08(b)(iv)(A); pro forma First Lien Leverage Ratio ≤3.50x and no continuing or resulting specified Event of Default.",
+      "section": "6.08(a)(viii)(A)",
+      "quote": "(A) an amount at the time of making any such Restricted Payment and together with any other Restricted Payment made utilizing this subclause (A) and amounts utilized under Section 6.08(b)(iv)(A), not to exceed $25,000,000,",
+      "confidence": "medium",
+      "note": "The same clause separately permits use of unapplied Available Amount and Available Equity Amount. The specified Events of Default are under §7.01(a), (b), (h) and (i).",
+      "check": {
+        "status": "verified",
+        "where": "6.8"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "F2",
+      "found": true,
+      "value": "No separate starter; Cumulative EBITDA less 1.4x Cumulative Consolidated Interest Expense + capped returns on Available Amount investments + qualifying Unrestricted Subsidiary investments upon redesignation or merger (lesser of current and original FMV) + Unrestricted Subsidiary disposition Net Proceeds + distributions/returns from Unrestricted Subsidiaries not in CNI + Retained Declined Proceeds since Effective Date.",
+      "section": "1.01 \"Available Amount\"",
+      "quote": "“Available Amount,” means, on any date of determination, a cumulative amount equal to (without duplication): (a) Cumulative EBITDA less 1.4 times Cumulative Consolidated Interest Expense,",
+      "confidence": "medium",
+      "note": "Build components are calculated without duplication. Returns on Available Amount investments are capped at the amount invested. Available Equity Amount is separately defined.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "F3",
+      "found": true,
+      "value": "50% / 25% / 0% at First Lien Leverage Ratio >4.00x / >3.00x to ≤4.00x / ≤3.00x. Applies to FY2025 ECF; thereafter applies to year-end Test Period ECF, divided by two. Only amounts above $25mm after eligible offsets are swept.",
+      "section": "2.11(d); 1.01 \"ECF Percentage\"",
+      "quote": "(a) greater than 4.00 to 1.00, 50% of Excess Cash Flow for such fiscal year, (b) greater than 3.00 to 1.00 but less than or equal to 4.00 to 1.00, 25% of Excess Cash Flow for such fiscal year and (c) equal to or less than 3.00 to 1.00, 0% of Excess Cash Flow for such fiscal year.",
+      "confidence": "medium",
+      "note": "Applies ratably to Term B-6 and B-7 Loans, subject to the First Out priority rule in §2.11(h). The ratio is measured before the mandatory prepayment but after qualifying voluntary prepayments.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "F4",
+      "found": true,
+      "value": "100% of qualifying Net Proceeds; no leverage step-down in §2.11(c). Reinvest within 365 days of receipt, or within 545 days if committed within 365 days. Subject to permitted First Out/Second Out debt allocations and First Out priority.",
+      "section": "2.11(c)",
+      "quote": "except to the extent of any such Net Proceeds therefrom that have not been so invested (or agreed or committed to be invested) by the end of such 365 day period (or if agreed or committed to be so invested within such 365 day period, have not been so invested within 545 days after receipt thereof),",
+      "confidence": "low",
+      "note": "The definition of Prepayment Event is omitted, so the scope of covered asset sales and any exclusions cannot be verified. Section 2.11(c) requires prepayment equal to Net Proceeds, subject to its exceptions and §2.11(h).",
+      "check": {
+        "status": "verified",
+        "where": "2.11"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "G1",
+      "found": true,
+      "value": "Yes — Material IP generally cannot be transferred or exclusively licensed to non-guarantors, or moved outside the guarantor group by designation. Exceptions include permitted bona fide non-affiliate cash sales and ordinary-course joint ventures.",
+      "section": "5.15(c)",
+      "quote": "and in no event shall the Borrower or any of its Restricted Subsidiaries sell, transfer or otherwise dispose of any Covered Assets (in each case, whether pursuant to a sale, lease, license, transfer, Investment, Restricted Payment, dividend or otherwise or relating to the exclusive rights thereto) to any Person that is neither a Guarantor nor the Borrower",
+      "confidence": "medium",
+      "note": "The prohibition on non-guarantors holding Covered Assets also limits designation. Non-exclusive licenses are expressly permitted.",
+      "check": {
+        "status": "verified",
+        "where": "5.15"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "G2",
+      "found": true,
+      "value": "Yes, with exceptions — Payment or lien subordination generally requires each affected lender’s consent; pro rata sharing changes require each directly and adversely affected lender’s consent. Lowering First Out or Second Out payment priority has a separate >90% affected-exposure threshold plus Required Revolving and Required Term Loan Lender consent.",
+      "section": "9.02(c)(viii)–(x)",
+      "quote": "(viii) change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby",
+      "confidence": "medium",
+      "note": "Section 9.02(c)(ix) waives its consent thresholds if all affected lenders can participate pro rata in the senior debt on equal principal terms and Required Revolving Lenders consent. Operation-of-law and qualifying bankruptcy financings are excepted from lien-subordination protection. Certain buyback, incremental and refinancing amendments to Section 2.18(c) have a separate consent rule.",
+      "check": {
+        "status": "verified",
+        "where": "9.2"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "G3",
+      "found": true,
+      "value": "Yes — Loss of wholly owned status alone does not release a subsidiary guarantor. Release on that basis requires a permitted bona fide ordinary-course joint venture with a non-affiliate third party and a permitted deemed investment.",
+      "section": "9.14",
+      "quote": "if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents",
+      "confidence": "high",
+      "note": "The final paragraph limits the earlier borrower-requested release provision and independently bars releases in connection with or in furtherance of a Priming Financing/Liability Management Transaction.",
+      "check": {
+        "status": "verified",
+        "where": "9.14"
+      },
+      "route": "auto"
+    }
+  ]
+}

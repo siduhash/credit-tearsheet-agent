@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:37:36.567Z",
+  "attempts": [
+    {
+      "ms": 9590,
+      "usage": {
+        "prompt_tokens": 12924,
+        "completion_tokens": 707,
+        "total_tokens": 13631,
+        "cost": 0.0393785,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 12921,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0393785,
+          "upstream_inference_prompt_cost": 0.0323085,
+          "upstream_inference_completions_cost": 0.00707
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 142,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"G1\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"Material Intellectual Property is defined, but the excerpts do not establish a specific blocker on transfers or exclusive licenses to Unrestricted Subsidiaries or on designation of an IP-holding subsidiary. Sections 5.15 (designation) and 6.05 (dispositions) were not provided.\"\n    },\n    {\n      \"field_id\": \"G2\",\n      \"found\": true,\n      \"value\": \"Yes, with exceptions — Payment and lien subordination generally require each affected lender’s consent; specified pro rata changes require each directly and adversely affected lender’s written consent. Lowering First Out or Second Out payment priority has a separate >90% affected-exposure threshold plus Required Revolving and Required Term Loan Lender consents.\",\n      \"section\": \"9.02(c)(viii)–(x)\",\n      \"quote\": \"change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby\",\n      \"confidence\": \"medium\",\n      \"note\": \"Clause (ix) permits an exception if all affected lenders are offered pro rata participation in the senior debt on equal principal treatment and Required Revolving Lenders consent. Lien subordination also has operation-of-law and qualifying bankruptcy financing exceptions. Certain buyback, incremental and refinancing changes to Section 2.18(c) require only Required Lender approval, if approval is required.\"\n    },\n    {\n      \"field_id\": \"G3\",\n      \"found\": true,\n      \"value\": \"Yes — Loss of wholly owned status alone does not release a guarantor. Release on that basis requires a borrower request, a permitted bona fide ordinary-course joint venture with a non-affiliate third party, and capacity for the deemed retained investment.\",\n      \"section\": \"9.14\",\n      \"quote\": \"if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 9.14 also bars releases in connection with or in furtherance of a Priming Financing/Liability Management Transaction or through otherwise becoming an Excluded Subsidiary for the purpose of releasing the guarantee.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Material Intellectual Property is defined, but the excerpts do not establish a specific blocker on transfers or exclusive licenses to Unrestricted Subsidiaries or on designation of an IP-holding subsidiary. Sections 5.15 (designation) and 6.05 (dispositions) were not provided."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes, with exceptions — Payment and lien subordination generally require each affected lender’s consent; specified pro rata changes require each directly and adversely affected lender’s written consent. Lowering First Out or Second Out payment priority has a separate >90% affected-exposure threshold plus Required Revolving and Required Term Loan Lender consents.",
+        "section": "9.02(c)(viii)–(x)",
+        "quote": "change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby",
+        "confidence": "medium",
+        "note": "Clause (ix) permits an exception if all affected lenders are offered pro rata participation in the senior debt on equal principal treatment and Required Revolving Lenders consent. Lien subordination also has operation-of-law and qualifying bankruptcy financing exceptions. Certain buyback, incremental and refinancing changes to Section 2.18(c) require only Required Lender approval, if approval is required."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes — Loss of wholly owned status alone does not release a guarantor. Release on that basis requires a borrower request, a permitted bona fide ordinary-course joint venture with a non-affiliate third party, and capacity for the deemed retained investment.",
+        "section": "9.14",
+        "quote": "if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents",
+        "confidence": "medium",
+        "note": "Section 9.14 also bars releases in connection with or in furtherance of a Priming Financing/Liability Management Transaction or through otherwise becoming an Excluded Subsidiary for the purpose of releasing the guarantee."
+      }
+    ]
+  }
+}

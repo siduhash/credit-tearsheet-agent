@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:46:11.659Z",
+  "attempts": [
+    {
+      "ms": 7833,
+      "usage": {
+        "prompt_tokens": 9224,
+        "completion_tokens": 644,
+        "total_tokens": 9868,
+        "cost": 0.0294985,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 9221,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0294985,
+          "upstream_inference_prompt_cost": 0.0230585,
+          "upstream_inference_completions_cost": 0.00644
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 49,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"A1\",\n      \"found\": true,\n      \"value\": \"Ranpak Corp.; Ranpak B.V.\",\n      \"section\": \"Title page\",\n      \"quote\": \"Ranpak Corp., as the Initial U.S. Borrower, RANPAK B.V., as the Initial Dutch Borrower\",\n      \"confidence\": \"high\",\n      \"note\": \"These are the two initial borrowers; the definition of “Borrower” also covers any Additional Borrower, but none is named in the excerpts.\"\n    },\n    {\n      \"field_id\": \"A2\",\n      \"found\": true,\n      \"value\": \"RANGER PLEDGOR LLC\",\n      \"section\": \"Preamble\",\n      \"quote\": \"RANGER PLEDGOR LLC, a Delaware limited liability company (“Initial Holdings”)\",\n      \"confidence\": \"high\",\n      \"note\": \"The agreement names RANGER PLEDGOR LLC as Initial Holdings. The separate definition of “Parent” does not identify another party to the agreement.\"\n    },\n    {\n      \"field_id\": \"A3\",\n      \"found\": true,\n      \"value\": \"UBS AG, Stamford Branch\",\n      \"section\": \"Preamble\",\n      \"quote\": \"UBS AG, Stamford Branch (“UBS”), in its capacities as the Swingline Lender and as administrative agent for the Lenders and collateral agent for the Secured Parties\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A4\",\n      \"found\": true,\n      \"value\": \"2024-12-19\",\n      \"section\": \"Preamble\",\n      \"quote\": \"FIRST LIEN CREDIT AGREEMENT, dated as of December 19, 2024 (this “Agreement”)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A5\",\n      \"found\": true,\n      \"value\": \"Initial U.S. Borrower Term Loans | term loan | $250mm | 7 years after Closing Date\\nInitial Dutch Borrower Term Loans | term loan | $160mm | 7 years after Closing Date\\nInitial Revolving Facility | revolver | $50mm | 5 years after Closing Date\",\n      \"section\": \"2.01(a); 1.01 \\\"Initial Term Loan Maturity Date\\\"\",\n      \"quote\": \"“Initial Term Loan Maturity Date” means the date that is seven years after the Closing Date.\",\n      \"confidence\": \"medium\",\n      \"note\": \"The closing amounts come from the respective commitment definitions in 1.01. The separate “Initial Revolving Credit Maturity Date” definition sets the revolver maturity at five years after the Closing Date.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Ranpak Corp.; Ranpak B.V.",
+        "section": "Title page",
+        "quote": "Ranpak Corp., as the Initial U.S. Borrower, RANPAK B.V., as the Initial Dutch Borrower",
+        "confidence": "high",
+        "note": "These are the two initial borrowers; the definition of “Borrower” also covers any Additional Borrower, but none is named in the excerpts."
+      },
+      {
+        "field_id": "A2",
+        "found": true,
+        "value": "RANGER PLEDGOR LLC",
+        "section": "Preamble",
+        "quote": "RANGER PLEDGOR LLC, a Delaware limited liability company (“Initial Holdings”)",
+        "confidence": "high",
+        "note": "The agreement names RANGER PLEDGOR LLC as Initial Holdings. The separate definition of “Parent” does not identify another party to the agreement."
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "UBS AG, Stamford Branch",
+        "section": "Preamble",
+        "quote": "UBS AG, Stamford Branch (“UBS”), in its capacities as the Swingline Lender and as administrative agent for the Lenders and collateral agent for the Secured Parties",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2024-12-19",
+        "section": "Preamble",
+        "quote": "FIRST LIEN CREDIT AGREEMENT, dated as of December 19, 2024 (this “Agreement”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "Initial U.S. Borrower Term Loans | term loan | $250mm | 7 years after Closing Date\nInitial Dutch Borrower Term Loans | term loan | $160mm | 7 years after Closing Date\nInitial Revolving Facility | revolver | $50mm | 5 years after Closing Date",
+        "section": "2.01(a); 1.01 \"Initial Term Loan Maturity Date\"",
+        "quote": "“Initial Term Loan Maturity Date” means the date that is seven years after the Closing Date.",
+        "confidence": "medium",
+        "note": "The closing amounts come from the respective commitment definitions in 1.01. The separate “Initial Revolving Credit Maturity Date” definition sets the revolver maturity at five years after the Closing Date."
+      }
+    ]
+  }
+}

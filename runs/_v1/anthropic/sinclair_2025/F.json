@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:37:26.495Z",
+  "attempts": [
+    {
+      "ms": 7583,
+      "usage": {
+        "prompt_tokens": 28039,
+        "completion_tokens": 1262,
+        "total_tokens": 29301,
+        "cost": 0.068698,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.068698,
+          "upstream_inference_prompt_cost": 0.056078,
+          "upstream_inference_completions_cost": 0.01262
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"F1\",\"found\":true,\"value\":\"Fixed $25mm general basket (6.08(a)(viii)(A), shared with Junior Debt Prepayment basket 6.08(b)(iv)(A)); no EBITDA grower. Separate ratio RP basket: unlimited if First Lien Leverage Ratio <= 3.00x and no payment/bankruptcy EoD.\",\"section\":\"6.08(a)(viii)\",\"quote\":\"an amount at the time of making any such Restricted Payment and together with any other Restricted Payment made utilizing this subclause (A) and amounts utilized under Section 6.08(b)(iv)(A), not to exceed $25,000,000\",\"confidence\":\"medium\",\"note\":\"Fixed-dollar basket is shared with the junior debt basket. Ratio basket is in 6.08(a)(xiv). Basket (viii) is limited to payments to Parent.\"},{\"field_id\":\"F2\",\"found\":true,\"value\":\"No fixed starter. Available Amount = Cumulative EBITDA less 1.4x Cumulative Consolidated Interest Expense; + returns on Investments made with the Available Amount; + re-designated Unrestricted Subsidiary Investments; + Net Proceeds of Unrestricted Subsidiary sales; + dividends from Unrestricted Subsidiaries; + Retained Declined Proceeds. Usable for RPs at First Lien Leverage <= 3.50x, no payment/bankruptcy EoD.\",\"section\":\"1.1 \\\"Available Amount\\\"\",\"quote\":\"“Available Amount,” means, on any date of determination, a cumulative amount equal to (without duplication): (a) Cumulative EBITDA less 1.4 times Cumulative Consolidated Interest Expense\",\"confidence\":\"medium\",\"note\":\"Available Equity Amount is a separate builder and its definition is not in the excerpts. Cumulative EBITDA is not defined in the excerpts.\"},{\"field_id\":\"F3\",\"found\":true,\"value\":\"50% / 25% / 0% of Excess Cash Flow at First Lien Leverage Ratio > 4.00x / >3.00x to <=4.00x / <=3.00x. Applied to Term B-6 and B-7 Loans; $25mm minimum threshold, reduced by voluntary prepayments.\",\"section\":\"1.1 \\\"ECF Percentage\\\"\",\"quote\":\"(a) greater than 4.00 to 1.00, 50% of Excess Cash Flow for such fiscal year, (b) greater than 3.00 to 1.00 but less than or equal to 4.00 to 1.00, 25% of Excess Cash Flow for such fiscal year and (c) equal to or less than 3.00 to 1.00, 0% of Excess Cash Flow for such fiscal year.\",\"confidence\":\"high\",\"note\":\"Sweep in 2.11(d) is 'divided by two' for years after FY2025 and has a $25mm threshold. The 2.11(d) text is ambiguous on how the halving works.\"},{\"field_id\":\"F4\",\"found\":true,\"value\":\"100% of Net Proceeds, no leverage step-downs. 365-day reinvestment period (+180 days to 545 days if committed within the 365 days). Prepay within 10 Business Days of receipt.\",\"section\":\"2.11(c)\",\"quote\":\"if the Borrower and its Restricted Subsidiaries invest (or commit to invest) the Net Proceeds from such event (or a portion thereof) within 365 days after receipt of such Net Proceeds\",\"confidence\":\"high\",\"note\":\"Reinvestment right applies to clause (a) Prepayment Events (asset sales). The Prepayment Event definition is not in the excerpts. Pro rata sharing with First Out/Second Out Debt is permitted.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": true,
+        "value": "Fixed $25mm general basket (6.08(a)(viii)(A), shared with Junior Debt Prepayment basket 6.08(b)(iv)(A)); no EBITDA grower. Separate ratio RP basket: unlimited if First Lien Leverage Ratio <= 3.00x and no payment/bankruptcy EoD.",
+        "section": "6.08(a)(viii)",
+        "quote": "an amount at the time of making any such Restricted Payment and together with any other Restricted Payment made utilizing this subclause (A) and amounts utilized under Section 6.08(b)(iv)(A), not to exceed $25,000,000",
+        "confidence": "medium",
+        "note": "Fixed-dollar basket is shared with the junior debt basket. Ratio basket is in 6.08(a)(xiv). Basket (viii) is limited to payments to Parent."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "No fixed starter. Available Amount = Cumulative EBITDA less 1.4x Cumulative Consolidated Interest Expense; + returns on Investments made with the Available Amount; + re-designated Unrestricted Subsidiary Investments; + Net Proceeds of Unrestricted Subsidiary sales; + dividends from Unrestricted Subsidiaries; + Retained Declined Proceeds. Usable for RPs at First Lien Leverage <= 3.50x, no payment/bankruptcy EoD.",
+        "section": "1.1 \"Available Amount\"",
+        "quote": "“Available Amount,” means, on any date of determination, a cumulative amount equal to (without duplication): (a) Cumulative EBITDA less 1.4 times Cumulative Consolidated Interest Expense",
+        "confidence": "medium",
+        "note": "Available Equity Amount is a separate builder and its definition is not in the excerpts. Cumulative EBITDA is not defined in the excerpts."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% of Excess Cash Flow at First Lien Leverage Ratio > 4.00x / >3.00x to <=4.00x / <=3.00x. Applied to Term B-6 and B-7 Loans; $25mm minimum threshold, reduced by voluntary prepayments.",
+        "section": "1.1 \"ECF Percentage\"",
+        "quote": "(a) greater than 4.00 to 1.00, 50% of Excess Cash Flow for such fiscal year, (b) greater than 3.00 to 1.00 but less than or equal to 4.00 to 1.00, 25% of Excess Cash Flow for such fiscal year and (c) equal to or less than 3.00 to 1.00, 0% of Excess Cash Flow for such fiscal year.",
+        "confidence": "high",
+        "note": "Sweep in 2.11(d) is 'divided by two' for years after FY2025 and has a $25mm threshold. The 2.11(d) text is ambiguous on how the halving works."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% of Net Proceeds, no leverage step-downs. 365-day reinvestment period (+180 days to 545 days if committed within the 365 days). Prepay within 10 Business Days of receipt.",
+        "section": "2.11(c)",
+        "quote": "if the Borrower and its Restricted Subsidiaries invest (or commit to invest) the Net Proceeds from such event (or a portion thereof) within 365 days after receipt of such Net Proceeds",
+        "confidence": "high",
+        "note": "Reinvestment right applies to clause (a) Prepayment Events (asset sales). The Prepayment Event definition is not in the excerpts. Pro rata sharing with First Out/Second Out Debt is permitted."
+      }
+    ]
+  }
+}

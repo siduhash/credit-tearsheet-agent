@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:49:29.327Z",
+  "attempts": [
+    {
+      "ms": 85156,
+      "usage": {
+        "prompt_tokens": 16974,
+        "completion_tokens": 6999,
+        "total_tokens": 23973,
+        "cost": 0.155907,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.155907,
+          "upstream_inference_prompt_cost": 0.050922,
+          "upstream_inference_completions_cost": 0.104985
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6025,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"F1\", \"found\": true, \"value\": \"$25mm (shared with Junior Debt Prepayments under Section 6.08(b)(iv)(A)), subject to Pro Forma First Lien Leverage Ratio <= 3.50:1.00 and no payment or bankruptcy Event of Default.\", \"section\": \"6.08(a)(viii)(A)\", \"quote\": \"(A) an amount at the time of making any such Restricted Payment and together with any other Restricted Payment made utilizing this subclause (A) and amounts utilized under Section 6.08(b)(iv)(A), not to exceed $25,000,000\", \"confidence\": \"high\", \"note\": \"Shared dollar basket with Section 6.08(b)(iv)(A); Section 6.08(a)(viii) conditions both subclauses (A) and (B) on First Lien Leverage Ratio <= 3.50:1.00 and no Event of Default under Section 7.01(a), (b), (h) or (i).\"}, {\"field_id\": \"F2\", \"found\": true, \"value\": \"No starter; builder: Cumulative EBITDA less 1.4x Cumulative Consolidated Interest Expense; + returns on Available Amount Investments, Unrestricted Subsidiary redesignations/mergers, Net Proceeds from Unrestricted Subsidiary Dispositions, Unrestricted Subsidiary dividends/distributions, and Retained Declined Proceeds.\", \"section\": \"1.01 \\\"Available Amount\\\"\", \"quote\": \"“Available Amount,” means, on any date of determination, a cumulative amount equal to (without duplication): (a) Cumulative EBITDA less 1.4 times Cumulative Consolidated Interest Expense\", \"confidence\": \"high\", \"note\": \"No fixed starter amount in Available Amount; equity proceeds and capital contributions are tracked separately under the Available Equity Amount definition.\"}, {\"field_id\": \"F3\", \"found\": true, \"value\": \"50% / 25% / 0% at First Lien Leverage Ratio > 4.00x / > 3.00x to <= 4.00x / <= 3.00x; $25mm threshold (only excess swept); commences FYE 12/31/2025 (subsequent years use 2-year Test Period ECF divided by 2).\", \"section\": \"2.11(d); 1.01 \\\"ECF Percentage\\\"\", \"quote\": \"(a) greater than 4.00 to 1.00, 50% of Excess Cash Flow for such fiscal year, (b) greater than 3.00 to 1.00 but less than or equal to 4.00 to 1.00, 25% of Excess Cash Flow for such fiscal year and (c) equal to or less than 3.00 to 1.00, 0% of Excess Cash Flow for such fiscal year.\", \"confidence\": \"high\", \"note\": \"Applies ratably to Term B-6 and Term B-7 Loans; reduced by specified voluntary prepayments and repurchases under Section 2.11(d) and subject to First Out Debt priority under Section 2.11(h).\"}, {\"field_id\": \"F4\", \"found\": true, \"value\": \"100% of Net Proceeds (no step-downs in Section 2.11(c)), 365-day reinvestment period (extended to 545 days, i.e. +180 days, if committed within 365 days); no Second Out prepayment required until First Out Debt is repaid in full.\", \"section\": \"2.11(c)\", \"quote\": \"by the end of such 365 day period (or if agreed or committed to be so invested within such 365 day period, have not been so invested within 545 days after receipt thereof), at which time a prepayment shall be required in an amount equal to such Net Proceeds that have not been so invested (or committed to be invested)\", \"confidence\": \"medium\", \"note\": \"The definition of Prepayment Event is omitted from the provided excerpts, so any asset-sale de minimis threshold or step-downs contained in that definition cannot be verified. Pro rata sharing with First Out/Second Out Debt and First Out Debt priority apply per Sections 2.11(c) and 2.11(h).\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": true,
+        "value": "$25mm (shared with Junior Debt Prepayments under Section 6.08(b)(iv)(A)), subject to Pro Forma First Lien Leverage Ratio <= 3.50:1.00 and no payment or bankruptcy Event of Default.",
+        "section": "6.08(a)(viii)(A)",
+        "quote": "(A) an amount at the time of making any such Restricted Payment and together with any other Restricted Payment made utilizing this subclause (A) and amounts utilized under Section 6.08(b)(iv)(A), not to exceed $25,000,000",
+        "confidence": "high",
+        "note": "Shared dollar basket with Section 6.08(b)(iv)(A); Section 6.08(a)(viii) conditions both subclauses (A) and (B) on First Lien Leverage Ratio <= 3.50:1.00 and no Event of Default under Section 7.01(a), (b), (h) or (i)."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "No starter; builder: Cumulative EBITDA less 1.4x Cumulative Consolidated Interest Expense; + returns on Available Amount Investments, Unrestricted Subsidiary redesignations/mergers, Net Proceeds from Unrestricted Subsidiary Dispositions, Unrestricted Subsidiary dividends/distributions, and Retained Declined Proceeds.",
+        "section": "1.01 \"Available Amount\"",
+        "quote": "“Available Amount,” means, on any date of determination, a cumulative amount equal to (without duplication): (a) Cumulative EBITDA less 1.4 times Cumulative Consolidated Interest Expense",
+        "confidence": "high",
+        "note": "No fixed starter amount in Available Amount; equity proceeds and capital contributions are tracked separately under the Available Equity Amount definition."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% at First Lien Leverage Ratio > 4.00x / > 3.00x to <= 4.00x / <= 3.00x; $25mm threshold (only excess swept); commences FYE 12/31/2025 (subsequent years use 2-year Test Period ECF divided by 2).",
+        "section": "2.11(d); 1.01 \"ECF Percentage\"",
+        "quote": "(a) greater than 4.00 to 1.00, 50% of Excess Cash Flow for such fiscal year, (b) greater than 3.00 to 1.00 but less than or equal to 4.00 to 1.00, 25% of Excess Cash Flow for such fiscal year and (c) equal to or less than 3.00 to 1.00, 0% of Excess Cash Flow for such fiscal year.",
+        "confidence": "high",
+        "note": "Applies ratably to Term B-6 and Term B-7 Loans; reduced by specified voluntary prepayments and repurchases under Section 2.11(d) and subject to First Out Debt priority under Section 2.11(h)."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% of Net Proceeds (no step-downs in Section 2.11(c)), 365-day reinvestment period (extended to 545 days, i.e. +180 days, if committed within 365 days); no Second Out prepayment required until First Out Debt is repaid in full.",
+        "section": "2.11(c)",
+        "quote": "by the end of such 365 day period (or if agreed or committed to be so invested within such 365 day period, have not been so invested within 545 days after receipt thereof), at which time a prepayment shall be required in an amount equal to such Net Proceeds that have not been so invested (or committed to be invested)",
+        "confidence": "medium",
+        "note": "The definition of Prepayment Event is omitted from the provided excerpts, so any asset-sale de minimis threshold or step-downs contained in that definition cannot be verified. Pro rata sharing with First Out/Second Out Debt and First Out Debt priority apply per Sections 2.11(c) and 2.11(h)."
+      }
+    ]
+  }
+}

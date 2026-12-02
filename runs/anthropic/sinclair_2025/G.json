@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:46:01.356Z",
+  "attempts": [
+    {
+      "ms": 7668,
+      "usage": {
+        "prompt_tokens": 22164,
+        "completion_tokens": 1165,
+        "total_tokens": 23329,
+        "cost": 0.055978,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.055978,
+          "upstream_inference_prompt_cost": 0.044328,
+          "upstream_inference_completions_cost": 0.01165
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"G1\",\"found\":true,\"value\":\"Yes – Section 5.15(c) bars anyone other than the Borrower or a Guarantor from holding Material IP and bars any sale, transfer, license or Investment of Covered Assets to non-Guarantors, with carve-outs for cash sales to third parties, ordinary-course JVs, non-exclusive licenses and receivables financings.\",\"section\":\"5.15(c)\",\"quote\":\"in no event shall any Persons that are not the Borrower or any Guarantor hold Material Intellectual Property, Material Broadcast Licenses or any other assets owned (prior to the relevant event or transaction) by the Borrower or any other Guarantor\",\"confidence\":\"high\",\"note\":\"Excerpt of 5.15 is partial (begins mid-sentence), but clause (c) is complete. Covered Assets include Material IP; the restriction covers transfer by sale, lease, license, Investment, dividend, and so on. Exceptions: bona fide cash sale to a non-affiliate third party, an ordinary-course JV with a non-affiliate, non-exclusive licensing, and receivables financings.\"},{\"field_id\":\"G2\",\"found\":true,\"value\":\"Yes – each affected Lender must consent to subordination of Loans in payment or lien priority, and each directly and adversely affected Lender to changes in pro rata sharing (2.18(c)). Changes lowering First/Second Out payment priority need 90% of affected Lenders.\",\"section\":\"9.02(c)\",\"quote\":\"(viii) change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby\",\"confidence\":\"high\",\"note\":\"Clause (ix)(A) and (B) require the consent of each affected Lender for payment and lien subordination, with an exception for operation of law and Section 364 DIP financings. Waterfall changes under (ix)(C) need only 90% of affected Lenders. An exception allows the Required Lenders alone to modify 2.18(c) for buybacks, Incremental Facility Amendments and Refinancing Amendments. A proviso lets such changes go through if all affected Lenders may participate pro rata and Required Revolving Lenders consent.\"},{\"field_id\":\"G3\",\"found\":true,\"value\":\"Yes – a Subsidiary Loan Party that ceases to be wholly-owned is not released unless the transaction is a bona fide ordinary-course JV with a non-affiliate third party and otherwise permitted. It also cannot be released merely by becoming an Excluded Subsidiary.\",\"section\":\"9.14\",\"quote\":\"if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents unless the transaction or transactions that caused such Subsidiary Loan Party to cease to be wholly-owned by the Borrower or a Subsidiary Loan Party is in connection with a bona fide joint venture in the ordinary course of business\",\"confidence\":\"high\",\"note\":\"Release on loss of wholly-owned status is permitted only for a bona fide third-party JV. The Borrower is deemed to make a new Investment on release, which must be permitted. Clause (iii) separately bars release merely from becoming an Excluded Subsidiary.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes – Section 5.15(c) bars anyone other than the Borrower or a Guarantor from holding Material IP and bars any sale, transfer, license or Investment of Covered Assets to non-Guarantors, with carve-outs for cash sales to third parties, ordinary-course JVs, non-exclusive licenses and receivables financings.",
+        "section": "5.15(c)",
+        "quote": "in no event shall any Persons that are not the Borrower or any Guarantor hold Material Intellectual Property, Material Broadcast Licenses or any other assets owned (prior to the relevant event or transaction) by the Borrower or any other Guarantor",
+        "confidence": "high",
+        "note": "Excerpt of 5.15 is partial (begins mid-sentence), but clause (c) is complete. Covered Assets include Material IP; the restriction covers transfer by sale, lease, license, Investment, dividend, and so on. Exceptions: bona fide cash sale to a non-affiliate third party, an ordinary-course JV with a non-affiliate, non-exclusive licensing, and receivables financings."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes – each affected Lender must consent to subordination of Loans in payment or lien priority, and each directly and adversely affected Lender to changes in pro rata sharing (2.18(c)). Changes lowering First/Second Out payment priority need 90% of affected Lenders.",
+        "section": "9.02(c)",
+        "quote": "(viii) change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby",
+        "confidence": "high",
+        "note": "Clause (ix)(A) and (B) require the consent of each affected Lender for payment and lien subordination, with an exception for operation of law and Section 364 DIP financings. Waterfall changes under (ix)(C) need only 90% of affected Lenders. An exception allows the Required Lenders alone to modify 2.18(c) for buybacks, Incremental Facility Amendments and Refinancing Amendments. A proviso lets such changes go through if all affected Lenders may participate pro rata and Required Revolving Lenders consent."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes – a Subsidiary Loan Party that ceases to be wholly-owned is not released unless the transaction is a bona fide ordinary-course JV with a non-affiliate third party and otherwise permitted. It also cannot be released merely by becoming an Excluded Subsidiary.",
+        "section": "9.14",
+        "quote": "if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents unless the transaction or transactions that caused such Subsidiary Loan Party to cease to be wholly-owned by the Borrower or a Subsidiary Loan Party is in connection with a bona fide joint venture in the ordinary course of business",
+        "confidence": "high",
+        "note": "Release on loss of wholly-owned status is permitted only for a bona fide third-party JV. The Borrower is deemed to make a new Investment on release, which must be permitted. Clause (iii) separately bars release merely from becoming an Excluded Subsidiary."
+      }
+    ]
+  }
+}

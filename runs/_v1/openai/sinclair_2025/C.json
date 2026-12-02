@@ -1,0 +1,74 @@
+{
+  "group": "C",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:37:21.391Z",
+  "attempts": [
+    {
+      "ms": 11270,
+      "usage": {
+        "prompt_tokens": 2409,
+        "completion_tokens": 931,
+        "total_tokens": 3340,
+        "cost": 0.0095566,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 2406,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0095566,
+          "upstream_inference_prompt_cost": 0.0002466,
+          "upstream_inference_completions_cost": 0.00931
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 325,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"C1\",\n      \"found\": true,\n      \"value\": \"First Out First Lien Leverage Ratio — maximum\",\n      \"section\": \"6.10\",\n      \"quote\": \"the Borrower will not permit the First Out First Lien Leverage Ratio as of the last day of a Test Period (commencing with the Test Period ending on or about June 30, 2025) to exceed 3.50 to 1.00\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"C2\",\n      \"found\": true,\n      \"value\": \"<= 3.50:1.00 from the Test Period ending on or about June 30, 2025; no step-downs.\",\n      \"section\": \"6.10\",\n      \"quote\": \"the Borrower will not permit the First Out First Lien Leverage Ratio as of the last day of a Test Period (commencing with the Test Period ending on or about June 30, 2025) to exceed 3.50 to 1.00\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"C3\",\n      \"found\": true,\n      \"value\": \"Revolver only; tested on the last day of each Test Period, starting on or about June 30, 2025, only if aggregate Revolving Loans, Swingline Loans and Letters of Credit (including cash-collateralized LCs) exceed 35% of the Revolving Credit Facility.\",\n      \"section\": \"6.10\",\n      \"quote\": \"if on the last day of such Test Period the aggregate principal amount of Revolving Loans and/or Swingline Loans and/or Letters of Credit (whether cash collateralized or not) that are issued and/or outstanding) is equal to or less than 35% of the Revolving Credit Facility.\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 6.10 gives the Required Revolving Lenders written consent rights and states the usage trigger as an exception to testing.\"\n    },\n    {\n      \"field_id\": \"C4\",\n      \"found\": true,\n      \"value\": \"5 total, 2 in any 4 consecutive fiscal quarters, no overcure.\",\n      \"section\": \"7.02\",\n      \"quote\": \"(i) in each four consecutive fiscal quarter period of the Borrower there shall be at least two fiscal quarters in which the Cure Right is not exercised, (ii) during the term of this Agreement, the Cure Right shall not be exercised more than five times\",\n      \"confidence\": \"medium\",\n      \"note\": \"Clause (iii) caps the Cure Amount at the amount needed for compliance and excludes any excess.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "C1",
+        "found": true,
+        "value": "First Out First Lien Leverage Ratio — maximum",
+        "section": "6.10",
+        "quote": "the Borrower will not permit the First Out First Lien Leverage Ratio as of the last day of a Test Period (commencing with the Test Period ending on or about June 30, 2025) to exceed 3.50 to 1.00",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "C2",
+        "found": true,
+        "value": "<= 3.50:1.00 from the Test Period ending on or about June 30, 2025; no step-downs.",
+        "section": "6.10",
+        "quote": "the Borrower will not permit the First Out First Lien Leverage Ratio as of the last day of a Test Period (commencing with the Test Period ending on or about June 30, 2025) to exceed 3.50 to 1.00",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "C3",
+        "found": true,
+        "value": "Revolver only; tested on the last day of each Test Period, starting on or about June 30, 2025, only if aggregate Revolving Loans, Swingline Loans and Letters of Credit (including cash-collateralized LCs) exceed 35% of the Revolving Credit Facility.",
+        "section": "6.10",
+        "quote": "if on the last day of such Test Period the aggregate principal amount of Revolving Loans and/or Swingline Loans and/or Letters of Credit (whether cash collateralized or not) that are issued and/or outstanding) is equal to or less than 35% of the Revolving Credit Facility.",
+        "confidence": "medium",
+        "note": "Section 6.10 gives the Required Revolving Lenders written consent rights and states the usage trigger as an exception to testing."
+      },
+      {
+        "field_id": "C4",
+        "found": true,
+        "value": "5 total, 2 in any 4 consecutive fiscal quarters, no overcure.",
+        "section": "7.02",
+        "quote": "(i) in each four consecutive fiscal quarter period of the Borrower there shall be at least two fiscal quarters in which the Cure Right is not exercised, (ii) during the term of this Agreement, the Cure Right shall not be exercised more than five times",
+        "confidence": "medium",
+        "note": "Clause (iii) caps the Cure Amount at the amount needed for compliance and excludes any excess."
+      }
+    ]
+  }
+}

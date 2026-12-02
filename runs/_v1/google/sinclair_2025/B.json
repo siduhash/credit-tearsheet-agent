@@ -1,0 +1,92 @@
+{
+  "group": "B",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:38:49.256Z",
+  "attempts": [
+    {
+      "ms": 99048,
+      "usage": {
+        "prompt_tokens": 15900,
+        "completion_tokens": 8920,
+        "total_tokens": 24820,
+        "cost": 0.1815,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.1815,
+          "upstream_inference_prompt_cost": 0.0477,
+          "upstream_inference_completions_cost": 0.1338
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7749,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"B1\", \"found\": true, \"value\": \"Term B-6: S+330 (plus CSA of 11.448/26.161/42.826 bps for 1M/3M/6M); Term B-7: S+410 (plus CSA of 10/15/25 bps for 1M/3M/6M); no grid\", \"section\": \"1.01 \\\"Applicable Rate\\\"\", \"quote\": \"Term B-6 Loan, (i) 2.30% per annum in the case of an ABR Loan or (ii) 3.30% per annum in the case of a Term Benchmark Loan, (b) with respect to any Term B-7 Loan, (i) 3.10% per annum in the case of an ABR Loan or (ii) 4.10% per annum in the case of a Term Benchmark Loan\", \"confidence\": \"high\", \"note\": \"Term Benchmark Loans bear interest at Adjusted Term SOFR Rate (which includes a CSA per tenor under Section 1.01) plus Applicable Rate per Section 2.13(b).\"}, {\"field_id\": \"B2\", \"found\": true, \"value\": \"S+200 (plus CSA of 10/15/25 bps for 1M/3M/6M); no grid\", \"section\": \"1.01 \\\"Applicable Rate\\\"\", \"quote\": \"(c) with respect to any Revolving Loan, (i) 1.00% per annum in the case of an ABR Loan or (ii) 2.00% per annum in the case of a Term Benchmark Loan.\", \"confidence\": \"high\", \"note\": \"Term Benchmark Revolving Loans bear interest at Adjusted Term SOFR Rate (which includes a 10/15/25 bps CSA for 1M/3M/6M tenors under Section 1.01) plus Applicable Rate per Section 2.13(b).\"}, {\"field_id\": \"B3\", \"found\": true, \"value\": \"0.00%\", \"section\": \"1.01 \\\"Floor\\\"\", \"quote\": \"For the avoidance of doubt, the Floor for each of the Term B-6 Loans, Term B-7 Loans and Revolving Loans for each of the Adjusted Term SOFR Rate and Adjusted Daily Simple SOFR Rate shall be 0.00%.\", \"confidence\": \"high\", \"note\": \"Applies to Adjusted Term SOFR Rate for Term B-6 Loans, Term B-7 Loans, and Revolving Loans.\"}, {\"field_id\": \"B4\", \"found\": true, \"value\": \"50 bps initially; First Lien Leverage Ratio grid: >3.00x: 50 bps; <=3.00x and >2.75x: 37.5 bps; <=2.75x: 25 bps\", \"section\": \"1.01 \\\"Applicable Revolving Commitment Fee Rate\\\"\", \"quote\": \"0.50%; and (ii) (A) if the First Lien Leverage Ratio as set forth in the most recent certificate of a Financial Officer received by the Administrative Agent pursuant to Section 5.01(d) is greater than 3.00 to 1.00, a percentage per annum equal to 0.50%\", \"confidence\": \"high\", \"note\": \"Fee covenant in Section 2.12(a); full 3-tier pricing grid is set forth in Section 1.01 \\\"Applicable Revolving Commitment Fee Rate\\\" (50 bps applies during an Event of Default or late certificate delivery).\"}, {\"field_id\": \"B5\", \"found\": true, \"value\": \"Term B-6 and Term B-7: 1.00% p.a., quarterly (0.25% per quarter commencing June 30, 2025), balance at maturity\", \"section\": \"2.10(a)\", \"quote\": \"on the last Business Day of each of March, June, September and December (commencing on June 30, 2025) in the amount equal to (i) in the case of the Term B-6 Loans, (A) in the case of each such installment due prior to the Term B-6 Loan Maturity Date, 0.25% of the aggregate original principal amount\", \"confidence\": \"high\", \"note\": \"Both Term B-6 Loans and Term B-7 Loans amortize at 0.25% of aggregate original principal amount per quarter (1.00% p.a.) commencing June 30, 2025, with remaining balance due at maturity.\"}, {\"field_id\": \"B6\", \"found\": true, \"value\": \"N/A\", \"section\": \"2.11(a)(i)\", \"quote\": \"The Borrower shall have the right at any time and from time to time to prepay any Borrowing in whole or in part, without premium or penalty.\", \"confidence\": \"high\", \"note\": \"Section 2.11(a)(i) expressly permits voluntary prepayments without premium or penalty, and no soft call or prepayment premium appears in Section 2.11 or 2.12.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "B1",
+        "found": true,
+        "value": "Term B-6: S+330 (plus CSA of 11.448/26.161/42.826 bps for 1M/3M/6M); Term B-7: S+410 (plus CSA of 10/15/25 bps for 1M/3M/6M); no grid",
+        "section": "1.01 \"Applicable Rate\"",
+        "quote": "Term B-6 Loan, (i) 2.30% per annum in the case of an ABR Loan or (ii) 3.30% per annum in the case of a Term Benchmark Loan, (b) with respect to any Term B-7 Loan, (i) 3.10% per annum in the case of an ABR Loan or (ii) 4.10% per annum in the case of a Term Benchmark Loan",
+        "confidence": "high",
+        "note": "Term Benchmark Loans bear interest at Adjusted Term SOFR Rate (which includes a CSA per tenor under Section 1.01) plus Applicable Rate per Section 2.13(b)."
+      },
+      {
+        "field_id": "B2",
+        "found": true,
+        "value": "S+200 (plus CSA of 10/15/25 bps for 1M/3M/6M); no grid",
+        "section": "1.01 \"Applicable Rate\"",
+        "quote": "(c) with respect to any Revolving Loan, (i) 1.00% per annum in the case of an ABR Loan or (ii) 2.00% per annum in the case of a Term Benchmark Loan.",
+        "confidence": "high",
+        "note": "Term Benchmark Revolving Loans bear interest at Adjusted Term SOFR Rate (which includes a 10/15/25 bps CSA for 1M/3M/6M tenors under Section 1.01) plus Applicable Rate per Section 2.13(b)."
+      },
+      {
+        "field_id": "B3",
+        "found": true,
+        "value": "0.00%",
+        "section": "1.01 \"Floor\"",
+        "quote": "For the avoidance of doubt, the Floor for each of the Term B-6 Loans, Term B-7 Loans and Revolving Loans for each of the Adjusted Term SOFR Rate and Adjusted Daily Simple SOFR Rate shall be 0.00%.",
+        "confidence": "high",
+        "note": "Applies to Adjusted Term SOFR Rate for Term B-6 Loans, Term B-7 Loans, and Revolving Loans."
+      },
+      {
+        "field_id": "B4",
+        "found": true,
+        "value": "50 bps initially; First Lien Leverage Ratio grid: >3.00x: 50 bps; <=3.00x and >2.75x: 37.5 bps; <=2.75x: 25 bps",
+        "section": "1.01 \"Applicable Revolving Commitment Fee Rate\"",
+        "quote": "0.50%; and (ii) (A) if the First Lien Leverage Ratio as set forth in the most recent certificate of a Financial Officer received by the Administrative Agent pursuant to Section 5.01(d) is greater than 3.00 to 1.00, a percentage per annum equal to 0.50%",
+        "confidence": "high",
+        "note": "Fee covenant in Section 2.12(a); full 3-tier pricing grid is set forth in Section 1.01 \"Applicable Revolving Commitment Fee Rate\" (50 bps applies during an Event of Default or late certificate delivery)."
+      },
+      {
+        "field_id": "B5",
+        "found": true,
+        "value": "Term B-6 and Term B-7: 1.00% p.a., quarterly (0.25% per quarter commencing June 30, 2025), balance at maturity",
+        "section": "2.10(a)",
+        "quote": "on the last Business Day of each of March, June, September and December (commencing on June 30, 2025) in the amount equal to (i) in the case of the Term B-6 Loans, (A) in the case of each such installment due prior to the Term B-6 Loan Maturity Date, 0.25% of the aggregate original principal amount",
+        "confidence": "high",
+        "note": "Both Term B-6 Loans and Term B-7 Loans amortize at 0.25% of aggregate original principal amount per quarter (1.00% p.a.) commencing June 30, 2025, with remaining balance due at maturity."
+      },
+      {
+        "field_id": "B6",
+        "found": true,
+        "value": "N/A",
+        "section": "2.11(a)(i)",
+        "quote": "The Borrower shall have the right at any time and from time to time to prepay any Borrowing in whole or in part, without premium or penalty.",
+        "confidence": "high",
+        "note": "Section 2.11(a)(i) expressly permits voluntary prepayments without premium or penalty, and no soft call or prepayment premium appears in Section 2.11 or 2.12."
+      }
+    ]
+  }
+}

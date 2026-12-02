@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:37:16.570Z",
+  "attempts": [
+    {
+      "ms": 6384,
+      "usage": {
+        "prompt_tokens": 13986,
+        "completion_tokens": 884,
+        "total_tokens": 14870,
+        "cost": 0.036812,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.036812,
+          "upstream_inference_prompt_cost": 0.027972,
+          "upstream_inference_completions_cost": 0.00884
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"A1\",\"found\":true,\"value\":\"Sinclair Television Group, Inc.\",\"section\":\"Preamble\",\"quote\":\"SINCLAIR TELEVISION GROUP, INC., as the Borrower\",\"confidence\":\"high\",\"note\":\"Single Borrower; \\\"Borrower\\\" has the meaning provided in the preamble.\"},{\"field_id\":\"A2\",\"found\":true,\"value\":\"Sinclair Broadcast Group, LLC (as Parent)\",\"section\":\"Preamble\",\"quote\":\"SINCLAIR BROADCAST GROUP, LLC, as Parent\",\"confidence\":\"high\",\"note\":\"The agreement uses the term \\\"Parent\\\" rather than \\\"Holdings\\\"; \\\"Parent\\\" has the meaning assigned in the preamble.\"},{\"field_id\":\"A3\",\"found\":true,\"value\":\"JPMorgan Chase Bank, N.A.\",\"section\":\"Preamble\",\"quote\":\"JPMORGAN CHASE BANK, N.A., as Administrative Agent\",\"confidence\":\"high\",\"note\":\"\"},{\"field_id\":\"A4\",\"found\":true,\"value\":\"2025-02-12\",\"section\":\"Preamble\",\"quote\":\"CREDIT AGREEMENT dated as of February 12, 2025\",\"confidence\":\"high\",\"note\":\"Consistent with the definition of Effective Date as February 12, 2025.\"},{\"field_id\":\"A5\",\"found\":true,\"value\":\"Revolving Facility | revolver | $575mm commitments (incl. $50mm LC sublimit and $50mm swingline) | Feb 12, 2030 (springing earlier if >$25mm of certain existing debt is outstanding 91 days before its maturity)\\nTerm B-6 Loans | term loan | amount not stated in excerpts (exchanged from Term B-3A Loans, $711.4mm held pre-exchange, dollar-for-dollar) | Dec 31, 2029\\nTerm B-7 Loans | term loan | amount not stated in excerpts (exchanged from Term B-4A Loans, $731.25mm held pre-exchange, dollar-for-dollar) | Dec 31, 2030\",\"section\":\"1.01 \\\"Revolving Commitment\\\"\",\"quote\":\"The initial aggregate amount of the Lenders’ Revolving Commitments as of the Effective Date is $575,000,000.\",\"confidence\":\"medium\",\"note\":\"Term B-6 and B-7 amounts are inferred from the dollar-for-dollar exchange recitals, and the Term B-6/B-7 Commitment amounts are not in the excerpts (Schedule not provided). Maturities come from the Term B-6 and B-7 Loan Maturity Date definitions.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Sinclair Television Group, Inc.",
+        "section": "Preamble",
+        "quote": "SINCLAIR TELEVISION GROUP, INC., as the Borrower",
+        "confidence": "high",
+        "note": "Single Borrower; \"Borrower\" has the meaning provided in the preamble."
+      },
+      {
+        "field_id": "A2",
+        "found": true,
+        "value": "Sinclair Broadcast Group, LLC (as Parent)",
+        "section": "Preamble",
+        "quote": "SINCLAIR BROADCAST GROUP, LLC, as Parent",
+        "confidence": "high",
+        "note": "The agreement uses the term \"Parent\" rather than \"Holdings\"; \"Parent\" has the meaning assigned in the preamble."
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "JPMorgan Chase Bank, N.A.",
+        "section": "Preamble",
+        "quote": "JPMORGAN CHASE BANK, N.A., as Administrative Agent",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2025-02-12",
+        "section": "Preamble",
+        "quote": "CREDIT AGREEMENT dated as of February 12, 2025",
+        "confidence": "high",
+        "note": "Consistent with the definition of Effective Date as February 12, 2025."
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "Revolving Facility | revolver | $575mm commitments (incl. $50mm LC sublimit and $50mm swingline) | Feb 12, 2030 (springing earlier if >$25mm of certain existing debt is outstanding 91 days before its maturity)\nTerm B-6 Loans | term loan | amount not stated in excerpts (exchanged from Term B-3A Loans, $711.4mm held pre-exchange, dollar-for-dollar) | Dec 31, 2029\nTerm B-7 Loans | term loan | amount not stated in excerpts (exchanged from Term B-4A Loans, $731.25mm held pre-exchange, dollar-for-dollar) | Dec 31, 2030",
+        "section": "1.01 \"Revolving Commitment\"",
+        "quote": "The initial aggregate amount of the Lenders’ Revolving Commitments as of the Effective Date is $575,000,000.",
+        "confidence": "medium",
+        "note": "Term B-6 and B-7 amounts are inferred from the dollar-for-dollar exchange recitals, and the Term B-6/B-7 Commitment amounts are not in the excerpts (Schedule not provided). Maturities come from the Term B-6 and B-7 Loan Maturity Date definitions."
+      }
+    ]
+  }
+}

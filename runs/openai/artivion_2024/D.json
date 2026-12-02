@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:48:58.907Z",
+  "attempts": [
+    {
+      "ms": 7056,
+      "usage": {
+        "prompt_tokens": 3696,
+        "completion_tokens": 526,
+        "total_tokens": 4222,
+        "cost": 0.0056353,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 3693,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0056353,
+          "upstream_inference_prompt_cost": 0.0003753,
+          "upstream_inference_completions_cost": 0.00526
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 207,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"D1\",\n      \"found\": true,\n      \"value\": \"20% of Consolidated Adjusted EBITDA for the Test Period, measured before the add-backs. The cap applies in aggregate to clauses (b)(xxi) and (b)(xxii) and clause (b) pro forma adjustments, excluding amounts permitted under Regulation S-X as in effect prior to December 31, 2020.\",\n      \"section\": \"1.1 \\\"Consolidated Adjusted EBITDA\\\"\",\n      \"quote\": \"(other than amounts permitted in accordance with Regulation S-X as in effect prior to December 31, 2020), when aggregated with any adjustments pursuant to clause (b) of the definition of “Pro Forma”, will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause).\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"D2\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"medium\",\n      \"note\": \"The 18-month window applies to when the underlying actions are expected to be taken, not when projected savings must be realized. The definition treats the savings as realized on the first day of the Test Period for calculation purposes but sets no separate realization deadline.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Consolidated Adjusted EBITDA for the Test Period, measured before the add-backs. The cap applies in aggregate to clauses (b)(xxi) and (b)(xxii) and clause (b) pro forma adjustments, excluding amounts permitted under Regulation S-X as in effect prior to December 31, 2020.",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+        "quote": "(other than amounts permitted in accordance with Regulation S-X as in effect prior to December 31, 2020), when aggregated with any adjustments pursuant to clause (b) of the definition of “Pro Forma”, will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause).",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "D2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "The 18-month window applies to when the underlying actions are expected to be taken, not when projected savings must be realized. The definition treats the savings as realized on the first day of the Test Period for calculation purposes but sets no separate realization deadline."
+      }
+    ]
+  }
+}

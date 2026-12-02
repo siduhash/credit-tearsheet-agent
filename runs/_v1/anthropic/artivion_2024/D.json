@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:37:57.266Z",
+  "attempts": [
+    {
+      "ms": 3243,
+      "usage": {
+        "prompt_tokens": 6125,
+        "completion_tokens": 481,
+        "total_tokens": 6606,
+        "cost": 0.01706,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.01706,
+          "upstream_inference_prompt_cost": 0.01225,
+          "upstream_inference_completions_cost": 0.00481
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"D1\",\"found\":true,\"value\":\"20% of Consolidated Adjusted EBITDA for the Test Period, measured before giving effect to the add-back; cap aggregates clauses (b)(xxi) and (b)(xxii) and Pro Forma adjustments under clause (b) of \\\"Pro Forma\\\" (excludes amounts permitted under Regulation S-X as in effect before Dec 31, 2020)\",\"section\":\"1.1 \\\"Consolidated Adjusted EBITDA\\\"\",\"quote\":\"will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause)\",\"confidence\":\"high\",\"note\":\"Cap is a combined cap with the (b)(xxii) related charges and the Pro Forma clause (b) adjustments.\"},{\"field_id\":\"D2\",\"found\":true,\"value\":\"18 months (actions expected to be taken no later than 18 months after the acquisition, disposition or operational change, or after the Closing Date for the Transactions and prior acquisitions)\",\"section\":\"1.1 \\\"Consolidated Adjusted EBITDA\\\"\",\"quote\":\"committed to be taken or expected to be taken no later than 18 months after such acquisition, disposition or operational change\",\"confidence\":\"medium\",\"note\":\"The window runs to when actions are taken, not when savings are realized. Actions already taken carry no stated time limit.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Consolidated Adjusted EBITDA for the Test Period, measured before giving effect to the add-back; cap aggregates clauses (b)(xxi) and (b)(xxii) and Pro Forma adjustments under clause (b) of \"Pro Forma\" (excludes amounts permitted under Regulation S-X as in effect before Dec 31, 2020)",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+        "quote": "will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause)",
+        "confidence": "high",
+        "note": "Cap is a combined cap with the (b)(xxii) related charges and the Pro Forma clause (b) adjustments."
+      },
+      {
+        "field_id": "D2",
+        "found": true,
+        "value": "18 months (actions expected to be taken no later than 18 months after the acquisition, disposition or operational change, or after the Closing Date for the Transactions and prior acquisitions)",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+        "quote": "committed to be taken or expected to be taken no later than 18 months after such acquisition, disposition or operational change",
+        "confidence": "medium",
+        "note": "The window runs to when actions are taken, not when savings are realized. Actions already taken carry no stated time limit."
+      }
+    ]
+  }
+}

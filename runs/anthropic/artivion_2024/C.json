@@ -1,0 +1,74 @@
+{
+  "group": "C",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:48:24.348Z",
+  "attempts": [
+    {
+      "ms": 4362,
+      "usage": {
+        "prompt_tokens": 2371,
+        "completion_tokens": 643,
+        "total_tokens": 3014,
+        "cost": 0.011172,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.011172,
+          "upstream_inference_prompt_cost": 0.004742,
+          "upstream_inference_completions_cost": 0.00643
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"C1\",\"found\":true,\"value\":\"Maximum Total Net Leverage Ratio (Consolidated Total Debt less Unrestricted Cash to Consolidated Adjusted EBITDA, pro forma)\",\"section\":\"6.7\",\"quote\":\"the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period\",\"confidence\":\"high\",\"note\":\"Ratio defined in Section 1.1 \\\"Total Net Leverage Ratio\\\".\"},{\"field_id\":\"C2\",\"found\":true,\"value\":\"<= 6.25:1.00 for Q2-2024 through Q4-2024, stepping down to 5.75:1.00 for Q1-2025 and thereafter\",\"section\":\"6.7\",\"quote\":\"Q2-2024 through Q4-2024 6.25:1.00 Q1-2025 and thereafter 5.75:1.00\",\"confidence\":\"high\",\"note\":\"\"},{\"field_id\":\"C3\",\"found\":true,\"value\":\"Tested on the last day of each Test Period, commencing with Q2-2024. The excerpt does not limit the covenant to particular facilities or add a springing usage trigger, so it appears to be a maintenance test in all periods.\",\"section\":\"6.7\",\"quote\":\"Commencing with the first Test Period set forth below, the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period\",\"confidence\":\"low\",\"note\":\"Facility scope is not stated in the excerpt. The full agreement may contain a springing condition or facility limitation that was not provided.\"},{\"field_id\":\"C4\",\"found\":false,\"value\":\"\",\"section\":\"\",\"quote\":\"\",\"confidence\":\"low\",\"note\":\"The excerpts contain no equity cure provision. It may sit in text that was not provided, such as Article VIII, so the absence is not confirmed.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "C1",
+        "found": true,
+        "value": "Maximum Total Net Leverage Ratio (Consolidated Total Debt less Unrestricted Cash to Consolidated Adjusted EBITDA, pro forma)",
+        "section": "6.7",
+        "quote": "the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period",
+        "confidence": "high",
+        "note": "Ratio defined in Section 1.1 \"Total Net Leverage Ratio\"."
+      },
+      {
+        "field_id": "C2",
+        "found": true,
+        "value": "<= 6.25:1.00 for Q2-2024 through Q4-2024, stepping down to 5.75:1.00 for Q1-2025 and thereafter",
+        "section": "6.7",
+        "quote": "Q2-2024 through Q4-2024 6.25:1.00 Q1-2025 and thereafter 5.75:1.00",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "C3",
+        "found": true,
+        "value": "Tested on the last day of each Test Period, commencing with Q2-2024. The excerpt does not limit the covenant to particular facilities or add a springing usage trigger, so it appears to be a maintenance test in all periods.",
+        "section": "6.7",
+        "quote": "Commencing with the first Test Period set forth below, the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period",
+        "confidence": "low",
+        "note": "Facility scope is not stated in the excerpt. The full agreement may contain a springing condition or facility limitation that was not provided."
+      },
+      {
+        "field_id": "C4",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "The excerpts contain no equity cure provision. It may sit in text that was not provided, such as Article VIII, so the absence is not confirmed."
+      }
+    ]
+  }
+}

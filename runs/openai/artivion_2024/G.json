@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:49:15.541Z",
+  "attempts": [
+    {
+      "ms": 10291,
+      "usage": {
+        "prompt_tokens": 12413,
+        "completion_tokens": 717,
+        "total_tokens": 13130,
+        "cost": 0.038201,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 12410,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.038201,
+          "upstream_inference_prompt_cost": 0.031031,
+          "upstream_inference_completions_cost": 0.00717
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 122,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"G1\",\n      \"found\": true,\n      \"value\": \"Yes — Material IP cannot be transferred or exclusively licensed to an Unrestricted Subsidiary, and a subsidiary that owns, holds or exclusively licenses material IP cannot be designated unrestricted.\",\n      \"section\": \"5.13(iv)\",\n      \"quote\": \"(iv) no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"G2\",\n      \"found\": true,\n      \"value\": \"Yes — All lenders must consent to debt subordination, subordination of liens on all or substantially all collateral, amendments to the Pro Rata Share definition or Section 2.17, and changes to interclass payment application, subject to specified exceptions.\",\n      \"section\": \"10.5(b)(viii), (x), (xiii); 10.5(c)(iii)\",\n      \"quote\": \"(iii) alter the required application of any repayments or prepayments (including payments made from proceeds of Collateral) as between Classes pursuant to Section 2.15 or Section 8.3 or modify Section 2.17 without the consent of all Lenders;\",\n      \"confidence\": \"medium\",\n      \"note\": \"The protection combines several clauses. Required Lenders may waive a prepayment if the interclass allocation of any amount still due is unchanged. Specified release, intercreditor, refinancing and extension exceptions also apply.\"\n    },\n    {\n      \"field_id\": \"G3\",\n      \"found\": true,\n      \"value\": \"Yes — On the provided language, loss of wholly owned status alone does not trigger release if the guarantor remains a Subsidiary; a separate consent restriction may qualify it as an Excluded Subsidiary.\",\n      \"section\": \"9.10(a)(i); 1.1 \\\"Excluded Subsidiary\\\"\",\n      \"quote\": \"(i) any Guarantor from its guaranty of any Obligation pursuant to Section 7.11 or if such Guarantor ceases to be a Subsidiary (including as a result of its designation as an Unrestricted Subsidiary in accordance with the terms of this Agreement), and such Guarantor will be automatically released from its Obligations thereunder;\",\n      \"confidence\": \"low\",\n      \"note\": \"Section 7.11 is a separate release route and is not included. The definition of Subsidiary is also omitted, so the conclusion is limited to the release language shown.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes — Material IP cannot be transferred or exclusively licensed to an Unrestricted Subsidiary, and a subsidiary that owns, holds or exclusively licenses material IP cannot be designated unrestricted.",
+        "section": "5.13(iv)",
+        "quote": "(iv) no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes — All lenders must consent to debt subordination, subordination of liens on all or substantially all collateral, amendments to the Pro Rata Share definition or Section 2.17, and changes to interclass payment application, subject to specified exceptions.",
+        "section": "10.5(b)(viii), (x), (xiii); 10.5(c)(iii)",
+        "quote": "(iii) alter the required application of any repayments or prepayments (including payments made from proceeds of Collateral) as between Classes pursuant to Section 2.15 or Section 8.3 or modify Section 2.17 without the consent of all Lenders;",
+        "confidence": "medium",
+        "note": "The protection combines several clauses. Required Lenders may waive a prepayment if the interclass allocation of any amount still due is unchanged. Specified release, intercreditor, refinancing and extension exceptions also apply."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes — On the provided language, loss of wholly owned status alone does not trigger release if the guarantor remains a Subsidiary; a separate consent restriction may qualify it as an Excluded Subsidiary.",
+        "section": "9.10(a)(i); 1.1 \"Excluded Subsidiary\"",
+        "quote": "(i) any Guarantor from its guaranty of any Obligation pursuant to Section 7.11 or if such Guarantor ceases to be a Subsidiary (including as a result of its designation as an Unrestricted Subsidiary in accordance with the terms of this Agreement), and such Guarantor will be automatically released from its Obligations thereunder;",
+        "confidence": "low",
+        "note": "Section 7.11 is a separate release route and is not included. The definition of Subsidiary is also omitted, so the conclusion is limited to the release language shown."
+      }
+    ]
+  }
+}

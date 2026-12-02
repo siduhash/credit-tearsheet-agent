@@ -1,0 +1,396 @@
+{
+  "agreement": "artivion_2024",
+  "model": "openai/gpt-6.2-sol",
+  "provider": "OpenAI",
+  "answers": [
+    {
+      "field_id": "A1",
+      "found": true,
+      "value": "Artivion, Inc.",
+      "section": "Preamble",
+      "quote": "ARTIVION, INC., a Delaware corporation (the “Borrower”)",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "preamble"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "A2",
+      "found": false,
+      "value": "",
+      "section": "",
+      "quote": "",
+      "confidence": "high",
+      "note": "Section 1.1 defines “Parent” generically, but the preamble names no Holdings or Parent entity as a party. The guarantors are subsidiaries of the Borrower.",
+      "check": {
+        "status": "no_answer"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "A3",
+      "found": true,
+      "value": "Ares Capital Corporation",
+      "section": "Preamble",
+      "quote": "ARES CAPITAL CORPORATION, as administrative agent (together with its permitted successors in such capacity, the “Administrative Agent”)",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "preamble"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "A4",
+      "found": true,
+      "value": "2024-01-18",
+      "section": "Preamble",
+      "quote": "This CREDIT AND GUARANTY AGREEMENT, dated as of January 18, 2024 (this “Agreement”)",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "preamble"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "A5",
+      "found": true,
+      "value": "Initial Term Loans | term loan | 190 | 2030-01-18\nDelayed Draw Term Loan Commitments | delayed-draw term loan | 100 | 2030-01-18\nInitial Revolving Commitments | revolver | 60 | 2030-01-18",
+      "section": "Recitals; 2.1(a); 2.1(b); 2.2(a); 1.1 \"Initial Revolving Commitments\"; 1.1 \"Term Loan Maturity Date\"; 1.1 \"Revolving Credit Commitment Termination Date\"",
+      "quote": "WHEREAS, the Lenders have agreed to extend certain credit facilities to the Borrower, in an aggregate principal amount of $350,000,000, consisting of (a) $190,000,000 in aggregate principal amount of Initial Term Loans, (b) $100,000,000 in aggregate principal amount of Delayed Draw Term Loan Commitments and (c) $60,000,000 in aggregate principal amount of Revolving Credit Commitments;",
+      "confidence": "medium",
+      "note": "Dates shown are scheduled maturities, subject to applicable earlier due dates or termination and permitted extensions. The delayed-draw commitment was in place at closing, but funding dates are after closing. The draw window ends no later than July 2, 2025; funded loans mature on the Term Loan Maturity Date.",
+      "check": {
+        "status": "verified",
+        "where": "preamble"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "B1",
+      "found": true,
+      "value": "S+650 initially. Starting the third Business Day after the Agent receives the Q2 2025 financial statements and Compliance Certificate: S+650 at total net leverage >3.75x; S+625 at ≤3.75x. Pricing Level I applies if required reporting is overdue or a Default or Event of Default is continuing.",
+      "section": "1.1 \"Applicable Margin\"",
+      "quote": "Pricing Level Total Net Leverage Ratio SOFR Margin Base Rate Margin Greater than 3.75:1.00 6.50% 5.50% Equal to or below 3.75:1.00 6.25% 5.25%",
+      "confidence": "medium",
+      "note": "The grid states both spreads; the surrounding clauses set the initial spread, effective date and fallback.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "B2",
+      "found": true,
+      "value": "S+400, no grid.",
+      "section": "1.1 \"Applicable Margin\"",
+      "quote": "(c) with respect to Revolving Loans, a percentage per annum equal to (x) for SOFR Loans, 4.00% and (y) for Base Rate Loans, 3.00%.",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "B3",
+      "found": true,
+      "value": "2.00%",
+      "section": "1.1 \"Adjusted Term SOFR\"",
+      "quote": "“Adjusted Term SOFR” means, for purposes of any calculation, the rate per annum equal to Term SOFR for such calculation; provided, however, that if Adjusted Term SOFR at any time would otherwise be less than two percent (2.00%), such rate shall be deemed to be two percent (2.00%) (including for purposes of clause (c) in the definition of “Base Rate”).",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "B4",
+      "found": true,
+      "value": "50 bps p.a. on unused revolving commitments, no grid.",
+      "section": "1.1 \"Applicable Commitment Fee Rate\"",
+      "quote": "“Applicable Commitment Fee Rate” means 0.50% per annum",
+      "confidence": "medium",
+      "note": "Section 2.11(a)(i) applies the defined rate to the average daily unused commitments.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "B5",
+      "found": true,
+      "value": "0.00% p.a.; no scheduled installments. All outstanding Initial Term Loan principal is due at maturity.",
+      "section": "2.12(a)",
+      "quote": "The Borrower will repay to the Administrative Agent for the ratable account of the Lenders on the Term Loan Maturity Date, the aggregate principal amount of all Initial Term Loans outstanding on such date.",
+      "confidence": "medium",
+      "note": "Section 2.12(b) provides for installments only as specified in amendments for other term loan classes.",
+      "check": {
+        "status": "verified",
+        "where": "2.12"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "B6",
+      "found": true,
+      "value": "105 before Jan. 18, 2025; 101 from Jan. 18, 2025 to before Jan. 18, 2026; no premium thereafter. Applies to Initial Term Loan voluntary prepayments, mandatory prepayments other than the §2.14(d) excess cash flow sweep, non-consenting lender replacement assignments under §2.23, and repayments upon defaults under §8.1(a), (f) or (g).",
+      "section": "2.11(d)",
+      "quote": "(x) if the fee is triggered prior to January 18, 2025, 5.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid and (y) if the fee is triggered on and after January 18, 2025 but prior to January 18, 2026, 1.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid.",
+      "confidence": "medium",
+      "note": "The preceding language in Section 2.11(d) lists the triggers; the premium is not limited to repricing.",
+      "check": {
+        "status": "verified",
+        "where": "2.11"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "C1",
+      "found": true,
+      "value": "Maximum Total Net Leverage Ratio",
+      "section": "6.7",
+      "quote": "Commencing with the first Test Period set forth below, the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period:",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "6.7"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "C2",
+      "found": true,
+      "value": "<= 6.25:1.00 for Q2 2024 through Q4 2024, stepping down to <= 5.75:1.00 from Q1 2025 onward",
+      "section": "6.7",
+      "quote": "Test Period: Total Net Leverage Ratio Q2-2024 through Q4-2024 6.25:1.00 Q1-2025 and thereafter 5.75:1.00",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "6.7"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "C3",
+      "found": true,
+      "value": "Borrower tested on the last day of each Test Period starting Q2 2024. Section 6.7 specifies neither a facility limitation nor a usage trigger.",
+      "section": "6.7",
+      "quote": "Commencing with the first Test Period set forth below, the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period:",
+      "confidence": "low",
+      "note": "The test timing is explicit, but the excerpts do not establish which facilities benefit; a limitation could appear elsewhere in the agreement.",
+      "check": {
+        "status": "verified",
+        "where": "6.7"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "C4",
+      "found": false,
+      "value": "",
+      "section": "",
+      "quote": "",
+      "confidence": "low",
+      "note": "No equity cure provision appears in the supplied excerpts. The right and any frequency or amount limits may be addressed elsewhere in the agreement.",
+      "check": {
+        "status": "no_answer"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "D1",
+      "found": true,
+      "value": "20% of Consolidated Adjusted EBITDA for the Test Period, measured before the add-backs. The cap applies in aggregate to clauses (b)(xxi) and (b)(xxii) and clause (b) pro forma adjustments, excluding amounts permitted under Regulation S-X as in effect prior to December 31, 2020.",
+      "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+      "quote": "(other than amounts permitted in accordance with Regulation S-X as in effect prior to December 31, 2020), when aggregated with any adjustments pursuant to clause (b) of the definition of “Pro Forma”, will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause).",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "D2",
+      "found": false,
+      "value": "",
+      "section": "",
+      "quote": "",
+      "confidence": "medium",
+      "note": "The 18-month window applies to when the underlying actions are expected to be taken, not when projected savings must be realized. The definition treats the savings as realized on the first day of the Test Period for calculation purposes but sets no separate realization deadline.",
+      "check": {
+        "status": "no_answer"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "E1",
+      "found": true,
+      "value": "Greater of $37.5mm and 75.0% of TTM Consolidated Adjusted EBITDA, less prior usage, plus qualifying voluntary term loan prepayments and permanent revolver commitment reductions.",
+      "section": "1.1 \"Incremental Fixed Amount\"",
+      "quote": "the greater of (x) $37,500,000 and (y) an amount equal to 75.0% of TTM Consolidated Adjusted EBITDA",
+      "confidence": "high",
+      "note": "Prior usage includes Incremental Term Loans, Incremental Revolving Facilities and Incremental Equivalent Debt incurred under this basket. Addbacks exclude amounts funded with Funded Debt other than revolving credit Indebtedness; discounted buybacks count at the amount actually paid.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "E2",
+      "found": true,
+      "value": "Pro forma: First Lien Net Leverage < 3.60:1.00 (Incremental Facilities and pari passu Incremental Equivalent Debt); Secured Net Leverage < 3.60:1.00 (junior-lien Incremental Equivalent Debt); Total Net Leverage < 4.50:1.00 (unsecured Incremental Equivalent Debt). No acquisition no-worse option stated in the definition.",
+      "section": "1.1 \"Incremental Ratio Amount\"",
+      "quote": "(a) with respect to any Incremental Facility or Incremental Equivalent Debt to be incurred as Pari Passu Lien Indebtedness, the First Lien Net Leverage Ratio being equal to or greater than 3.60:1.00;",
+      "confidence": "low",
+      "note": "The definition directly establishes the three strict thresholds but is subject to Section 1.5, which was not provided. Any acquisition-specific overlay in that section cannot be verified.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "E3",
+      "found": true,
+      "value": "50 bps All-In Yield cushion; no sunset or maturity carveout stated. Applies to all Incremental Term Loans and to pari passu lien Incremental Equivalent Debt or Permitted Ratio Debt in term loan or note form; excludes revolver increases and junior-lien or unsecured equivalent or ratio debt.",
+      "section": "1.1 \"MFN Adjustment\"",
+      "quote": "the All-In Yield applicable to such MFN Eligible Debt exceeds the All-In Yield of the Initial Term Loans at the time of such incurrence by more than 50 basis points",
+      "confidence": "medium",
+      "note": "Section 2.24(h) applies the adjustment to MFN Eligible Debt. The definition of MFN Eligible Debt supplies the scope; any yield increase attributable to a higher SOFR or Base Rate floor is implemented solely through the applicable floor on the Initial Term Loans.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "E4",
+      "found": true,
+      "value": "Greater of $10mm and 17.5% of TTM Consolidated Adjusted EBITDA, at any time outstanding.",
+      "section": "6.1(z)",
+      "quote": "additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA;",
+      "confidence": "high",
+      "note": "A separate shared Non-Credit Party cap applies across clauses (i), (k), (r) and (z); its dollar limb is printed as \"$10,00,000\" in the excerpt.",
+      "check": {
+        "status": "verified",
+        "where": "6.1"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "F1",
+      "found": true,
+      "value": "$10mm aggregate; no Default or Event of Default continuing or resulting.",
+      "section": "6.4(i)",
+      "quote": "(i) as long as no Default or Event of Default has occurred and is continuing at such time or would result after giving effect thereto, Restricted Junior Payments in an aggregate amount not to exceed $10,000,000.",
+      "confidence": "high",
+      "note": "The basket may instead be used for Investments under Section 6.4(1), without duplication.",
+      "check": {
+        "status": "verified",
+        "where": "6.4"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "F2",
+      "found": true,
+      "value": "Starter: $10mm; + cumulative retained ECF (100% less sweep rate), eligible net equity proceeds, retained waivable mandatory prepayments, proceeds and cash returns from builder-funded investments (each capped at original cost), and qualifying debt/disqualified stock conversions (plus assets received); − usage under §§6.4(f) and 6.6(l).",
+      "section": "1.1 \"Available Amount\"",
+      "quote": "(i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;",
+      "confidence": "medium",
+      "note": "Build components accrue after closing without duplication. Retained ECF starts with the first full fiscal year after closing and is reduced by qualifying debt payments and purchases used as sweep offsets for fiscal years ending after December 31, 2025. Investment returns included in Consolidated Adjusted EBITDA are excluded.",
+      "check": {
+        "status": "verified",
+        "where": "1.1"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "F3",
+      "found": true,
+      "value": "50% / 25% / 0% at fiscal year-end pro forma Total Net Leverage Ratio of ≥4.00x / ≥3.50x and <4.00x / <3.50x, respectively. Step-downs require no continuing Default or Event of Default. Starts FY ending December 31, 2025; eligible voluntary debt payments and purchases reduce the sweep base.",
+      "section": "2.14(d)",
+      "quote": "(i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.",
+      "confidence": "medium",
+      "note": "The opening clause sets the 50% base rate; the quoted proviso gives both step-downs.",
+      "check": {
+        "status": "verified",
+        "where": "2.14"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "F4",
+      "found": true,
+      "value": "100% of Net Cash Proceeds from §6.8(e) Asset Sales above $5mm in aggregate per year; no leverage step-downs. Reinvestment: 365 days from receipt, plus 180 days if a binding commitment is entered into within the initial 365 days and a copy is provided to the Administrative Agent.",
+      "section": "2.14(a)",
+      "quote": "exceeding $5,000,000 in the aggregate in any year for all such Asset Sales, the Borrower will prepay, or cause to be prepaid, the Term Loans in accordance with Section 2.15(b) in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f));",
+      "confidence": "medium",
+      "note": "Subclauses (i)–(ii) specify the reinvestment period and extension. Reinvestment must be in assets of the type used or useful in the Business.",
+      "check": {
+        "status": "verified",
+        "where": "2.14"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "G1",
+      "found": true,
+      "value": "Yes — Material IP cannot be transferred or exclusively licensed to an Unrestricted Subsidiary, and a subsidiary that owns, holds or exclusively licenses material IP cannot be designated unrestricted.",
+      "section": "5.13(iv)",
+      "quote": "(iv) no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)",
+      "confidence": "high",
+      "note": "",
+      "check": {
+        "status": "verified",
+        "where": "5.13"
+      },
+      "route": "auto"
+    },
+    {
+      "field_id": "G2",
+      "found": true,
+      "value": "Yes — All lenders must consent to debt subordination, subordination of liens on all or substantially all collateral, amendments to the Pro Rata Share definition or Section 2.17, and changes to interclass payment application, subject to specified exceptions.",
+      "section": "10.5(b)(viii), (x), (xiii); 10.5(c)(iii)",
+      "quote": "(iii) alter the required application of any repayments or prepayments (including payments made from proceeds of Collateral) as between Classes pursuant to Section 2.15 or Section 8.3 or modify Section 2.17 without the consent of all Lenders;",
+      "confidence": "medium",
+      "note": "The protection combines several clauses. Required Lenders may waive a prepayment if the interclass allocation of any amount still due is unchanged. Specified release, intercreditor, refinancing and extension exceptions also apply.",
+      "check": {
+        "status": "verified",
+        "where": "10.5"
+      },
+      "route": "review"
+    },
+    {
+      "field_id": "G3",
+      "found": true,
+      "value": "Yes — On the provided language, loss of wholly owned status alone does not trigger release if the guarantor remains a Subsidiary; a separate consent restriction may qualify it as an Excluded Subsidiary.",
+      "section": "9.10(a)(i); 1.1 \"Excluded Subsidiary\"",
+      "quote": "(i) any Guarantor from its guaranty of any Obligation pursuant to Section 7.11 or if such Guarantor ceases to be a Subsidiary (including as a result of its designation as an Unrestricted Subsidiary in accordance with the terms of this Agreement), and such Guarantor will be automatically released from its Obligations thereunder;",
+      "confidence": "low",
+      "note": "Section 7.11 is a separate release route and is not included. The definition of Subsidiary is also omitted, so the conclusion is limited to the release language shown.",
+      "check": {
+        "status": "verified",
+        "where": "9.10"
+      },
+      "route": "review"
+    }
+  ]
+}

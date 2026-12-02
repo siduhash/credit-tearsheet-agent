@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:49:13.312Z",
+  "attempts": [
+    {
+      "ms": 14404,
+      "usage": {
+        "prompt_tokens": 13460,
+        "completion_tokens": 967,
+        "total_tokens": 14427,
+        "cost": 0.0433185,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 13457,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0433185,
+          "upstream_inference_prompt_cost": 0.0336485,
+          "upstream_inference_completions_cost": 0.00967
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 160,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"F1\",\n      \"found\": true,\n      \"value\": \"$10mm aggregate; no Default or Event of Default continuing or resulting.\",\n      \"section\": \"6.4(i)\",\n      \"quote\": \"(i) as long as no Default or Event of Default has occurred and is continuing at such time or would result after giving effect thereto, Restricted Junior Payments in an aggregate amount not to exceed $10,000,000.\",\n      \"confidence\": \"high\",\n      \"note\": \"The basket may instead be used for Investments under Section 6.4(1), without duplication.\"\n    },\n    {\n      \"field_id\": \"F2\",\n      \"found\": true,\n      \"value\": \"Starter: $10mm; + cumulative retained ECF (100% less sweep rate), eligible net equity proceeds, retained waivable mandatory prepayments, proceeds and cash returns from builder-funded investments (each capped at original cost), and qualifying debt/disqualified stock conversions (plus assets received); − usage under §§6.4(f) and 6.6(l).\",\n      \"section\": \"1.1 \\\"Available Amount\\\"\",\n      \"quote\": \"(i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;\",\n      \"confidence\": \"medium\",\n      \"note\": \"Build components accrue after closing without duplication. Retained ECF starts with the first full fiscal year after closing and is reduced by qualifying debt payments and purchases used as sweep offsets for fiscal years ending after December 31, 2025. Investment returns included in Consolidated Adjusted EBITDA are excluded.\"\n    },\n    {\n      \"field_id\": \"F3\",\n      \"found\": true,\n      \"value\": \"50% / 25% / 0% at fiscal year-end pro forma Total Net Leverage Ratio of ≥4.00x / ≥3.50x and <4.00x / <3.50x, respectively. Step-downs require no continuing Default or Event of Default. Starts FY ending December 31, 2025; eligible voluntary debt payments and purchases reduce the sweep base.\",\n      \"section\": \"2.14(d)\",\n      \"quote\": \"(i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.\",\n      \"confidence\": \"medium\",\n      \"note\": \"The opening clause sets the 50% base rate; the quoted proviso gives both step-downs.\"\n    },\n    {\n      \"field_id\": \"F4\",\n      \"found\": true,\n      \"value\": \"100% of Net Cash Proceeds from §6.8(e) Asset Sales above $5mm in aggregate per year; no leverage step-downs. Reinvestment: 365 days from receipt, plus 180 days if a binding commitment is entered into within the initial 365 days and a copy is provided to the Administrative Agent.\",\n      \"section\": \"2.14(a)\",\n      \"quote\": \"exceeding $5,000,000 in the aggregate in any year for all such Asset Sales, the Borrower will prepay, or cause to be prepaid, the Term Loans in accordance with Section 2.15(b) in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f));\",\n      \"confidence\": \"medium\",\n      \"note\": \"Subclauses (i)–(ii) specify the reinvestment period and extension. Reinvestment must be in assets of the type used or useful in the Business.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": true,
+        "value": "$10mm aggregate; no Default or Event of Default continuing or resulting.",
+        "section": "6.4(i)",
+        "quote": "(i) as long as no Default or Event of Default has occurred and is continuing at such time or would result after giving effect thereto, Restricted Junior Payments in an aggregate amount not to exceed $10,000,000.",
+        "confidence": "high",
+        "note": "The basket may instead be used for Investments under Section 6.4(1), without duplication."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "Starter: $10mm; + cumulative retained ECF (100% less sweep rate), eligible net equity proceeds, retained waivable mandatory prepayments, proceeds and cash returns from builder-funded investments (each capped at original cost), and qualifying debt/disqualified stock conversions (plus assets received); − usage under §§6.4(f) and 6.6(l).",
+        "section": "1.1 \"Available Amount\"",
+        "quote": "(i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;",
+        "confidence": "medium",
+        "note": "Build components accrue after closing without duplication. Retained ECF starts with the first full fiscal year after closing and is reduced by qualifying debt payments and purchases used as sweep offsets for fiscal years ending after December 31, 2025. Investment returns included in Consolidated Adjusted EBITDA are excluded."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% at fiscal year-end pro forma Total Net Leverage Ratio of ≥4.00x / ≥3.50x and <4.00x / <3.50x, respectively. Step-downs require no continuing Default or Event of Default. Starts FY ending December 31, 2025; eligible voluntary debt payments and purchases reduce the sweep base.",
+        "section": "2.14(d)",
+        "quote": "(i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.",
+        "confidence": "medium",
+        "note": "The opening clause sets the 50% base rate; the quoted proviso gives both step-downs."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% of Net Cash Proceeds from §6.8(e) Asset Sales above $5mm in aggregate per year; no leverage step-downs. Reinvestment: 365 days from receipt, plus 180 days if a binding commitment is entered into within the initial 365 days and a copy is provided to the Administrative Agent.",
+        "section": "2.14(a)",
+        "quote": "exceeding $5,000,000 in the aggregate in any year for all such Asset Sales, the Borrower will prepay, or cause to be prepaid, the Term Loans in accordance with Section 2.15(b) in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f));",
+        "confidence": "medium",
+        "note": "Subclauses (i)–(ii) specify the reinvestment period and extension. Reinvestment must be in assets of the type used or useful in the Business."
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:46:07.460Z",
+  "attempts": [
+    {
+      "ms": 5926,
+      "usage": {
+        "prompt_tokens": 15787,
+        "completion_tokens": 1063,
+        "total_tokens": 16850,
+        "cost": 0.042204,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.042204,
+          "upstream_inference_prompt_cost": 0.031574,
+          "upstream_inference_completions_cost": 0.01063
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"A1\",\"found\":true,\"value\":\"Ranpak Corp. (Initial U.S. Borrower); Ranpak B.V. (Initial Dutch Borrower)\",\"section\":\"Preamble\",\"quote\":\"Ranpak Corp., an Ohio corporation (the “Initial U.S. Borrower”), Ranpak B.V., a private limited liability company (besloten vennootschap met beperkte aansprakelijkheid) under the laws of the Netherlands\",\"confidence\":\"high\",\"note\":\"\\\"Borrower\\\" is defined in 1.01 as the U.S. Borrower, the Dutch Borrower and/or any Additional Borrower. Only the two initial borrowers are named at closing.\"},{\"field_id\":\"A2\",\"found\":true,\"value\":\"Ranger Pledgor LLC (\\\"Initial Holdings\\\"), a Delaware limited liability company\",\"section\":\"Preamble\",\"quote\":\"RANGER PLEDGOR LLC, a Delaware limited liability company (“Initial Holdings”)\",\"confidence\":\"high\",\"note\":\"\\\"Holdings\\\" means Initial Holdings, or New Holdings after a Holdings Reorganization Transaction. \\\"Parent\\\" is separately defined as One Madison Group and its Subsidiaries that own Holdings stock, but it is not a party.\"},{\"field_id\":\"A3\",\"found\":true,\"value\":\"UBS AG, Stamford Branch\",\"section\":\"Preamble\",\"quote\":\"UBS AG, Stamford Branch (“UBS”), in its capacities as the Swingline Lender and as administrative agent for the Lenders and collateral agent for the Secured Parties\",\"confidence\":\"high\",\"note\":\"UBS is also collateral agent, Swingline Lender and an Issuing Bank.\"},{\"field_id\":\"A4\",\"found\":true,\"value\":\"2024-12-19\",\"section\":\"Preamble\",\"quote\":\"FIRST LIEN CREDIT AGREEMENT, dated as of December 19, 2024 (this “Agreement”)\",\"confidence\":\"high\",\"note\":\"\"},{\"field_id\":\"A5\",\"found\":true,\"value\":\"Initial U.S. Borrower Term Loans | term loan | $250 | 7 years after Closing Date\\nInitial Dutch Borrower Term Loans | term loan | $160 | 7 years after Closing Date\\nInitial Revolving Facility (Initial Revolving Credit Commitments) | revolver | $50 | 5 years after Closing Date\",\"section\":\"1.01 \\\"Initial Term Loan Commitment\\\"\",\"quote\":\"The aggregate amount of the Term Lenders’ Initial Term Loan Commitments on the Closing Date is $410,000,000.\",\"confidence\":\"medium\",\"note\":\"Combined from the commitment definitions ($250mm U.S., $160mm Dutch, $50mm revolver) and the maturity definitions (Initial Term Loan Maturity Date is seven years after the Closing Date; Initial Revolving Credit Maturity Date is five years after). The excerpts do not state a Closing Date calendar date, so maturities are given as a rule. The revolver is available in Dollars, Euros or Alternate Currencies and includes swingline and LC sublimits.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Ranpak Corp. (Initial U.S. Borrower); Ranpak B.V. (Initial Dutch Borrower)",
+        "section": "Preamble",
+        "quote": "Ranpak Corp., an Ohio corporation (the “Initial U.S. Borrower”), Ranpak B.V., a private limited liability company (besloten vennootschap met beperkte aansprakelijkheid) under the laws of the Netherlands",
+        "confidence": "high",
+        "note": "\"Borrower\" is defined in 1.01 as the U.S. Borrower, the Dutch Borrower and/or any Additional Borrower. Only the two initial borrowers are named at closing."
+      },
+      {
+        "field_id": "A2",
+        "found": true,
+        "value": "Ranger Pledgor LLC (\"Initial Holdings\"), a Delaware limited liability company",
+        "section": "Preamble",
+        "quote": "RANGER PLEDGOR LLC, a Delaware limited liability company (“Initial Holdings”)",
+        "confidence": "high",
+        "note": "\"Holdings\" means Initial Holdings, or New Holdings after a Holdings Reorganization Transaction. \"Parent\" is separately defined as One Madison Group and its Subsidiaries that own Holdings stock, but it is not a party."
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "UBS AG, Stamford Branch",
+        "section": "Preamble",
+        "quote": "UBS AG, Stamford Branch (“UBS”), in its capacities as the Swingline Lender and as administrative agent for the Lenders and collateral agent for the Secured Parties",
+        "confidence": "high",
+        "note": "UBS is also collateral agent, Swingline Lender and an Issuing Bank."
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2024-12-19",
+        "section": "Preamble",
+        "quote": "FIRST LIEN CREDIT AGREEMENT, dated as of December 19, 2024 (this “Agreement”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "Initial U.S. Borrower Term Loans | term loan | $250 | 7 years after Closing Date\nInitial Dutch Borrower Term Loans | term loan | $160 | 7 years after Closing Date\nInitial Revolving Facility (Initial Revolving Credit Commitments) | revolver | $50 | 5 years after Closing Date",
+        "section": "1.01 \"Initial Term Loan Commitment\"",
+        "quote": "The aggregate amount of the Term Lenders’ Initial Term Loan Commitments on the Closing Date is $410,000,000.",
+        "confidence": "medium",
+        "note": "Combined from the commitment definitions ($250mm U.S., $160mm Dutch, $50mm revolver) and the maturity definitions (Initial Term Loan Maturity Date is seven years after the Closing Date; Initial Revolving Credit Maturity Date is five years after). The excerpts do not state a Closing Date calendar date, so maturities are given as a rule. The revolver is available in Dollars, Euros or Alternate Currencies and includes swingline and LC sublimits."
+      }
+    ]
+  }
+}

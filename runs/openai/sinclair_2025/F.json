@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:46:03.687Z",
+  "attempts": [
+    {
+      "ms": 13789,
+      "usage": {
+        "prompt_tokens": 17354,
+        "completion_tokens": 1060,
+        "total_tokens": 18414,
+        "cost": 0.0539835,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 17351,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0539835,
+          "upstream_inference_prompt_cost": 0.0433835,
+          "upstream_inference_completions_cost": 0.0106
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 131,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"F1\",\n      \"found\": true,\n      \"value\": \"$25mm aggregate for RPs to Parent, shared with junior debt prepayments under §6.08(b)(iv)(A); pro forma First Lien Leverage Ratio ≤3.50x and no continuing or resulting specified Event of Default.\",\n      \"section\": \"6.08(a)(viii)(A)\",\n      \"quote\": \"(A) an amount at the time of making any such Restricted Payment and together with any other Restricted Payment made utilizing this subclause (A) and amounts utilized under Section 6.08(b)(iv)(A), not to exceed $25,000,000,\",\n      \"confidence\": \"medium\",\n      \"note\": \"The same clause separately permits use of unapplied Available Amount and Available Equity Amount. The specified Events of Default are under §7.01(a), (b), (h) and (i).\"\n    },\n    {\n      \"field_id\": \"F2\",\n      \"found\": true,\n      \"value\": \"No separate starter; Cumulative EBITDA less 1.4x Cumulative Consolidated Interest Expense + capped returns on Available Amount investments + qualifying Unrestricted Subsidiary investments upon redesignation or merger (lesser of current and original FMV) + Unrestricted Subsidiary disposition Net Proceeds + distributions/returns from Unrestricted Subsidiaries not in CNI + Retained Declined Proceeds since Effective Date.\",\n      \"section\": \"1.01 \\\"Available Amount\\\"\",\n      \"quote\": \"“Available Amount,” means, on any date of determination, a cumulative amount equal to (without duplication): (a) Cumulative EBITDA less 1.4 times Cumulative Consolidated Interest Expense,\",\n      \"confidence\": \"medium\",\n      \"note\": \"Build components are calculated without duplication. Returns on Available Amount investments are capped at the amount invested. Available Equity Amount is separately defined.\"\n    },\n    {\n      \"field_id\": \"F3\",\n      \"found\": true,\n      \"value\": \"50% / 25% / 0% at First Lien Leverage Ratio >4.00x / >3.00x to ≤4.00x / ≤3.00x. Applies to FY2025 ECF; thereafter applies to year-end Test Period ECF, divided by two. Only amounts above $25mm after eligible offsets are swept.\",\n      \"section\": \"2.11(d); 1.01 \\\"ECF Percentage\\\"\",\n      \"quote\": \"(a) greater than 4.00 to 1.00, 50% of Excess Cash Flow for such fiscal year, (b) greater than 3.00 to 1.00 but less than or equal to 4.00 to 1.00, 25% of Excess Cash Flow for such fiscal year and (c) equal to or less than 3.00 to 1.00, 0% of Excess Cash Flow for such fiscal year.\",\n      \"confidence\": \"medium\",\n      \"note\": \"Applies ratably to Term B-6 and B-7 Loans, subject to the First Out priority rule in §2.11(h). The ratio is measured before the mandatory prepayment but after qualifying voluntary prepayments.\"\n    },\n    {\n      \"field_id\": \"F4\",\n      \"found\": true,\n      \"value\": \"100% of qualifying Net Proceeds; no leverage step-down in §2.11(c). Reinvest within 365 days of receipt, or within 545 days if committed within 365 days. Subject to permitted First Out/Second Out debt allocations and First Out priority.\",\n      \"section\": \"2.11(c)\",\n      \"quote\": \"except to the extent of any such Net Proceeds therefrom that have not been so invested (or agreed or committed to be invested) by the end of such 365 day period (or if agreed or committed to be so invested within such 365 day period, have not been so invested within 545 days after receipt thereof),\",\n      \"confidence\": \"low\",\n      \"note\": \"The definition of Prepayment Event is omitted, so the scope of covered asset sales and any exclusions cannot be verified. Section 2.11(c) requires prepayment equal to Net Proceeds, subject to its exceptions and §2.11(h).\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": true,
+        "value": "$25mm aggregate for RPs to Parent, shared with junior debt prepayments under §6.08(b)(iv)(A); pro forma First Lien Leverage Ratio ≤3.50x and no continuing or resulting specified Event of Default.",
+        "section": "6.08(a)(viii)(A)",
+        "quote": "(A) an amount at the time of making any such Restricted Payment and together with any other Restricted Payment made utilizing this subclause (A) and amounts utilized under Section 6.08(b)(iv)(A), not to exceed $25,000,000,",
+        "confidence": "medium",
+        "note": "The same clause separately permits use of unapplied Available Amount and Available Equity Amount. The specified Events of Default are under §7.01(a), (b), (h) and (i)."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "No separate starter; Cumulative EBITDA less 1.4x Cumulative Consolidated Interest Expense + capped returns on Available Amount investments + qualifying Unrestricted Subsidiary investments upon redesignation or merger (lesser of current and original FMV) + Unrestricted Subsidiary disposition Net Proceeds + distributions/returns from Unrestricted Subsidiaries not in CNI + Retained Declined Proceeds since Effective Date.",
+        "section": "1.01 \"Available Amount\"",
+        "quote": "“Available Amount,” means, on any date of determination, a cumulative amount equal to (without duplication): (a) Cumulative EBITDA less 1.4 times Cumulative Consolidated Interest Expense,",
+        "confidence": "medium",
+        "note": "Build components are calculated without duplication. Returns on Available Amount investments are capped at the amount invested. Available Equity Amount is separately defined."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% at First Lien Leverage Ratio >4.00x / >3.00x to ≤4.00x / ≤3.00x. Applies to FY2025 ECF; thereafter applies to year-end Test Period ECF, divided by two. Only amounts above $25mm after eligible offsets are swept.",
+        "section": "2.11(d); 1.01 \"ECF Percentage\"",
+        "quote": "(a) greater than 4.00 to 1.00, 50% of Excess Cash Flow for such fiscal year, (b) greater than 3.00 to 1.00 but less than or equal to 4.00 to 1.00, 25% of Excess Cash Flow for such fiscal year and (c) equal to or less than 3.00 to 1.00, 0% of Excess Cash Flow for such fiscal year.",
+        "confidence": "medium",
+        "note": "Applies ratably to Term B-6 and B-7 Loans, subject to the First Out priority rule in §2.11(h). The ratio is measured before the mandatory prepayment but after qualifying voluntary prepayments."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% of qualifying Net Proceeds; no leverage step-down in §2.11(c). Reinvest within 365 days of receipt, or within 545 days if committed within 365 days. Subject to permitted First Out/Second Out debt allocations and First Out priority.",
+        "section": "2.11(c)",
+        "quote": "except to the extent of any such Net Proceeds therefrom that have not been so invested (or agreed or committed to be invested) by the end of such 365 day period (or if agreed or committed to be so invested within such 365 day period, have not been so invested within 545 days after receipt thereof),",
+        "confidence": "low",
+        "note": "The definition of Prepayment Event is omitted, so the scope of covered asset sales and any exclusions cannot be verified. Section 2.11(c) requires prepayment equal to Net Proceeds, subject to its exceptions and §2.11(h)."
+      }
+    ]
+  }
+}

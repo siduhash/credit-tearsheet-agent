@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:48:24.881Z",
+  "attempts": [
+    {
+      "ms": 4888,
+      "usage": {
+        "prompt_tokens": 6125,
+        "completion_tokens": 455,
+        "total_tokens": 6580,
+        "cost": 0.0168,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0168,
+          "upstream_inference_prompt_cost": 0.01225,
+          "upstream_inference_completions_cost": 0.00455
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"D1\",\"found\":true,\"value\":\"20% of Consolidated Adjusted EBITDA for the Test Period, measured before giving effect to the add-back; aggregated with clause (b) Pro Forma adjustments (excludes amounts permitted under Reg S-X as in effect prior to 12/31/2020)\",\"section\":\"1.1 \\\"Consolidated Adjusted EBITDA\\\"\",\"quote\":\"will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause)\",\"confidence\":\"high\",\"note\":\"Cap applies to subclauses (b)(xxi) and (b)(xxii), combined with adjustments under clause (b) of the \\\"Pro Forma\\\" definition.\"},{\"field_id\":\"D2\",\"found\":true,\"value\":\"18 months\",\"section\":\"1.1 \\\"Consolidated Adjusted EBITDA\\\"\",\"quote\":\"committed to be taken or expected to be taken no later than 18 months after such acquisition, disposition or operational change\",\"confidence\":\"medium\",\"note\":\"Actions must be taken within 18 months after the acquisition, disposition or operational change (or after the Closing Date for Transactions and pre-closing acquisitions). The window is for taking actions, not for realizing savings. Actions already taken are not subject to a window.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Consolidated Adjusted EBITDA for the Test Period, measured before giving effect to the add-back; aggregated with clause (b) Pro Forma adjustments (excludes amounts permitted under Reg S-X as in effect prior to 12/31/2020)",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+        "quote": "will not exceed 20% of Consolidated Adjusted EBITDA for such Test Period (prior to giving effect to amounts added-back pursuant to such subclause)",
+        "confidence": "high",
+        "note": "Cap applies to subclauses (b)(xxi) and (b)(xxii), combined with adjustments under clause (b) of the \"Pro Forma\" definition."
+      },
+      {
+        "field_id": "D2",
+        "found": true,
+        "value": "18 months",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\"",
+        "quote": "committed to be taken or expected to be taken no later than 18 months after such acquisition, disposition or operational change",
+        "confidence": "medium",
+        "note": "Actions must be taken within 18 months after the acquisition, disposition or operational change (or after the Closing Date for Transactions and pre-closing acquisitions). The window is for taking actions, not for realizing savings. Actions already taken are not subject to a window."
+      }
+    ]
+  }
+}

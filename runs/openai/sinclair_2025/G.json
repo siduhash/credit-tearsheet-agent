@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:48:16.198Z",
+  "attempts": [
+    {
+      "ms": 11893,
+      "usage": {
+        "prompt_tokens": 13631,
+        "completion_tokens": 754,
+        "total_tokens": 14385,
+        "cost": 0.041616,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 13628,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.041616,
+          "upstream_inference_prompt_cost": 0.034076,
+          "upstream_inference_completions_cost": 0.00754
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 116,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"G1\",\n      \"found\": true,\n      \"value\": \"Yes — Material IP generally cannot be transferred or exclusively licensed to non-guarantors, or moved outside the guarantor group by designation. Exceptions include permitted bona fide non-affiliate cash sales and ordinary-course joint ventures.\",\n      \"section\": \"5.15(c)\",\n      \"quote\": \"and in no event shall the Borrower or any of its Restricted Subsidiaries sell, transfer or otherwise dispose of any Covered Assets (in each case, whether pursuant to a sale, lease, license, transfer, Investment, Restricted Payment, dividend or otherwise or relating to the exclusive rights thereto) to any Person that is neither a Guarantor nor the Borrower\",\n      \"confidence\": \"medium\",\n      \"note\": \"The prohibition on non-guarantors holding Covered Assets also limits designation. Non-exclusive licenses are expressly permitted.\"\n    },\n    {\n      \"field_id\": \"G2\",\n      \"found\": true,\n      \"value\": \"Yes, with exceptions — Payment or lien subordination generally requires each affected lender’s consent; pro rata sharing changes require each directly and adversely affected lender’s consent. Lowering First Out or Second Out payment priority has a separate >90% affected-exposure threshold plus Required Revolving and Required Term Loan Lender consent.\",\n      \"section\": \"9.02(c)(viii)–(x)\",\n      \"quote\": \"(viii) change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 9.02(c)(ix) waives its consent thresholds if all affected lenders can participate pro rata in the senior debt on equal principal terms and Required Revolving Lenders consent. Operation-of-law and qualifying bankruptcy financings are excepted from lien-subordination protection. Certain buyback, incremental and refinancing amendments to Section 2.18(c) have a separate consent rule.\"\n    },\n    {\n      \"field_id\": \"G3\",\n      \"found\": true,\n      \"value\": \"Yes — Loss of wholly owned status alone does not release a subsidiary guarantor. Release on that basis requires a permitted bona fide ordinary-course joint venture with a non-affiliate third party and a permitted deemed investment.\",\n      \"section\": \"9.14\",\n      \"quote\": \"if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents\",\n      \"confidence\": \"high\",\n      \"note\": \"The final paragraph limits the earlier borrower-requested release provision and independently bars releases in connection with or in furtherance of a Priming Financing/Liability Management Transaction.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes — Material IP generally cannot be transferred or exclusively licensed to non-guarantors, or moved outside the guarantor group by designation. Exceptions include permitted bona fide non-affiliate cash sales and ordinary-course joint ventures.",
+        "section": "5.15(c)",
+        "quote": "and in no event shall the Borrower or any of its Restricted Subsidiaries sell, transfer or otherwise dispose of any Covered Assets (in each case, whether pursuant to a sale, lease, license, transfer, Investment, Restricted Payment, dividend or otherwise or relating to the exclusive rights thereto) to any Person that is neither a Guarantor nor the Borrower",
+        "confidence": "medium",
+        "note": "The prohibition on non-guarantors holding Covered Assets also limits designation. Non-exclusive licenses are expressly permitted."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes, with exceptions — Payment or lien subordination generally requires each affected lender’s consent; pro rata sharing changes require each directly and adversely affected lender’s consent. Lowering First Out or Second Out payment priority has a separate >90% affected-exposure threshold plus Required Revolving and Required Term Loan Lender consent.",
+        "section": "9.02(c)(viii)–(x)",
+        "quote": "(viii) change any provision of Section 2.18(c) or Section 3.3 of the Collateral Trust Agreement, in each case in any manner that would alter the pro rata sharing of payments or other amounts required thereby, without the written consent of each Lender directly and adversely affected thereby",
+        "confidence": "medium",
+        "note": "Section 9.02(c)(ix) waives its consent thresholds if all affected lenders can participate pro rata in the senior debt on equal principal terms and Required Revolving Lenders consent. Operation-of-law and qualifying bankruptcy financings are excepted from lien-subordination protection. Certain buyback, incremental and refinancing amendments to Section 2.18(c) have a separate consent rule."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes — Loss of wholly owned status alone does not release a subsidiary guarantor. Release on that basis requires a permitted bona fide ordinary-course joint venture with a non-affiliate third party and a permitted deemed investment.",
+        "section": "9.14",
+        "quote": "if any Subsidiary Loan Party ceases to be wholly-owned by the Borrower or a Subsidiary Loan Party, such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents",
+        "confidence": "high",
+        "note": "The final paragraph limits the earlier borrower-requested release provision and independently bars releases in connection with or in furtherance of a Priming Financing/Liability Management Transaction."
+      }
+    ]
+  }
+}

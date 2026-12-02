@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:42:50.333Z",
+  "attempts": [
+    {
+      "ms": 66313,
+      "usage": {
+        "prompt_tokens": 14146,
+        "completion_tokens": 4186,
+        "total_tokens": 18332,
+        "cost": 0.105228,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.105228,
+          "upstream_inference_prompt_cost": 0.042438,
+          "upstream_inference_completions_cost": 0.06279
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3667,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"G1\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"low\", \"note\": \"The provided excerpts define 'Material Intellectual Property' (Section 1.1) and reference Section 5.10 for Unrestricted Subsidiaries, but omit Section 5.10 and the negative covenants (such as Investments and Dispositions) where any J.Crew-style restriction would appear.\"}, {\"field_id\": \"G2\", \"found\": true, \"value\": \"Yes. Subordinating liens on all or substantially all Collateral or payment priority of all or substantially all Loans requires consent of each non-defaulting Lender (excluding DIP financings and transactions offering bona fide pro rata participation). Altering Section 2.18(b) pro rata sharing requires consent of each directly and adversely affected Lender.\", \"section\": \"9.02(b)(A)(6), 9.02(b)(B)(4)\", \"quote\": \"(4) subordinate (x) the Liens with respect to all or substantially all of the value of the Collateral securing the Secured Obligations to any Lien securing Indebtedness for borrowed money (other than in connection with any debtor-in-possession (or equivalent or similar) financing or use of Collateral in an insolvency proceeding or any other proceeding under any Debtor Relief Laws)\", \"confidence\": \"high\", \"note\": \"Section 9.02(b)(B)(4) requires consent of each non-defaulting Lender for both lien and payment subordination (subject to DIP and bona fide pro rata participation carve-outs), and Section 9.02(b)(A)(6) requires consent of each directly and adversely affected Lender to alter pro rata sharing under Section 2.18(b).\"}, {\"field_id\": \"G3\", \"found\": true, \"value\": \"Yes. A Subsidiary Guarantor cannot be released solely for ceasing to be wholly owned unless equity is issued or disposed to a non-Affiliate pursuant to a permitted bona fide joint venture, not for the primary purpose of releasing the guarantee, and no Specified Event of Default exists or would immediately result.\", \"section\": \"9.22(c)\", \"quote\": \"Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary\", \"confidence\": \"high\", \"note\": \"\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "The provided excerpts define 'Material Intellectual Property' (Section 1.1) and reference Section 5.10 for Unrestricted Subsidiaries, but omit Section 5.10 and the negative covenants (such as Investments and Dispositions) where any J.Crew-style restriction would appear."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes. Subordinating liens on all or substantially all Collateral or payment priority of all or substantially all Loans requires consent of each non-defaulting Lender (excluding DIP financings and transactions offering bona fide pro rata participation). Altering Section 2.18(b) pro rata sharing requires consent of each directly and adversely affected Lender.",
+        "section": "9.02(b)(A)(6), 9.02(b)(B)(4)",
+        "quote": "(4) subordinate (x) the Liens with respect to all or substantially all of the value of the Collateral securing the Secured Obligations to any Lien securing Indebtedness for borrowed money (other than in connection with any debtor-in-possession (or equivalent or similar) financing or use of Collateral in an insolvency proceeding or any other proceeding under any Debtor Relief Laws)",
+        "confidence": "high",
+        "note": "Section 9.02(b)(B)(4) requires consent of each non-defaulting Lender for both lien and payment subordination (subject to DIP and bona fide pro rata participation carve-outs), and Section 9.02(b)(A)(6) requires consent of each directly and adversely affected Lender to alter pro rata sharing under Section 2.18(b)."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes. A Subsidiary Guarantor cannot be released solely for ceasing to be wholly owned unless equity is issued or disposed to a non-Affiliate pursuant to a permitted bona fide joint venture, not for the primary purpose of releasing the guarantee, and no Specified Event of Default exists or would immediately result.",
+        "section": "9.22(c)",
+        "quote": "Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary",
+        "confidence": "high",
+        "note": ""
+      }
+    ]
+  }
+}

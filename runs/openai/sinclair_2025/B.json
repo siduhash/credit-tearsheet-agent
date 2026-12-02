@@ -1,0 +1,92 @@
+{
+  "group": "B",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:45:50.241Z",
+  "attempts": [
+    {
+      "ms": 16040,
+      "usage": {
+        "prompt_tokens": 16108,
+        "completion_tokens": 1314,
+        "total_tokens": 17422,
+        "cost": 0.0534085,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 16105,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0534085,
+          "upstream_inference_prompt_cost": 0.0402685,
+          "upstream_inference_completions_cost": 0.01314
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 266,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"B1\",\n      \"found\": true,\n      \"value\": \"Term B-6: S+330; Term B-7: S+410. No pricing grid or step-down.\",\n      \"section\": \"1.01 \\\"Applicable Rate\\\"\",\n      \"quote\": \"(b) with respect to any Term B-7 Loan, (i) 3.10% per annum in the case of an ABR Loan or (ii) 4.10% per annum in the case of a Term Benchmark Loan,\",\n      \"confidence\": \"medium\",\n      \"note\": \"Clause (a) sets the B-6 margin at 3.30%. The margins are added to Adjusted Term SOFR under 2.13(b). Separate 1-, 3- and 6-month benchmark adjustments are 11.448/26.161/42.826 bps for B-6 and 10/15/25 bps for B-7.\"\n    },\n    {\n      \"field_id\": \"B2\",\n      \"found\": true,\n      \"value\": \"S+200; no pricing grid.\",\n      \"section\": \"1.01 \\\"Applicable Rate\\\"\",\n      \"quote\": \"(c) with respect to any Revolving Loan, (i) 1.00% per annum in the case of an ABR Loan or (ii) 2.00% per annum in the case of a Term Benchmark Loan.\",\n      \"confidence\": \"high\",\n      \"note\": \"The margin is added to Adjusted Term SOFR under 2.13(b). Separate 1-, 3- and 6-month benchmark adjustments are 10/15/25 bps, respectively.\"\n    },\n    {\n      \"field_id\": \"B3\",\n      \"found\": true,\n      \"value\": \"0.00% (Term B-6 and Term B-7; applied to Adjusted Term SOFR).\",\n      \"section\": \"1.01 \\\"Floor\\\"\",\n      \"quote\": \"For the avoidance of doubt, the Floor for each of the Term B-6 Loans, Term B-7 Loans and Revolving Loans for each of the Adjusted Term SOFR Rate and Adjusted Daily Simple SOFR Rate shall be 0.00%.\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"B4\",\n      \"found\": true,\n      \"value\": \"50 bps p.a. until the §5.01(d) certificate is delivered. Thereafter by First Lien Leverage Ratio: >3.00x: 50 bps; >2.75x to ≤3.00x: 37.5 bps; ≤2.75x: 25 bps. The Agent or Required Lenders may apply 50 bps for late certification or a continuing Event of Default.\",\n      \"section\": \"1.01 \\\"Applicable Revolving Commitment Fee Rate\\\"\",\n      \"quote\": \"(B) if the First Lien Leverage Ratio as set forth in the most recent certificate of a Financial Officer received by the Administrative Agent pursuant to Section 5.01(d) is less than or equal to 3.00 to 1.00 and greater than 2.75 to 1.00, a percentage per annum equal to 0.375%\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 2.12(a) applies the fee to average daily unused commitments. Grid changes take effect on the first Business Day after certificate delivery.\"\n    },\n    {\n      \"field_id\": \"B5\",\n      \"found\": true,\n      \"value\": \"Term B-6 and Term B-7: 1.00% p.a. of original principal, paid quarterly (0.25% per installment) starting June 30, 2025; remaining balance due at each tranche’s maturity.\",\n      \"section\": \"2.10(a)\",\n      \"quote\": \"the Borrower shall repay Term B-6 Loan Borrowings and Term B-7 Loan Borrowings on the last Business Day of each of March, June, September and December (commencing on June 30, 2025)\",\n      \"confidence\": \"medium\",\n      \"note\": \"The annualized rate reflects four quarterly installments of 0.25% for each tranche under clauses (i)(A) and (ii)(A).\"\n    },\n    {\n      \"field_id\": \"B6\",\n      \"found\": true,\n      \"value\": \"N/A — voluntary prepayments permitted at any time without premium or penalty; no soft call.\",\n      \"section\": \"2.11(a)(i)\",\n      \"quote\": \"The Borrower shall have the right at any time and from time to time to prepay any Borrowing in whole or in part, without premium or penalty.\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "B1",
+        "found": true,
+        "value": "Term B-6: S+330; Term B-7: S+410. No pricing grid or step-down.",
+        "section": "1.01 \"Applicable Rate\"",
+        "quote": "(b) with respect to any Term B-7 Loan, (i) 3.10% per annum in the case of an ABR Loan or (ii) 4.10% per annum in the case of a Term Benchmark Loan,",
+        "confidence": "medium",
+        "note": "Clause (a) sets the B-6 margin at 3.30%. The margins are added to Adjusted Term SOFR under 2.13(b). Separate 1-, 3- and 6-month benchmark adjustments are 11.448/26.161/42.826 bps for B-6 and 10/15/25 bps for B-7."
+      },
+      {
+        "field_id": "B2",
+        "found": true,
+        "value": "S+200; no pricing grid.",
+        "section": "1.01 \"Applicable Rate\"",
+        "quote": "(c) with respect to any Revolving Loan, (i) 1.00% per annum in the case of an ABR Loan or (ii) 2.00% per annum in the case of a Term Benchmark Loan.",
+        "confidence": "high",
+        "note": "The margin is added to Adjusted Term SOFR under 2.13(b). Separate 1-, 3- and 6-month benchmark adjustments are 10/15/25 bps, respectively."
+      },
+      {
+        "field_id": "B3",
+        "found": true,
+        "value": "0.00% (Term B-6 and Term B-7; applied to Adjusted Term SOFR).",
+        "section": "1.01 \"Floor\"",
+        "quote": "For the avoidance of doubt, the Floor for each of the Term B-6 Loans, Term B-7 Loans and Revolving Loans for each of the Adjusted Term SOFR Rate and Adjusted Daily Simple SOFR Rate shall be 0.00%.",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "B4",
+        "found": true,
+        "value": "50 bps p.a. until the §5.01(d) certificate is delivered. Thereafter by First Lien Leverage Ratio: >3.00x: 50 bps; >2.75x to ≤3.00x: 37.5 bps; ≤2.75x: 25 bps. The Agent or Required Lenders may apply 50 bps for late certification or a continuing Event of Default.",
+        "section": "1.01 \"Applicable Revolving Commitment Fee Rate\"",
+        "quote": "(B) if the First Lien Leverage Ratio as set forth in the most recent certificate of a Financial Officer received by the Administrative Agent pursuant to Section 5.01(d) is less than or equal to 3.00 to 1.00 and greater than 2.75 to 1.00, a percentage per annum equal to 0.375%",
+        "confidence": "medium",
+        "note": "Section 2.12(a) applies the fee to average daily unused commitments. Grid changes take effect on the first Business Day after certificate delivery."
+      },
+      {
+        "field_id": "B5",
+        "found": true,
+        "value": "Term B-6 and Term B-7: 1.00% p.a. of original principal, paid quarterly (0.25% per installment) starting June 30, 2025; remaining balance due at each tranche’s maturity.",
+        "section": "2.10(a)",
+        "quote": "the Borrower shall repay Term B-6 Loan Borrowings and Term B-7 Loan Borrowings on the last Business Day of each of March, June, September and December (commencing on June 30, 2025)",
+        "confidence": "medium",
+        "note": "The annualized rate reflects four quarterly installments of 0.25% for each tranche under clauses (i)(A) and (ii)(A)."
+      },
+      {
+        "field_id": "B6",
+        "found": true,
+        "value": "N/A — voluntary prepayments permitted at any time without premium or penalty; no soft call.",
+        "section": "2.11(a)(i)",
+        "quote": "The Borrower shall have the right at any time and from time to time to prepay any Borrowing in whole or in part, without premium or penalty.",
+        "confidence": "high",
+        "note": ""
+      }
+    ]
+  }
+}

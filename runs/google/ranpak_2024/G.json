@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:54:40.569Z",
+  "attempts": [
+    {
+      "ms": 69923,
+      "usage": {
+        "prompt_tokens": 16476,
+        "completion_tokens": 4941,
+        "total_tokens": 21417,
+        "cost": 0.123543,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.123543,
+          "upstream_inference_prompt_cost": 0.049428,
+          "upstream_inference_completions_cost": 0.074115
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4238,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"G1\", \"found\": true, \"value\": \"Yes; prohibits transferring legal title (or similar effect) of Material Intellectual Property by Holdings or Loan Parties to Unrestricted Subsidiaries or non-Loan Party Restricted Subsidiaries via Restricted Payments, Investments, or Dispositions (excluding non-exclusive or limited field/territory exclusive licenses), and prohibits designating Subsidiaries owning Material Intellectual Property as Unrestricted Subsidiaries.\", \"section\": \"5.10, 6.04(a), 6.06, 6.07\", \"quote\": \"Notwithstanding the foregoing, any Investment in the form of a transfer of actual legal title (or transfer of similar effect) of Material Intellectual Property by Holdings or any Loan Party to any Unrestricted Subsidiary or to any Restricted Subsidiary that is not a Loan Party shall not be permitted;\", \"confidence\": \"high\", \"note\": \"Also restricts Restricted Payments (6.04(a)), Dispositions (6.07), and designation of Unrestricted Subsidiaries owning Material Intellectual Property (5.10); carves out non-exclusive licenses and legitimate limited field/territory exclusive licenses not transferring beneficial ownership.\"}, {\"field_id\": \"G2\", \"found\": true, \"value\": \"Yes; subordinating Liens on all/substantially all Collateral or payment priority of all/substantially all Loans requires consent of each non-Defaulting Lender (carving out DIP financings and transactions offering each Lender a bona fide pro rata participation opportunity), and altering Section 2.18(b) pro rata waterfall requires each directly and adversely affected Lender's consent.\", \"section\": \"9.02(b)(A)(6), 9.02(b)(B)(4)\", \"quote\": \"subordinate (x) the Liens with respect to all or substantially all of the value of the Collateral securing the Secured Obligations to any Lien securing Indebtedness for borrowed money\", \"confidence\": \"high\", \"note\": \"Section 9.02(b)(B)(4) covers both lien and payment subordination with DIP and bona fide pro rata participation carve-outs (requiring each non-Defaulting Lender's consent). Section 9.02(b)(A)(6) protects the Section 2.18(b) waterfall/pro rata sharing (each directly and adversely affected Lender), but does not explicitly reference Section 2.18(c).\"}, {\"field_id\": \"G3\", \"found\": true, \"value\": \"Yes; a Subsidiary Guarantor cannot be released solely for ceasing to be Wholly-Owned unless it results from a permitted equity issuance/Disposition to a non-Affiliate, not primarily to trigger release, pursuant to a bona fide joint venture, with no Specified Event of Default continuing or resulting.\", \"section\": \"9.22(c)\", \"quote\": \"Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary\", \"confidence\": \"high\", \"note\": \"Section 9.22(c) permits release only if the equity issuance or Disposition is to a non-Loan Party/non-Affiliate, not entered into for the primary purpose of triggering release, pursuant to a permitted bona fide joint venture, and no Specified Event of Default exists or would immediately result.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes; prohibits transferring legal title (or similar effect) of Material Intellectual Property by Holdings or Loan Parties to Unrestricted Subsidiaries or non-Loan Party Restricted Subsidiaries via Restricted Payments, Investments, or Dispositions (excluding non-exclusive or limited field/territory exclusive licenses), and prohibits designating Subsidiaries owning Material Intellectual Property as Unrestricted Subsidiaries.",
+        "section": "5.10, 6.04(a), 6.06, 6.07",
+        "quote": "Notwithstanding the foregoing, any Investment in the form of a transfer of actual legal title (or transfer of similar effect) of Material Intellectual Property by Holdings or any Loan Party to any Unrestricted Subsidiary or to any Restricted Subsidiary that is not a Loan Party shall not be permitted;",
+        "confidence": "high",
+        "note": "Also restricts Restricted Payments (6.04(a)), Dispositions (6.07), and designation of Unrestricted Subsidiaries owning Material Intellectual Property (5.10); carves out non-exclusive licenses and legitimate limited field/territory exclusive licenses not transferring beneficial ownership."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes; subordinating Liens on all/substantially all Collateral or payment priority of all/substantially all Loans requires consent of each non-Defaulting Lender (carving out DIP financings and transactions offering each Lender a bona fide pro rata participation opportunity), and altering Section 2.18(b) pro rata waterfall requires each directly and adversely affected Lender's consent.",
+        "section": "9.02(b)(A)(6), 9.02(b)(B)(4)",
+        "quote": "subordinate (x) the Liens with respect to all or substantially all of the value of the Collateral securing the Secured Obligations to any Lien securing Indebtedness for borrowed money",
+        "confidence": "high",
+        "note": "Section 9.02(b)(B)(4) covers both lien and payment subordination with DIP and bona fide pro rata participation carve-outs (requiring each non-Defaulting Lender's consent). Section 9.02(b)(A)(6) protects the Section 2.18(b) waterfall/pro rata sharing (each directly and adversely affected Lender), but does not explicitly reference Section 2.18(c)."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes; a Subsidiary Guarantor cannot be released solely for ceasing to be Wholly-Owned unless it results from a permitted equity issuance/Disposition to a non-Affiliate, not primarily to trigger release, pursuant to a bona fide joint venture, with no Specified Event of Default continuing or resulting.",
+        "section": "9.22(c)",
+        "quote": "Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary",
+        "confidence": "high",
+        "note": "Section 9.22(c) permits release only if the equity issuance or Disposition is to a non-Loan Party/non-Affiliate, not entered into for the primary purpose of triggering release, pursuant to a permitted bona fide joint venture, and no Specified Event of Default exists or would immediately result."
+      }
+    ]
+  }
+}

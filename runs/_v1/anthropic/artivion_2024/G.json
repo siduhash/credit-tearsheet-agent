@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:39:19.251Z",
+  "attempts": [
+    {
+      "ms": 5607,
+      "usage": {
+        "prompt_tokens": 20090,
+        "completion_tokens": 758,
+        "total_tokens": 20848,
+        "cost": 0.04776,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.04776,
+          "upstream_inference_prompt_cost": 0.04018,
+          "upstream_inference_completions_cost": 0.00758
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"G1\",\"found\":true,\"value\":\"Yes. No Unrestricted Subsidiary may own, hold or exclusively license material IP, and no Credit Party or Subsidiary may transfer or exclusively license material IP to an Unrestricted Subsidiary.\",\"section\":\"5.13\",\"quote\":\"(iv) no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)\",\"confidence\":\"high\",\"note\":\"Blocker is a condition to designating Unrestricted Subsidiaries and also a flat prohibition on transfers or exclusive licenses of material IP.\"},{\"field_id\":\"G2\",\"found\":true,\"value\":\"Yes, in part. All Lenders must consent to subordinating the Obligations, to altering the application of repayments between Classes or modifying Section 2.17 (sharing), and to amending Pro Rata Share. Lien subordination needs all Lenders only for all or substantially all Collateral.\",\"section\":\"10.5(b)(xiii)\",\"quote\":\"(xiii) subordinate the Obligations under the Credit Documents to any other Indebtedness without the written consent of all Lenders\",\"confidence\":\"medium\",\"note\":\"Combines 10.5(b)(xiii), (b)(viii), (b)(x) and 10.5(c)(iii). Lien subordination protection is limited to all or substantially all Collateral, with an exception for securing additional obligations equally and ratably. Consent is of all Lenders, not only affected ones. Section 10.5(f)(i) lets Required Lenders add facilities sharing ratably.\"},{\"field_id\":\"G3\",\"found\":false,\"value\":\"\",\"section\":\"\",\"quote\":\"\",\"confidence\":\"medium\",\"note\":\"No Chewy-style blocker found. Section 9.10(a)(i) releases a Guarantor automatically if it ceases to be a Subsidiary, with a carve-out only where it still guarantees certain other debt. Nothing addresses a Guarantor becoming non-wholly owned. Section 7.11 (also referenced for release) is not in the excerpts.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes. No Unrestricted Subsidiary may own, hold or exclusively license material IP, and no Credit Party or Subsidiary may transfer or exclusively license material IP to an Unrestricted Subsidiary.",
+        "section": "5.13",
+        "quote": "(iv) no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)",
+        "confidence": "high",
+        "note": "Blocker is a condition to designating Unrestricted Subsidiaries and also a flat prohibition on transfers or exclusive licenses of material IP."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes, in part. All Lenders must consent to subordinating the Obligations, to altering the application of repayments between Classes or modifying Section 2.17 (sharing), and to amending Pro Rata Share. Lien subordination needs all Lenders only for all or substantially all Collateral.",
+        "section": "10.5(b)(xiii)",
+        "quote": "(xiii) subordinate the Obligations under the Credit Documents to any other Indebtedness without the written consent of all Lenders",
+        "confidence": "medium",
+        "note": "Combines 10.5(b)(xiii), (b)(viii), (b)(x) and 10.5(c)(iii). Lien subordination protection is limited to all or substantially all Collateral, with an exception for securing additional obligations equally and ratably. Consent is of all Lenders, not only affected ones. Section 10.5(f)(i) lets Required Lenders add facilities sharing ratably."
+      },
+      {
+        "field_id": "G3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "No Chewy-style blocker found. Section 9.10(a)(i) releases a Guarantor automatically if it ceases to be a Subsidiary, with a carve-out only where it still guarantees certain other debt. Nothing addresses a Guarantor becoming non-wholly owned. Section 7.11 (also referenced for release) is not in the excerpts."
+      }
+    ]
+  }
+}

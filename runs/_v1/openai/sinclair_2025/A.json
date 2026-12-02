@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:37:18.949Z",
+  "attempts": [
+    {
+      "ms": 8837,
+      "usage": {
+        "prompt_tokens": 8299,
+        "completion_tokens": 660,
+        "total_tokens": 8959,
+        "cost": 0.027346,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 8296,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.027346,
+          "upstream_inference_prompt_cost": 0.020746,
+          "upstream_inference_completions_cost": 0.0066
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 76,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"A1\",\n      \"found\": true,\n      \"value\": \"Sinclair Television Group, Inc.\",\n      \"section\": \"Preamble\",\n      \"quote\": \"SINCLAIR TELEVISION GROUP, INC., as the Borrower\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A2\",\n      \"found\": true,\n      \"value\": \"Sinclair Broadcast Group, LLC\",\n      \"section\": \"Preamble\",\n      \"quote\": \"SINCLAIR BROADCAST GROUP, LLC, as Parent\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A3\",\n      \"found\": true,\n      \"value\": \"JPMorgan Chase Bank, N.A.\",\n      \"section\": \"Preamble\",\n      \"quote\": \"JPMORGAN CHASE BANK, N.A., as Administrative Agent\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A4\",\n      \"found\": true,\n      \"value\": \"2025-02-12\",\n      \"section\": \"Preamble\",\n      \"quote\": \"CREDIT AGREEMENT dated as of February 12, 2025\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A5\",\n      \"found\": true,\n      \"value\": \"2022A Revolving Loans | revolver | $575mm | 2030-02-12, springing to 91 days before maturity of any specified debt tranche if >$25mm remains outstanding then\\nTerm B-6 Loans | term loan | $711.37337378mm | 2029-12-31\\nTerm B-7 Loans | term loan | $731.25mm | 2030-12-31\",\n      \"section\": \"1.01 \\\"Revolving Commitment\\\"\",\n      \"quote\": \"The initial aggregate amount of the Lenders’ Revolving Commitments as of the Effective Date is $575,000,000.\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 2.01 establishes the closing facilities. Term amounts are inferred from the recitals’ pre-exchange balances and dollar-for-dollar exchanges. Maturities are in the respective 1.01 definitions. The revolver springing test covers existing Term B-3 Loans, Term B-4 Loans, Existing Senior Unsecured Notes, and tranches of First Out Facilities, 8.125% First Out First Lien Senior Secured Notes or Second Out Debt, including amendments, refinancings or replacements as specified.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Sinclair Television Group, Inc.",
+        "section": "Preamble",
+        "quote": "SINCLAIR TELEVISION GROUP, INC., as the Borrower",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A2",
+        "found": true,
+        "value": "Sinclair Broadcast Group, LLC",
+        "section": "Preamble",
+        "quote": "SINCLAIR BROADCAST GROUP, LLC, as Parent",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "JPMorgan Chase Bank, N.A.",
+        "section": "Preamble",
+        "quote": "JPMORGAN CHASE BANK, N.A., as Administrative Agent",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2025-02-12",
+        "section": "Preamble",
+        "quote": "CREDIT AGREEMENT dated as of February 12, 2025",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "2022A Revolving Loans | revolver | $575mm | 2030-02-12, springing to 91 days before maturity of any specified debt tranche if >$25mm remains outstanding then\nTerm B-6 Loans | term loan | $711.37337378mm | 2029-12-31\nTerm B-7 Loans | term loan | $731.25mm | 2030-12-31",
+        "section": "1.01 \"Revolving Commitment\"",
+        "quote": "The initial aggregate amount of the Lenders’ Revolving Commitments as of the Effective Date is $575,000,000.",
+        "confidence": "medium",
+        "note": "Section 2.01 establishes the closing facilities. Term amounts are inferred from the recitals’ pre-exchange balances and dollar-for-dollar exchanges. Maturities are in the respective 1.01 definitions. The revolver springing test covers existing Term B-3 Loans, Term B-4 Loans, Existing Senior Unsecured Notes, and tranches of First Out Facilities, 8.125% First Out First Lien Senior Secured Notes or Second Out Debt, including amendments, refinancings or replacements as specified."
+      }
+    ]
+  }
+}

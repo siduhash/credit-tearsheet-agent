@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:46:13.893Z",
+  "attempts": [
+    {
+      "ms": 39575,
+      "usage": {
+        "prompt_tokens": 3749,
+        "completion_tokens": 3086,
+        "total_tokens": 6835,
+        "cost": 0.057537,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.057537,
+          "upstream_inference_prompt_cost": 0.011247,
+          "upstream_inference_completions_cost": 0.04629
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2769,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"D1\", \"found\": true, \"value\": \"20% of Consolidated EBITDA (before giving effect to clause (b) add-backs)\", \"section\": \"1.1 \\\"Consolidated EBITDA\\\"\", \"quote\": \"shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).\", \"confidence\": \"high\", \"note\": \"Cap applies to actions taken or initiated after the Effective Date, excluding amounts already included in pre-Effective Date Consolidated EBITDA calculations and specifically identifiable contractual retransmission revenue from contracts acquired in broadcast industry Acquisition Transactions and Investments.\"}, {\"field_id\": \"D2\", \"found\": true, \"value\": \"12 months (actions occurring on or prior to 12 full months after final consummation)\", \"section\": \"1.1 \\\"Consolidated EBITDA\\\"\", \"quote\": \"occurring on or prior to the date that is 12 full months after the date of final consummation of any investment, disposition of assets, property, Capital Stock or Indebtedness, incurrence, prepayment or repayment of Indebtedness, Restricted Payment, Subsidiary designation, restructuring, cost saving initiative or other initiative (including any Acquisition Transactions)\", \"confidence\": \"medium\", \"note\": \"The 12 full months window applies to actions occurring after final consummation of the relevant transaction or initiative; the projected cost savings themselves are added to Consolidated EBITDA until fully realized.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Consolidated EBITDA (before giving effect to clause (b) add-backs)",
+        "section": "1.1 \"Consolidated EBITDA\"",
+        "quote": "shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).",
+        "confidence": "high",
+        "note": "Cap applies to actions taken or initiated after the Effective Date, excluding amounts already included in pre-Effective Date Consolidated EBITDA calculations and specifically identifiable contractual retransmission revenue from contracts acquired in broadcast industry Acquisition Transactions and Investments."
+      },
+      {
+        "field_id": "D2",
+        "found": true,
+        "value": "12 months (actions occurring on or prior to 12 full months after final consummation)",
+        "section": "1.1 \"Consolidated EBITDA\"",
+        "quote": "occurring on or prior to the date that is 12 full months after the date of final consummation of any investment, disposition of assets, property, Capital Stock or Indebtedness, incurrence, prepayment or repayment of Indebtedness, Restricted Payment, Subsidiary designation, restructuring, cost saving initiative or other initiative (including any Acquisition Transactions)",
+        "confidence": "medium",
+        "note": "The 12 full months window applies to actions occurring after final consummation of the relevant transaction or initiative; the projected cost savings themselves are added to Consolidated EBITDA until fully realized."
+      }
+    ]
+  }
+}

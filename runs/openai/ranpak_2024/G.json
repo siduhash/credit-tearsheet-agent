@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:48:49.336Z",
+  "attempts": [
+    {
+      "ms": 12047,
+      "usage": {
+        "prompt_tokens": 17032,
+        "completion_tokens": 820,
+        "total_tokens": 17852,
+        "cost": 0.0507785,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 17029,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0507785,
+          "upstream_inference_prompt_cost": 0.0425785,
+          "upstream_inference_completions_cost": 0.0082
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 117,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"G1\",\n      \"found\": true,\n      \"value\": \"Yes — Holdings and Loan Parties cannot transfer title to Material Intellectual Property (or use a license with equivalent effect) to Unrestricted Subsidiaries or non-Loan-Party Restricted Subsidiaries. A subsidiary owning Material Intellectual Property cannot be designated unrestricted.\",\n      \"section\": \"6.07\",\n      \"quote\": \"Notwithstanding the foregoing, any Disposition in the form of a transfer of actual legal title (or transfer of similar effect) of Material Intellectual Property by Holdings or any Loan Party to any Unrestricted Subsidiary or to any Restricted Subsidiary that is not a Loan Party shall not be permitted;\",\n      \"confidence\": \"medium\",\n      \"note\": \"Sections 6.04 and 6.06 impose parallel restrictions on Restricted Payments and Investments. Section 5.10(iii) bars designation. Non-exclusive licenses and legitimate field- or territory-limited exclusive licenses are carved out if they do not effectively transfer beneficial ownership. The defined term excludes customer lists.\"\n    },\n    {\n      \"field_id\": \"G2\",\n      \"found\": true,\n      \"value\": \"Yes — Subordinating all or substantially all loan payment priority or collateral lien value requires each non-defaulting lender’s prior written consent, subject to bona fide pro rata participation and insolvency exceptions. Changes expressly altering pro rata sharing under the §2.18(b) waterfall require each directly and adversely affected lender’s consent, subject to exceptions.\",\n      \"section\": \"9.02(b)(A)(6); 9.02(b)(B)(4)\",\n      \"quote\": \"waive, amend or modify the provisions of Section 2.18(b) of this Agreement in a manner that would by its terms alter the pro rata sharing of payments required thereby (except in connection with any transaction permitted under Sections 2.22, 2.23, 9.02(c) and/or 9.05(g) or as otherwise provided in this Section 9.02);\",\n      \"confidence\": \"medium\",\n      \"note\": \"The affected-lender right does not expressly cover every waterfall change or amendments to the separate sharing provision in §2.18(c). Section 9.02(b)(B)(4) contains the subordination protection; §9.02 also restricts voting by Net Short Lenders.\"\n    },\n    {\n      \"field_id\": \"G3\",\n      \"found\": true,\n      \"value\": \"Yes — Loss of wholly owned status alone does not release the guarantor unless it results from a permitted bona fide JV equity issuance or disposition to a non-Loan Party that is not a Loan Party affiliate, not primarily intended to end Loan Party status or trigger release, with no Specified Event of Default continuing or immediately resulting.\",\n      \"section\": \"9.22(c)\",\n      \"quote\": \"Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary\",\n      \"confidence\": \"high\",\n      \"note\": \"This limits the automatic release under §9.22(a) for becoming an Excluded Subsidiary, a definition that includes non-wholly-owned Restricted Subsidiaries.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes — Holdings and Loan Parties cannot transfer title to Material Intellectual Property (or use a license with equivalent effect) to Unrestricted Subsidiaries or non-Loan-Party Restricted Subsidiaries. A subsidiary owning Material Intellectual Property cannot be designated unrestricted.",
+        "section": "6.07",
+        "quote": "Notwithstanding the foregoing, any Disposition in the form of a transfer of actual legal title (or transfer of similar effect) of Material Intellectual Property by Holdings or any Loan Party to any Unrestricted Subsidiary or to any Restricted Subsidiary that is not a Loan Party shall not be permitted;",
+        "confidence": "medium",
+        "note": "Sections 6.04 and 6.06 impose parallel restrictions on Restricted Payments and Investments. Section 5.10(iii) bars designation. Non-exclusive licenses and legitimate field- or territory-limited exclusive licenses are carved out if they do not effectively transfer beneficial ownership. The defined term excludes customer lists."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes — Subordinating all or substantially all loan payment priority or collateral lien value requires each non-defaulting lender’s prior written consent, subject to bona fide pro rata participation and insolvency exceptions. Changes expressly altering pro rata sharing under the §2.18(b) waterfall require each directly and adversely affected lender’s consent, subject to exceptions.",
+        "section": "9.02(b)(A)(6); 9.02(b)(B)(4)",
+        "quote": "waive, amend or modify the provisions of Section 2.18(b) of this Agreement in a manner that would by its terms alter the pro rata sharing of payments required thereby (except in connection with any transaction permitted under Sections 2.22, 2.23, 9.02(c) and/or 9.05(g) or as otherwise provided in this Section 9.02);",
+        "confidence": "medium",
+        "note": "The affected-lender right does not expressly cover every waterfall change or amendments to the separate sharing provision in §2.18(c). Section 9.02(b)(B)(4) contains the subordination protection; §9.02 also restricts voting by Net Short Lenders."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes — Loss of wholly owned status alone does not release the guarantor unless it results from a permitted bona fide JV equity issuance or disposition to a non-Loan Party that is not a Loan Party affiliate, not primarily intended to end Loan Party status or trigger release, with no Specified Event of Default continuing or immediately resulting.",
+        "section": "9.22(c)",
+        "quote": "Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary",
+        "confidence": "high",
+        "note": "This limits the automatic release under §9.22(a) for becoming an Excluded Subsidiary, a definition that includes non-wholly-owned Restricted Subsidiaries."
+      }
+    ]
+  }
+}

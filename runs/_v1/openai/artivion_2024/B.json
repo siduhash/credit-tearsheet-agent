@@ -1,0 +1,92 @@
+{
+  "group": "B",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:38:30.230Z",
+  "attempts": [
+    {
+      "ms": 14785,
+      "usage": {
+        "prompt_tokens": 13615,
+        "completion_tokens": 1240,
+        "total_tokens": 14855,
+        "cost": 0.046436,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 13612,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.046436,
+          "upstream_inference_prompt_cost": 0.034036,
+          "upstream_inference_completions_cost": 0.0124
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 359,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"B1\",\n      \"found\": true,\n      \"value\": \"S+650 initially. From the third Business Day after receipt of the Q2-2025 financial statements and compliance certificate, by Total Net Leverage Ratio: >3.75x: S+650; ≤3.75x: S+625. S+650 if required reporting is missing or a Default or Event of Default is continuing.\",\n      \"section\": \"1.1 \\\"Applicable Margin\\\"\",\n      \"quote\": \"Pricing Level Total Net Leverage Ratio SOFR Margin Base Rate Margin Greater than 3.75:1.00 6.50% 5.50% Equal to or below 3.75:1.00 6.25% 5.25%\",\n      \"confidence\": \"medium\",\n      \"note\": \"The grid supplies the spreads; the surrounding clauses specify the initial rate, effective date and fallback.\"\n    },\n    {\n      \"field_id\": \"B2\",\n      \"found\": true,\n      \"value\": \"S+400; flat, no grid.\",\n      \"section\": \"1.1 \\\"Applicable Margin\\\"\",\n      \"quote\": \"(c) with respect to Revolving Loans, a percentage per annum equal to (x) for SOFR Loans, 4.00% and (y) for Base Rate Loans, 3.00%.\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"B3\",\n      \"found\": true,\n      \"value\": \"2.00%\",\n      \"section\": \"1.1 \\\"Adjusted Term SOFR\\\"\",\n      \"quote\": \"“Adjusted Term SOFR” means, for purposes of any calculation, the rate per annum equal to Term SOFR for such calculation; provided, however, that if Adjusted Term SOFR at any time would otherwise be less than two percent (2.00%), such rate shall be deemed to be two percent (2.00%) (including for purposes of clause (c) in the definition of “Base Rate”).\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"B4\",\n      \"found\": true,\n      \"value\": \"50 bps p.a. on unused commitments; flat, no grid.\",\n      \"section\": \"1.1 \\\"Applicable Commitment Fee Rate\\\"\",\n      \"quote\": \"“Applicable Commitment Fee Rate” means 0.50% per annum\",\n      \"confidence\": \"high\",\n      \"note\": \"Section 2.11(a)(i) applies the rate to average daily unused commitments.\"\n    },\n    {\n      \"field_id\": \"B5\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"Sections 2.15 and 2.25 refer to scheduled installments, but the amortization schedule is not included in the excerpts. The rate and frequency cannot be verified.\"\n    },\n    {\n      \"field_id\": \"B6\",\n      \"found\": true,\n      \"value\": \"5% before Jan. 18, 2025; 1% from Jan. 18, 2025 to before Jan. 18, 2026. Applies to voluntary prepayments, mandatory prepayments under §2.14 except the excess cash flow sweep, non-consenting lender replacements, and repayments upon payment or specified insolvency Events of Default.\",\n      \"section\": \"2.11(d)\",\n      \"quote\": \"(y) if the fee is triggered on and after January 18, 2025 but prior to January 18, 2026, 1.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid.\",\n      \"confidence\": \"medium\",\n      \"note\": \"The preceding clauses set the 5.00% tier and identify the triggers, including Events of Default under Sections 8.1(a), 8.1(f) and 8.1(g). This is not limited to repricings.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "B1",
+        "found": true,
+        "value": "S+650 initially. From the third Business Day after receipt of the Q2-2025 financial statements and compliance certificate, by Total Net Leverage Ratio: >3.75x: S+650; ≤3.75x: S+625. S+650 if required reporting is missing or a Default or Event of Default is continuing.",
+        "section": "1.1 \"Applicable Margin\"",
+        "quote": "Pricing Level Total Net Leverage Ratio SOFR Margin Base Rate Margin Greater than 3.75:1.00 6.50% 5.50% Equal to or below 3.75:1.00 6.25% 5.25%",
+        "confidence": "medium",
+        "note": "The grid supplies the spreads; the surrounding clauses specify the initial rate, effective date and fallback."
+      },
+      {
+        "field_id": "B2",
+        "found": true,
+        "value": "S+400; flat, no grid.",
+        "section": "1.1 \"Applicable Margin\"",
+        "quote": "(c) with respect to Revolving Loans, a percentage per annum equal to (x) for SOFR Loans, 4.00% and (y) for Base Rate Loans, 3.00%.",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "B3",
+        "found": true,
+        "value": "2.00%",
+        "section": "1.1 \"Adjusted Term SOFR\"",
+        "quote": "“Adjusted Term SOFR” means, for purposes of any calculation, the rate per annum equal to Term SOFR for such calculation; provided, however, that if Adjusted Term SOFR at any time would otherwise be less than two percent (2.00%), such rate shall be deemed to be two percent (2.00%) (including for purposes of clause (c) in the definition of “Base Rate”).",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "B4",
+        "found": true,
+        "value": "50 bps p.a. on unused commitments; flat, no grid.",
+        "section": "1.1 \"Applicable Commitment Fee Rate\"",
+        "quote": "“Applicable Commitment Fee Rate” means 0.50% per annum",
+        "confidence": "high",
+        "note": "Section 2.11(a)(i) applies the rate to average daily unused commitments."
+      },
+      {
+        "field_id": "B5",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Sections 2.15 and 2.25 refer to scheduled installments, but the amortization schedule is not included in the excerpts. The rate and frequency cannot be verified."
+      },
+      {
+        "field_id": "B6",
+        "found": true,
+        "value": "5% before Jan. 18, 2025; 1% from Jan. 18, 2025 to before Jan. 18, 2026. Applies to voluntary prepayments, mandatory prepayments under §2.14 except the excess cash flow sweep, non-consenting lender replacements, and repayments upon payment or specified insolvency Events of Default.",
+        "section": "2.11(d)",
+        "quote": "(y) if the fee is triggered on and after January 18, 2025 but prior to January 18, 2026, 1.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid.",
+        "confidence": "medium",
+        "note": "The preceding clauses set the 5.00% tier and identify the triggers, including Events of Default under Sections 8.1(a), 8.1(f) and 8.1(g). This is not limited to repricings."
+      }
+    ]
+  }
+}

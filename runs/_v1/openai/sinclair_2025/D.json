@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:37:23.303Z",
+  "attempts": [
+    {
+      "ms": 4354,
+      "usage": {
+        "prompt_tokens": 3640,
+        "completion_tokens": 291,
+        "total_tokens": 3931,
+        "cost": 0.0120085,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 3637,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0120085,
+          "upstream_inference_prompt_cost": 0.0090985,
+          "upstream_inference_completions_cost": 0.00291
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"D1\",\n      \"found\": true,\n      \"value\": \"20% of Consolidated EBITDA for the period, before clause (b) add-backs.\",\n      \"section\": \"1.1 \\\"Consolidated EBITDA\\\"\",\n      \"quote\": \"shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).\",\n      \"confidence\": \"high\",\n      \"note\": \"The cap applies to amounts attributable to actions taken or initiated after the Effective Date. It excludes amounts already included in pre-Effective Date EBITDA calculations and qualifying contractual retransmission revenue from contracts acquired in broadcast-industry Acquisition Transactions and Investments.\"\n    },\n    {\n      \"field_id\": \"D2\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"high\",\n      \"note\": \"Clause (b) states a 12-full-month timing condition for qualifying actions or events, not a deadline for realizing the savings. Eligible savings are added back until fully realized, net of actual benefits.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Consolidated EBITDA for the period, before clause (b) add-backs.",
+        "section": "1.1 \"Consolidated EBITDA\"",
+        "quote": "shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).",
+        "confidence": "high",
+        "note": "The cap applies to amounts attributable to actions taken or initiated after the Effective Date. It excludes amounts already included in pre-Effective Date EBITDA calculations and qualifying contractual retransmission revenue from contracts acquired in broadcast-industry Acquisition Transactions and Investments."
+      },
+      {
+        "field_id": "D2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "high",
+        "note": "Clause (b) states a 12-full-month timing condition for qualifying actions or events, not a deadline for realizing the savings. Eligible savings are added back until fully realized, net of actual benefits."
+      }
+    ]
+  }
+}

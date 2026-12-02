@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:58:09.635Z",
+  "attempts": [
+    {
+      "ms": 69604,
+      "usage": {
+        "prompt_tokens": 11927,
+        "completion_tokens": 4827,
+        "total_tokens": 16754,
+        "cost": 0.108186,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.108186,
+          "upstream_inference_prompt_cost": 0.035781,
+          "upstream_inference_completions_cost": 0.072405
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4263,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"G1\", \"found\": true, \"value\": \"Yes; no Unrestricted Subsidiary may own, hold, or exclusively license material Intellectual Property, and no Credit Party or Subsidiary may transfer or exclusively license material IP to an Unrestricted Subsidiary.\", \"section\": \"5.13\", \"quote\": \"no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"G2\", \"found\": true, \"value\": \"Yes; requires written consent of all Lenders to subordinate Obligations (10.5(b)(xiii)), subordinate Liens on all or substantially all Collateral (10.5(b)(x)), amend Pro Rata Share (10.5(b)(viii)), or alter payment application under Sections 2.15 or 8.3 or modify Section 2.17 (10.5(c)(iii)).\", \"section\": \"10.5(b)(viii), 10.5(b)(x), 10.5(b)(xiii), 10.5(c)(iii)\", \"quote\": \"subordinate the Obligations under the Credit Documents to any other Indebtedness without the written consent of all Lenders;\", \"confidence\": \"high\", \"note\": \"All-Lender consent is also required to subordinate Liens on all or substantially all Collateral (Section 10.5(b)(x)), amend Pro Rata Share (Section 10.5(b)(viii)), and alter repayment/prepayment application under Section 2.15 or 8.3 or modify Section 2.17 (Section 10.5(c)(iii)); text of Sections 2.15, 2.17, and 8.3 is not included in the excerpts.\"}, {\"field_id\": \"G3\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"low\", \"note\": \"No explicit Chewy-style blocker appears in the provided excerpts. Section 9.10(a)(i) provides for automatic release of a Guarantor pursuant to Section 7.11 or if it ceases to be a Subsidiary (and non-wholly-owned subsidiaries are not generally Excluded Subsidiaries under Section 1.1), but Section 7.11 is omitted from the excerpts and may contain guarantor release terms or a Chewy-style blocker.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes; no Unrestricted Subsidiary may own, hold, or exclusively license material Intellectual Property, and no Credit Party or Subsidiary may transfer or exclusively license material IP to an Unrestricted Subsidiary.",
+        "section": "5.13",
+        "quote": "no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes; requires written consent of all Lenders to subordinate Obligations (10.5(b)(xiii)), subordinate Liens on all or substantially all Collateral (10.5(b)(x)), amend Pro Rata Share (10.5(b)(viii)), or alter payment application under Sections 2.15 or 8.3 or modify Section 2.17 (10.5(c)(iii)).",
+        "section": "10.5(b)(viii), 10.5(b)(x), 10.5(b)(xiii), 10.5(c)(iii)",
+        "quote": "subordinate the Obligations under the Credit Documents to any other Indebtedness without the written consent of all Lenders;",
+        "confidence": "high",
+        "note": "All-Lender consent is also required to subordinate Liens on all or substantially all Collateral (Section 10.5(b)(x)), amend Pro Rata Share (Section 10.5(b)(viii)), and alter repayment/prepayment application under Section 2.15 or 8.3 or modify Section 2.17 (Section 10.5(c)(iii)); text of Sections 2.15, 2.17, and 8.3 is not included in the excerpts."
+      },
+      {
+        "field_id": "G3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "No explicit Chewy-style blocker appears in the provided excerpts. Section 9.10(a)(i) provides for automatic release of a Guarantor pursuant to Section 7.11 or if it ceases to be a Subsidiary (and non-wholly-owned subsidiaries are not generally Excluded Subsidiaries under Section 1.1), but Section 7.11 is omitted from the excerpts and may contain guarantor release terms or a Chewy-style blocker."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:57:54.856Z",
+  "attempts": [
+    {
+      "ms": 63239,
+      "usage": {
+        "prompt_tokens": 13234,
+        "completion_tokens": 4799,
+        "total_tokens": 18033,
+        "cost": 0.111687,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.111687,
+          "upstream_inference_prompt_cost": 0.039702,
+          "upstream_inference_completions_cost": 0.071985
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3873,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"F1\", \"found\": true, \"value\": \"$10mm (aggregate; subject to no Default or Event of Default; may be reallocated to Investments)\", \"section\": \"6.4(i)\", \"quote\": \"(i) as long as no Default or Event of Default has occurred and is continuing at such time or would result after giving effect thereto, Restricted Junior Payments in an aggregate amount not to exceed $10,000,000.\", \"confidence\": \"high\", \"note\": \"General Restricted Junior Payments basket; may also be utilized in lieu of Restricted Junior Payments to make or hold Investments without regard to Section 6.6.\"}, {\"field_id\": \"F2\", \"found\": true, \"value\": \"starter: $10mm; + Cumulative Retained Excess Cash Flow (100% minus ECF Percentage, not < $0/yr); + net cash proceeds of qualified equity issuances; + retained declined mandatory prepayments; + debt/Disqualified Capital Stock converted to qualified equity; + proceeds and cash returns on Available Amount Investments (capped at original Investment)\", \"section\": \"1.1 \\\"Available Amount\\\"\", \"quote\": \"“Available Amount” means, as at any date of determination, an amount equal to: (a) the sum (and, in the case of clauses (ii) through (vii) below, received or retained, as applicable, after the Closing Date and prior to such date of determination), without duplication, of: (i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;\", \"confidence\": \"high\", \"note\": \"Usage for Restricted Junior Payments under Section 6.4(f) requires no Event of Default and pro forma Total Net Leverage Ratio <= 4.00:1.00.\"}, {\"field_id\": \"F3\", \"found\": true, \"value\": \"50% / 25% / 0% at Total Net Leverage Ratio >= 4.00x / < 4.00x to >= 3.50x / < 3.50x (commencing FYE 12/31/2025; step-downs subject to no Default or Event of Default)\", \"section\": \"2.14(d)\", \"quote\": \"calculating the Total Net Leverage Ratio on a Pro Forma Basis as of the last day of such Fiscal Year) is (i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.\", \"confidence\": \"high\", \"note\": \"Base ECF Percentage is 50% (commencing FYE December 31, 2025) of Consolidated Excess Cash Flow, less dollar-for-dollar credits for voluntary prepayments and discounted debt buybacks (at cash paid) of Term Loans, Pari Passu Lien Indebtedness, and permanently reduced Revolving Loans; step-downs require no Default or Event of Default.\"}, {\"field_id\": \"F4\", \"found\": true, \"value\": \"100% of Net Cash Proceeds exceeding $5mm/year (no step-downs); 365-day reinvestment period (+180 days if committed within initial 365 days)\", \"section\": \"2.14(a)\", \"quote\": \"any Net Cash Proceeds from Asset Sales made pursuant to Section 6.8(e) exceeding $5,000,000 in the aggregate in any year for all such Asset Sales, the Borrower will prepay, or cause to be prepaid, the Term Loans in accordance with Section 2.15(b) in an aggregate amount equal to 100% of such excess\", \"confidence\": \"high\", \"note\": \"Applies to Asset Sales under Section 6.8(e); 365-day reinvestment right in assets used or useful in the Business, extended by 180 days if subject to a legally binding commitment (copy provided to Administrative Agent) entered into within the initial 365 days.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": true,
+        "value": "$10mm (aggregate; subject to no Default or Event of Default; may be reallocated to Investments)",
+        "section": "6.4(i)",
+        "quote": "(i) as long as no Default or Event of Default has occurred and is continuing at such time or would result after giving effect thereto, Restricted Junior Payments in an aggregate amount not to exceed $10,000,000.",
+        "confidence": "high",
+        "note": "General Restricted Junior Payments basket; may also be utilized in lieu of Restricted Junior Payments to make or hold Investments without regard to Section 6.6."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "starter: $10mm; + Cumulative Retained Excess Cash Flow (100% minus ECF Percentage, not < $0/yr); + net cash proceeds of qualified equity issuances; + retained declined mandatory prepayments; + debt/Disqualified Capital Stock converted to qualified equity; + proceeds and cash returns on Available Amount Investments (capped at original Investment)",
+        "section": "1.1 \"Available Amount\"",
+        "quote": "“Available Amount” means, as at any date of determination, an amount equal to: (a) the sum (and, in the case of clauses (ii) through (vii) below, received or retained, as applicable, after the Closing Date and prior to such date of determination), without duplication, of: (i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;",
+        "confidence": "high",
+        "note": "Usage for Restricted Junior Payments under Section 6.4(f) requires no Event of Default and pro forma Total Net Leverage Ratio <= 4.00:1.00."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% at Total Net Leverage Ratio >= 4.00x / < 4.00x to >= 3.50x / < 3.50x (commencing FYE 12/31/2025; step-downs subject to no Default or Event of Default)",
+        "section": "2.14(d)",
+        "quote": "calculating the Total Net Leverage Ratio on a Pro Forma Basis as of the last day of such Fiscal Year) is (i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.",
+        "confidence": "high",
+        "note": "Base ECF Percentage is 50% (commencing FYE December 31, 2025) of Consolidated Excess Cash Flow, less dollar-for-dollar credits for voluntary prepayments and discounted debt buybacks (at cash paid) of Term Loans, Pari Passu Lien Indebtedness, and permanently reduced Revolving Loans; step-downs require no Default or Event of Default."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% of Net Cash Proceeds exceeding $5mm/year (no step-downs); 365-day reinvestment period (+180 days if committed within initial 365 days)",
+        "section": "2.14(a)",
+        "quote": "any Net Cash Proceeds from Asset Sales made pursuant to Section 6.8(e) exceeding $5,000,000 in the aggregate in any year for all such Asset Sales, the Borrower will prepay, or cause to be prepaid, the Term Loans in accordance with Section 2.15(b) in an aggregate amount equal to 100% of such excess",
+        "confidence": "high",
+        "note": "Applies to Asset Sales under Section 6.8(e); 365-day reinvestment right in assets used or useful in the Business, extended by 180 days if subject to a legally binding commitment (copy provided to Administrative Agent) entered into within the initial 365 days."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:48:18.550Z",
+  "attempts": [
+    {
+      "ms": 8333,
+      "usage": {
+        "prompt_tokens": 27362,
+        "completion_tokens": 1403,
+        "total_tokens": 28765,
+        "cost": 0.068754,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.068754,
+          "upstream_inference_prompt_cost": 0.054724,
+          "upstream_inference_completions_cost": 0.01403
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"F1\",\"found\":true,\"value\":\"Greater of $42.5mm and 50% of Consolidated Adjusted EBITDA (Test Period), less utilization of Available RP Capacity Amount under that clause. Separate ratio RP basket: unlimited if First Lien Leverage Ratio <= 3.85x pro forma.\",\"section\":\"6.04(a)(x)\",\"quote\":\"the Borrower may make additional Restricted Payments in an aggregate amount not to exceed (A) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period\",\"confidence\":\"high\",\"note\":\"Clause (xiii) is a ratio-based RP basket at First Lien Leverage Ratio not exceeding 3.85:1.00; the general basket is clause (x).\"},{\"field_id\":\"F2\",\"found\":true,\"value\":\"Starter: greater of $42.5mm and 50% of Consolidated Adjusted EBITDA; + CNI Growth Amount (floored at zero per fiscal quarter); + equity contributions/issuance proceeds; + converted debt/Disqualified Stock; + disposition proceeds; + investment returns; + Unrestricted Sub redesignations; + Declined Proceeds; + Retained Asset Sale Proceeds; minus RPs, RDPs and Investments made using the Available Amount.\",\"section\":\"1.01 \\\"Available Amount\\\"\",\"quote\":\"(i) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period; plus (ii) the CNI Growth Amount\",\"confidence\":\"medium\",\"note\":\"The CNI Growth Amount definition is not in the excerpts, so the percentage of CNI is not shown. The definition's section is cited as 1.1 in the excerpts. Retained ECF Amount is defined but is not listed as a component in the excerpted Available Amount text.\"},{\"field_id\":\"F3\",\"found\":true,\"value\":\"50% / 25% / 0% at First Lien Leverage Ratio > 3.85x / <= 3.85x and > 3.60x / <= 3.60x. Tested on prepayment date, pro forma for the prepayment. De minimis: no prepayment unless the amount exceeds the greater of $12.75mm and 15% of Consolidated Adjusted EBITDA. Deductions for voluntary prepayments, capex, etc.\",\"section\":\"1.01 \\\"Required Excess Cash Flow Percentage\\\"\",\"quote\":\"(a) if the First Lien Leverage Ratio is greater than 3.85:1.00, 50%, (b) if the First Lien Leverage Ratio is less than or equal to 3.85:1.00 and greater than 3.60:1.00, 25% and (c) if the First Lien Leverage Ratio is less than or equal to 3.60:1.00, 0%\",\"confidence\":\"high\",\"note\":\"The sweep applies to Excess Cash Flow Periods beginning with FY2025 (Section 2.11(b)(i)).\"},{\"field_id\":\"F4\",\"found\":true,\"value\":\"100% / 25% / 0% at First Lien Leverage Ratio > 3.85x / <= 3.85x and > 3.60x / <= 3.60x. 18-month reinvestment period (+6 months if contractually committed). Thresholds: greater of $12.75mm and 15% of EBITDA per transaction, and greater of $21.25mm and 25% of EBITDA per fiscal year. Applies to Prepayment Asset Sales and insurance/condemnation proceeds.\",\"section\":\"2.11(b)(ii)\",\"quote\":\"within 18 months following receipt thereof (the “Reinvestment Period”), (y) contractually committed to be reinvested during such Reinvestment Period and the Subject Proceeds are so reinvested within six months after the expiration of such Reinvestment Period\",\"confidence\":\"high\",\"note\":\"The percentages come from the definition of Required Net Proceeds Percentage in 1.1, tested on the date proceeds are received. Only Dispositions of Collateral under 6.07(h) are Prepayment Asset Sales.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": true,
+        "value": "Greater of $42.5mm and 50% of Consolidated Adjusted EBITDA (Test Period), less utilization of Available RP Capacity Amount under that clause. Separate ratio RP basket: unlimited if First Lien Leverage Ratio <= 3.85x pro forma.",
+        "section": "6.04(a)(x)",
+        "quote": "the Borrower may make additional Restricted Payments in an aggregate amount not to exceed (A) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period",
+        "confidence": "high",
+        "note": "Clause (xiii) is a ratio-based RP basket at First Lien Leverage Ratio not exceeding 3.85:1.00; the general basket is clause (x)."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "Starter: greater of $42.5mm and 50% of Consolidated Adjusted EBITDA; + CNI Growth Amount (floored at zero per fiscal quarter); + equity contributions/issuance proceeds; + converted debt/Disqualified Stock; + disposition proceeds; + investment returns; + Unrestricted Sub redesignations; + Declined Proceeds; + Retained Asset Sale Proceeds; minus RPs, RDPs and Investments made using the Available Amount.",
+        "section": "1.01 \"Available Amount\"",
+        "quote": "(i) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period; plus (ii) the CNI Growth Amount",
+        "confidence": "medium",
+        "note": "The CNI Growth Amount definition is not in the excerpts, so the percentage of CNI is not shown. The definition's section is cited as 1.1 in the excerpts. Retained ECF Amount is defined but is not listed as a component in the excerpted Available Amount text."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% at First Lien Leverage Ratio > 3.85x / <= 3.85x and > 3.60x / <= 3.60x. Tested on prepayment date, pro forma for the prepayment. De minimis: no prepayment unless the amount exceeds the greater of $12.75mm and 15% of Consolidated Adjusted EBITDA. Deductions for voluntary prepayments, capex, etc.",
+        "section": "1.01 \"Required Excess Cash Flow Percentage\"",
+        "quote": "(a) if the First Lien Leverage Ratio is greater than 3.85:1.00, 50%, (b) if the First Lien Leverage Ratio is less than or equal to 3.85:1.00 and greater than 3.60:1.00, 25% and (c) if the First Lien Leverage Ratio is less than or equal to 3.60:1.00, 0%",
+        "confidence": "high",
+        "note": "The sweep applies to Excess Cash Flow Periods beginning with FY2025 (Section 2.11(b)(i))."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% / 25% / 0% at First Lien Leverage Ratio > 3.85x / <= 3.85x and > 3.60x / <= 3.60x. 18-month reinvestment period (+6 months if contractually committed). Thresholds: greater of $12.75mm and 15% of EBITDA per transaction, and greater of $21.25mm and 25% of EBITDA per fiscal year. Applies to Prepayment Asset Sales and insurance/condemnation proceeds.",
+        "section": "2.11(b)(ii)",
+        "quote": "within 18 months following receipt thereof (the “Reinvestment Period”), (y) contractually committed to be reinvested during such Reinvestment Period and the Subject Proceeds are so reinvested within six months after the expiration of such Reinvestment Period",
+        "confidence": "high",
+        "note": "The percentages come from the definition of Required Net Proceeds Percentage in 1.1, tested on the date proceeds are received. Only Dispositions of Collateral under 6.07(h) are Prepayment Asset Sales."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "group": "C",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:43:20.078Z",
+  "attempts": [
+    {
+      "ms": 29303,
+      "usage": {
+        "prompt_tokens": 1669,
+        "completion_tokens": 2099,
+        "total_tokens": 3768,
+        "cost": 0.036492,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.036492,
+          "upstream_inference_prompt_cost": 0.005007,
+          "upstream_inference_completions_cost": 0.031485
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1565,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"C1\",\n      \"found\": true,\n      \"value\": \"Maximum Total Net Leverage Ratio\",\n      \"section\": \"6.7\",\n      \"quote\": \"the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"C2\",\n      \"found\": true,\n      \"value\": \"<= 6.25:1.00 from Q2-2024 through Q4-2024, stepping down to <= 5.75:1.00 for Q1-2025 and thereafter\",\n      \"section\": \"6.7\",\n      \"quote\": \"Test Period: Total Net Leverage Ratio Q2-2024 through Q4-2024 6.25:1.00 Q1-2025 and thereafter 5.75:1.00\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"C3\",\n      \"found\": true,\n      \"value\": \"Tested quarterly on the last day of each Test Period commencing Q2-2024; no springing condition or facility-specific limitation stated in Section 6.7\",\n      \"section\": \"6.7\",\n      \"quote\": \"Commencing with the first Test Period set forth below, the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 6.7 contains no springing threshold or facility-specific limitation; Events of Default and amendment sections are not included in the excerpts.\"\n    },\n    {\n      \"field_id\": \"C4\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"No equity cure provision appears in the provided excerpts; if present in the agreement, it may sit in omitted sections such as Events of Default.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "C1",
+        "found": true,
+        "value": "Maximum Total Net Leverage Ratio",
+        "section": "6.7",
+        "quote": "the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "C2",
+        "found": true,
+        "value": "<= 6.25:1.00 from Q2-2024 through Q4-2024, stepping down to <= 5.75:1.00 for Q1-2025 and thereafter",
+        "section": "6.7",
+        "quote": "Test Period: Total Net Leverage Ratio Q2-2024 through Q4-2024 6.25:1.00 Q1-2025 and thereafter 5.75:1.00",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "C3",
+        "found": true,
+        "value": "Tested quarterly on the last day of each Test Period commencing Q2-2024; no springing condition or facility-specific limitation stated in Section 6.7",
+        "section": "6.7",
+        "quote": "Commencing with the first Test Period set forth below, the Borrower shall not permit the Total Net Leverage Ratio on the last day of each Test Period to exceed the correlative ratio indicated for such Test Period",
+        "confidence": "medium",
+        "note": "Section 6.7 contains no springing threshold or facility-specific limitation; Events of Default and amendment sections are not included in the excerpts."
+      },
+      {
+        "field_id": "C4",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "No equity cure provision appears in the provided excerpts; if present in the agreement, it may sit in omitted sections such as Events of Default."
+      }
+    ]
+  }
+}

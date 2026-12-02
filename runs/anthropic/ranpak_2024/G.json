@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:48:19.694Z",
+  "attempts": [
+    {
+      "ms": 6801,
+      "usage": {
+        "prompt_tokens": 27911,
+        "completion_tokens": 892,
+        "total_tokens": 28803,
+        "cost": 0.064742,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.064742,
+          "upstream_inference_prompt_cost": 0.055822,
+          "upstream_inference_completions_cost": 0.00892
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"G1\",\"found\":true,\"value\":\"Yes – Transfers of legal title (or similar) of Material IP by Holdings/Loan Parties to Unrestricted Subsidiaries or non-Loan Party Restricted Subsidiaries are prohibited (RP, investments, dispositions); subsidiaries owning Material IP can't be designated Unrestricted. Non-exclusive and field/territory-limited exclusive licenses are carved out.\",\"section\":\"5.10\",\"quote\":\"(iii) no Subsidiary shall be designated as an Unrestricted Subsidiary if such Subsidiary owns Material Intellectual Property at the time of such designation.\",\"confidence\":\"high\",\"note\":\"Same transfer prohibition appears in 6.04(a), 6.06 and 6.07. Exclusive licenses limited by field or territory that do not transfer beneficial ownership are expressly permitted, so full exclusive licenses are not carved out.\"},{\"field_id\":\"G2\",\"found\":true,\"value\":\"Yes – Subordinating all or substantially all Collateral liens or loan payment priority needs each non-defaulting Lender's consent unless each Lender is offered a pro rata opportunity to participate in the new debt. Altering Section 2.18(b) pro rata sharing requires each directly and adversely affected Lender's consent.\",\"section\":\"9.02(b)(B)(4)\",\"quote\":\"in each case without the prior written consent of each Lender other than a Defaulting Lender;\",\"confidence\":\"medium\",\"note\":\"The subordination protection has a participation-offer exception. Section 9.02(b)(A)(6) separately covers the pro rata sharing of payments waterfall, with exceptions for 2.22, 2.23, 9.02(c) and 9.05(g).\"},{\"field_id\":\"G3\",\"found\":true,\"value\":\"Yes – No Subsidiary Guarantor is released solely because it stops being Wholly-Owned unless it results from a bona fide JV transaction with a non-affiliate not done to trigger release, is otherwise permitted, and no Specified Event of Default exists.\",\"section\":\"9.22(c)\",\"quote\":\"Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary unless\",\"confidence\":\"medium\",\"note\":\"Non-Wholly-Owned Restricted Subsidiaries are Excluded Subsidiaries, and 9.22(a)(i)(C) auto-releases on becoming an Excluded Subsidiary. This may undercut the 9.22(c) protection, so the blocker is likely weakened.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes – Transfers of legal title (or similar) of Material IP by Holdings/Loan Parties to Unrestricted Subsidiaries or non-Loan Party Restricted Subsidiaries are prohibited (RP, investments, dispositions); subsidiaries owning Material IP can't be designated Unrestricted. Non-exclusive and field/territory-limited exclusive licenses are carved out.",
+        "section": "5.10",
+        "quote": "(iii) no Subsidiary shall be designated as an Unrestricted Subsidiary if such Subsidiary owns Material Intellectual Property at the time of such designation.",
+        "confidence": "high",
+        "note": "Same transfer prohibition appears in 6.04(a), 6.06 and 6.07. Exclusive licenses limited by field or territory that do not transfer beneficial ownership are expressly permitted, so full exclusive licenses are not carved out."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes – Subordinating all or substantially all Collateral liens or loan payment priority needs each non-defaulting Lender's consent unless each Lender is offered a pro rata opportunity to participate in the new debt. Altering Section 2.18(b) pro rata sharing requires each directly and adversely affected Lender's consent.",
+        "section": "9.02(b)(B)(4)",
+        "quote": "in each case without the prior written consent of each Lender other than a Defaulting Lender;",
+        "confidence": "medium",
+        "note": "The subordination protection has a participation-offer exception. Section 9.02(b)(A)(6) separately covers the pro rata sharing of payments waterfall, with exceptions for 2.22, 2.23, 9.02(c) and 9.05(g)."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes – No Subsidiary Guarantor is released solely because it stops being Wholly-Owned unless it results from a bona fide JV transaction with a non-affiliate not done to trigger release, is otherwise permitted, and no Specified Event of Default exists.",
+        "section": "9.22(c)",
+        "quote": "Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary unless",
+        "confidence": "medium",
+        "note": "Non-Wholly-Owned Restricted Subsidiaries are Excluded Subsidiaries, and 9.22(a)(i)(C) auto-releases on becoming an Excluded Subsidiary. This may undercut the 9.22(c) protection, so the blocker is likely weakened."
+      }
+    ]
+  }
+}

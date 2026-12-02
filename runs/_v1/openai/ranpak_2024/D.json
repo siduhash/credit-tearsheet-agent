@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:37:59.110Z",
+  "attempts": [
+    {
+      "ms": 7465,
+      "usage": {
+        "prompt_tokens": 4443,
+        "completion_tokens": 606,
+        "total_tokens": 5049,
+        "cost": 0.017166,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 4440,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.017166,
+          "upstream_inference_prompt_cost": 0.011106,
+          "upstream_inference_completions_cost": 0.00606
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 229,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"D1\",\n      \"found\": true,\n      \"value\": \"35% of Consolidated Adjusted EBITDA per Test Period, measured after all add-backs and adjustments (shared cap). Revenue enhancements and customer-contract price increases are subject to a 15% subcap on the same basis.\",\n      \"section\": \"1.1 \\\"Consolidated Adjusted EBITDA\\\" (b)(x)\",\n      \"quote\": \"shall not, for any Test Period, exceed 35% of Consolidated Adjusted EBITDA for such Test Period, calculated after giving effect to any such adjustments, add-backs and/or inclusions and all other adjustments, addbacks and/or inclusions\",\n      \"confidence\": \"high\",\n      \"note\": \"The 35% cap is shared with clauses (vi), (xi), (xx)(z), (xxi), (xxii) and (xxiii). Clause (b)(x)(B) sets the 15% subcap.\"\n    },\n    {\n      \"field_id\": \"D2\",\n      \"found\": true,\n      \"value\": \"24 months\",\n      \"section\": \"1.1 \\\"Consolidated Adjusted EBITDA\\\" (b)(x)\",\n      \"quote\": \"steps have been taken or are expected to be taken (in the good faith determination of such Person) within 24 months after (i) with respect to the Transactions, the Closing Date and (ii) with respect to any other Expected Cost Savings and/or Cost Saving Initiative, the last day of the applicable Test Period\",\n      \"confidence\": \"medium\",\n      \"note\": \"The 24-month window applies to taking steps toward the savings, not to realizing the savings themselves.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "35% of Consolidated Adjusted EBITDA per Test Period, measured after all add-backs and adjustments (shared cap). Revenue enhancements and customer-contract price increases are subject to a 15% subcap on the same basis.",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\" (b)(x)",
+        "quote": "shall not, for any Test Period, exceed 35% of Consolidated Adjusted EBITDA for such Test Period, calculated after giving effect to any such adjustments, add-backs and/or inclusions and all other adjustments, addbacks and/or inclusions",
+        "confidence": "high",
+        "note": "The 35% cap is shared with clauses (vi), (xi), (xx)(z), (xxi), (xxii) and (xxiii). Clause (b)(x)(B) sets the 15% subcap."
+      },
+      {
+        "field_id": "D2",
+        "found": true,
+        "value": "24 months",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\" (b)(x)",
+        "quote": "steps have been taken or are expected to be taken (in the good faith determination of such Person) within 24 months after (i) with respect to the Transactions, the Closing Date and (ii) with respect to any other Expected Cost Savings and/or Cost Saving Initiative, the last day of the applicable Test Period",
+        "confidence": "medium",
+        "note": "The 24-month window applies to taking steps toward the savings, not to realizing the savings themselves."
+      }
+    ]
+  }
+}

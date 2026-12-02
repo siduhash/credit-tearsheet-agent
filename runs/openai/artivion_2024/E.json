@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:49:05.250Z",
+  "attempts": [
+    {
+      "ms": 13393,
+      "usage": {
+        "prompt_tokens": 10076,
+        "completion_tokens": 973,
+        "total_tokens": 11049,
+        "cost": 0.0349185,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 10073,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0349185,
+          "upstream_inference_prompt_cost": 0.0251885,
+          "upstream_inference_completions_cost": 0.00973
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 160,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"E1\",\n      \"found\": true,\n      \"value\": \"Greater of $37.5mm and 75.0% of TTM Consolidated Adjusted EBITDA, less prior usage, plus qualifying voluntary term loan prepayments and permanent revolver commitment reductions.\",\n      \"section\": \"1.1 \\\"Incremental Fixed Amount\\\"\",\n      \"quote\": \"the greater of (x) $37,500,000 and (y) an amount equal to 75.0% of TTM Consolidated Adjusted EBITDA\",\n      \"confidence\": \"high\",\n      \"note\": \"Prior usage includes Incremental Term Loans, Incremental Revolving Facilities and Incremental Equivalent Debt incurred under this basket. Addbacks exclude amounts funded with Funded Debt other than revolving credit Indebtedness; discounted buybacks count at the amount actually paid.\"\n    },\n    {\n      \"field_id\": \"E2\",\n      \"found\": true,\n      \"value\": \"Pro forma: First Lien Net Leverage < 3.60:1.00 (Incremental Facilities and pari passu Incremental Equivalent Debt); Secured Net Leverage < 3.60:1.00 (junior-lien Incremental Equivalent Debt); Total Net Leverage < 4.50:1.00 (unsecured Incremental Equivalent Debt). No acquisition no-worse option stated in the definition.\",\n      \"section\": \"1.1 \\\"Incremental Ratio Amount\\\"\",\n      \"quote\": \"(a) with respect to any Incremental Facility or Incremental Equivalent Debt to be incurred as Pari Passu Lien Indebtedness, the First Lien Net Leverage Ratio being equal to or greater than 3.60:1.00;\",\n      \"confidence\": \"low\",\n      \"note\": \"The definition directly establishes the three strict thresholds but is subject to Section 1.5, which was not provided. Any acquisition-specific overlay in that section cannot be verified.\"\n    },\n    {\n      \"field_id\": \"E3\",\n      \"found\": true,\n      \"value\": \"50 bps All-In Yield cushion; no sunset or maturity carveout stated. Applies to all Incremental Term Loans and to pari passu lien Incremental Equivalent Debt or Permitted Ratio Debt in term loan or note form; excludes revolver increases and junior-lien or unsecured equivalent or ratio debt.\",\n      \"section\": \"1.1 \\\"MFN Adjustment\\\"\",\n      \"quote\": \"the All-In Yield applicable to such MFN Eligible Debt exceeds the All-In Yield of the Initial Term Loans at the time of such incurrence by more than 50 basis points\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 2.24(h) applies the adjustment to MFN Eligible Debt. The definition of MFN Eligible Debt supplies the scope; any yield increase attributable to a higher SOFR or Base Rate floor is implemented solely through the applicable floor on the Initial Term Loans.\"\n    },\n    {\n      \"field_id\": \"E4\",\n      \"found\": true,\n      \"value\": \"Greater of $10mm and 17.5% of TTM Consolidated Adjusted EBITDA, at any time outstanding.\",\n      \"section\": \"6.1(z)\",\n      \"quote\": \"additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA;\",\n      \"confidence\": \"high\",\n      \"note\": \"A separate shared Non-Credit Party cap applies across clauses (i), (k), (r) and (z); its dollar limb is printed as \\\"$10,00,000\\\" in the excerpt.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": true,
+        "value": "Greater of $37.5mm and 75.0% of TTM Consolidated Adjusted EBITDA, less prior usage, plus qualifying voluntary term loan prepayments and permanent revolver commitment reductions.",
+        "section": "1.1 \"Incremental Fixed Amount\"",
+        "quote": "the greater of (x) $37,500,000 and (y) an amount equal to 75.0% of TTM Consolidated Adjusted EBITDA",
+        "confidence": "high",
+        "note": "Prior usage includes Incremental Term Loans, Incremental Revolving Facilities and Incremental Equivalent Debt incurred under this basket. Addbacks exclude amounts funded with Funded Debt other than revolving credit Indebtedness; discounted buybacks count at the amount actually paid."
+      },
+      {
+        "field_id": "E2",
+        "found": true,
+        "value": "Pro forma: First Lien Net Leverage < 3.60:1.00 (Incremental Facilities and pari passu Incremental Equivalent Debt); Secured Net Leverage < 3.60:1.00 (junior-lien Incremental Equivalent Debt); Total Net Leverage < 4.50:1.00 (unsecured Incremental Equivalent Debt). No acquisition no-worse option stated in the definition.",
+        "section": "1.1 \"Incremental Ratio Amount\"",
+        "quote": "(a) with respect to any Incremental Facility or Incremental Equivalent Debt to be incurred as Pari Passu Lien Indebtedness, the First Lien Net Leverage Ratio being equal to or greater than 3.60:1.00;",
+        "confidence": "low",
+        "note": "The definition directly establishes the three strict thresholds but is subject to Section 1.5, which was not provided. Any acquisition-specific overlay in that section cannot be verified."
+      },
+      {
+        "field_id": "E3",
+        "found": true,
+        "value": "50 bps All-In Yield cushion; no sunset or maturity carveout stated. Applies to all Incremental Term Loans and to pari passu lien Incremental Equivalent Debt or Permitted Ratio Debt in term loan or note form; excludes revolver increases and junior-lien or unsecured equivalent or ratio debt.",
+        "section": "1.1 \"MFN Adjustment\"",
+        "quote": "the All-In Yield applicable to such MFN Eligible Debt exceeds the All-In Yield of the Initial Term Loans at the time of such incurrence by more than 50 basis points",
+        "confidence": "medium",
+        "note": "Section 2.24(h) applies the adjustment to MFN Eligible Debt. The definition of MFN Eligible Debt supplies the scope; any yield increase attributable to a higher SOFR or Base Rate floor is implemented solely through the applicable floor on the Initial Term Loans."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "Greater of $10mm and 17.5% of TTM Consolidated Adjusted EBITDA, at any time outstanding.",
+        "section": "6.1(z)",
+        "quote": "additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA;",
+        "confidence": "high",
+        "note": "A separate shared Non-Credit Party cap applies across clauses (i), (k), (r) and (z); its dollar limb is printed as \"$10,00,000\" in the excerpt."
+      }
+    ]
+  }
+}

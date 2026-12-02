@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:38:09.105Z",
+  "attempts": [
+    {
+      "ms": 9995,
+      "usage": {
+        "prompt_tokens": 14523,
+        "completion_tokens": 703,
+        "total_tokens": 15226,
+        "cost": 0.043336,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 14520,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.043336,
+          "upstream_inference_prompt_cost": 0.036306,
+          "upstream_inference_completions_cost": 0.00703
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 119,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"G1\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"The excerpts define Material Intellectual Property and Unrestricted Subsidiary but omit Section 5.10 and the disposition and investment covenants, where restrictions on designation, transfer, or exclusive licensing may appear.\"\n    },\n    {\n      \"field_id\": \"G2\",\n      \"found\": true,\n      \"value\": \"Yes, qualified — Each directly and adversely affected lender must consent to changes to pro rata sharing under §2.18(b), subject to exceptions. Subordinating all or substantially all loans by payment priority or liens by collateral value requires each eligible lender’s written consent, except for insolvency carve-outs or a bona fide offer to participate at least pro rata.\",\n      \"section\": \"9.02(b)(A)(6); 9.02(b)(B)(4)\",\n      \"quote\": \"waive, amend or modify the provisions of Section 2.18(b) of this Agreement in a manner that would by its terms alter the pro rata sharing of payments required thereby (except in connection with any transaction permitted under Sections 2.22, 2.23, 9.02(c) and/or 9.05(g) or as otherwise provided in this Section 9.02)\",\n      \"confidence\": \"medium\",\n      \"note\": \"The sharing protection covers changes that expressly alter §2.18(b) pro rata sharing, not every waterfall change or amendments to §2.18(c) as such. The subordination consent rule excludes Defaulting Lenders, and §9.02(b) also removes discretionary voting rights for Net Short Lenders.\"\n    },\n    {\n      \"field_id\": \"G3\",\n      \"found\": true,\n      \"value\": \"Yes — Loss of wholly owned status alone does not release a guarantor unless it results from a permitted, bona fide JV equity issuance or disposition to a non-Loan Party unaffiliated with any Loan Party, not primarily intended to end Loan Party status or trigger release, with no Specified Event of Default continuing or immediately resulting.\",\n      \"section\": \"9.22(c)\",\n      \"quote\": \"Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary unless\",\n      \"confidence\": \"high\",\n      \"note\": \"Section 9.22(c) limits the automatic release under §9.22(a) that would otherwise follow from becoming an Excluded Subsidiary solely because the guarantor is no longer wholly owned.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "The excerpts define Material Intellectual Property and Unrestricted Subsidiary but omit Section 5.10 and the disposition and investment covenants, where restrictions on designation, transfer, or exclusive licensing may appear."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes, qualified — Each directly and adversely affected lender must consent to changes to pro rata sharing under §2.18(b), subject to exceptions. Subordinating all or substantially all loans by payment priority or liens by collateral value requires each eligible lender’s written consent, except for insolvency carve-outs or a bona fide offer to participate at least pro rata.",
+        "section": "9.02(b)(A)(6); 9.02(b)(B)(4)",
+        "quote": "waive, amend or modify the provisions of Section 2.18(b) of this Agreement in a manner that would by its terms alter the pro rata sharing of payments required thereby (except in connection with any transaction permitted under Sections 2.22, 2.23, 9.02(c) and/or 9.05(g) or as otherwise provided in this Section 9.02)",
+        "confidence": "medium",
+        "note": "The sharing protection covers changes that expressly alter §2.18(b) pro rata sharing, not every waterfall change or amendments to §2.18(c) as such. The subordination consent rule excludes Defaulting Lenders, and §9.02(b) also removes discretionary voting rights for Net Short Lenders."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes — Loss of wholly owned status alone does not release a guarantor unless it results from a permitted, bona fide JV equity issuance or disposition to a non-Loan Party unaffiliated with any Loan Party, not primarily intended to end Loan Party status or trigger release, with no Specified Event of Default continuing or immediately resulting.",
+        "section": "9.22(c)",
+        "quote": "Notwithstanding the foregoing, no Subsidiary Guarantor shall be released solely on the basis of the applicable Guarantor ceasing to be a Wholly-Owned Subsidiary unless",
+        "confidence": "high",
+        "note": "Section 9.22(c) limits the automatic release under §9.22(a) that would otherwise follow from becoming an Excluded Subsidiary solely because the guarantor is no longer wholly owned."
+      }
+    ]
+  }
+}

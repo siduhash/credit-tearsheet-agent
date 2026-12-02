@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:38:04.788Z",
+  "attempts": [
+    {
+      "ms": 12879,
+      "usage": {
+        "prompt_tokens": 12296,
+        "completion_tokens": 989,
+        "total_tokens": 13285,
+        "cost": 0.0406285,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 12293,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0406285,
+          "upstream_inference_prompt_cost": 0.0307385,
+          "upstream_inference_completions_cost": 0.00989
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 177,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"E1\",\n      \"found\": true,\n      \"value\": \"Greater of $85mm and 100% of Consolidated Adjusted EBITDA (pro forma for the latest Test Period), less outstanding Incremental Facilities and Incremental Equivalent Debt incurred under the Shared Incremental Amount, after reclassification.\",\n      \"section\": \"1.01 \\\"Shared Incremental Amount\\\"\",\n      \"quote\": \"(a) the greater of $85,000,000 and 100% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period calculated on a Pro Forma Basis\",\n      \"confidence\": \"high\",\n      \"note\": \"Included in the Incremental Cap under clause (a).\"\n    },\n    {\n      \"field_id\": \"E2\",\n      \"found\": true,\n      \"value\": \"Pro forma First Lien Leverage Ratio ≤ 4.35:1.00 for Incremental Facilities and first-lien Incremental Equivalent Debt. For other Incremental Equivalent Debt: junior Collateral liens, Secured Leverage Ratio ≤ 4.85:1.00; non-Collateral liens or unsecured, Total Leverage Ratio ≤ 5.10:1.00 or Interest Coverage Ratio ≥ 2.00:1.00.\",\n      \"section\": \"1.01 \\\"Incremental Cap\\\"\",\n      \"quote\": \"(i) if such Indebtedness is secured by a first priority Lien on the Collateral, the First Lien Leverage Ratio does not exceed 4.35:1.00, (ii) if such Indebtedness is secured by a Lien on the Collateral other than on a first priority basis, the Secured Leverage Ratio does not exceed 4.85:1.00\",\n      \"confidence\": \"medium\",\n      \"note\": \"Proviso (1) limits Incremental Facilities to clause (e)(i); clause (e)(iii) gives the Borrower the choice of tests for non-Collateral-secured or unsecured Incremental Equivalent Debt. No acquisition 'no worse than' option is stated in the supplied definition.\"\n    },\n    {\n      \"field_id\": \"E3\",\n      \"found\": true,\n      \"value\": \"50 bps Effective Yield cushion vs. Initial Term Loans; applies only to floating-rate, broadly syndicated dollar TLB incrementals. Excludes facilities incurred after the first closing anniversary, facilities maturing ≥12 months after Initial Term Loan maturity, customary bridges, and facilities ≤ the greater of $85mm and 100% of Consolidated Adjusted EBITDA.\",\n      \"section\": \"2.22(a)(v)\",\n      \"quote\": \"in the case of any floating rate broadly syndicated Dollar-denominated term “B” loan Incremental Term Facility, the Effective Yield applicable thereto may not be more than 0.50% per annum higher than the Effective Yield applicable to the Initial Term Loans\",\n      \"confidence\": \"medium\",\n      \"note\": \"The cushion can be preserved by adjusting Initial Term Loan pricing and/or floors. The sunset and exceptions are in the final proviso of clause (v).\"\n    },\n    {\n      \"field_id\": \"E4\",\n      \"found\": true,\n      \"value\": \"Greater of $64mm and 75% of Consolidated Adjusted EBITDA for the latest ended Test Period, measured against principal outstanding at any time.\",\n      \"section\": \"6.01(u)\",\n      \"quote\": \"Indebtedness of the Borrower and/or any Restricted Subsidiary in an aggregate principal amount at any time outstanding not to exceed the greater of $64,000,000 and 75% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": true,
+        "value": "Greater of $85mm and 100% of Consolidated Adjusted EBITDA (pro forma for the latest Test Period), less outstanding Incremental Facilities and Incremental Equivalent Debt incurred under the Shared Incremental Amount, after reclassification.",
+        "section": "1.01 \"Shared Incremental Amount\"",
+        "quote": "(a) the greater of $85,000,000 and 100% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period calculated on a Pro Forma Basis",
+        "confidence": "high",
+        "note": "Included in the Incremental Cap under clause (a)."
+      },
+      {
+        "field_id": "E2",
+        "found": true,
+        "value": "Pro forma First Lien Leverage Ratio ≤ 4.35:1.00 for Incremental Facilities and first-lien Incremental Equivalent Debt. For other Incremental Equivalent Debt: junior Collateral liens, Secured Leverage Ratio ≤ 4.85:1.00; non-Collateral liens or unsecured, Total Leverage Ratio ≤ 5.10:1.00 or Interest Coverage Ratio ≥ 2.00:1.00.",
+        "section": "1.01 \"Incremental Cap\"",
+        "quote": "(i) if such Indebtedness is secured by a first priority Lien on the Collateral, the First Lien Leverage Ratio does not exceed 4.35:1.00, (ii) if such Indebtedness is secured by a Lien on the Collateral other than on a first priority basis, the Secured Leverage Ratio does not exceed 4.85:1.00",
+        "confidence": "medium",
+        "note": "Proviso (1) limits Incremental Facilities to clause (e)(i); clause (e)(iii) gives the Borrower the choice of tests for non-Collateral-secured or unsecured Incremental Equivalent Debt. No acquisition 'no worse than' option is stated in the supplied definition."
+      },
+      {
+        "field_id": "E3",
+        "found": true,
+        "value": "50 bps Effective Yield cushion vs. Initial Term Loans; applies only to floating-rate, broadly syndicated dollar TLB incrementals. Excludes facilities incurred after the first closing anniversary, facilities maturing ≥12 months after Initial Term Loan maturity, customary bridges, and facilities ≤ the greater of $85mm and 100% of Consolidated Adjusted EBITDA.",
+        "section": "2.22(a)(v)",
+        "quote": "in the case of any floating rate broadly syndicated Dollar-denominated term “B” loan Incremental Term Facility, the Effective Yield applicable thereto may not be more than 0.50% per annum higher than the Effective Yield applicable to the Initial Term Loans",
+        "confidence": "medium",
+        "note": "The cushion can be preserved by adjusting Initial Term Loan pricing and/or floors. The sunset and exceptions are in the final proviso of clause (v)."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "Greater of $64mm and 75% of Consolidated Adjusted EBITDA for the latest ended Test Period, measured against principal outstanding at any time.",
+        "section": "6.01(u)",
+        "quote": "Indebtedness of the Borrower and/or any Restricted Subsidiary in an aggregate principal amount at any time outstanding not to exceed the greater of $64,000,000 and 75% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period",
+        "confidence": "high",
+        "note": ""
+      }
+    ]
+  }
+}

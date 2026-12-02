@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:48:37.463Z",
+  "attempts": [
+    {
+      "ms": 5176,
+      "usage": {
+        "prompt_tokens": 20350,
+        "completion_tokens": 721,
+        "total_tokens": 21071,
+        "cost": 0.04791,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.04791,
+          "upstream_inference_prompt_cost": 0.0407,
+          "upstream_inference_completions_cost": 0.00721
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"G1\",\"found\":true,\"value\":\"Yes – material IP cannot be owned, held or exclusively licensed by an Unrestricted Subsidiary, and no Credit Party or Subsidiary may transfer or exclusively license material IP to one; a condition to designation.\",\"section\":\"5.13\",\"quote\":\"no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)\",\"confidence\":\"high\",\"note\":\"Blocker is in the designation covenant, covering transfer, exclusive license and holding.\"},{\"field_id\":\"G2\",\"found\":true,\"value\":\"Yes – all Lenders must consent to subordinating the Obligations to other Indebtedness, to changing the pro rata sharing (Pro Rata Share definition) and to altering the application of prepayments/waterfall (Sections 2.15, 8.3, 2.17). Lien subordination needs all-Lender consent only for all or substantially all Collateral.\",\"section\":\"10.5(b)(xiii)\",\"quote\":\"subordinate the Obligations under the Credit Documents to any other Indebtedness without the written consent of all Lenders\",\"confidence\":\"medium\",\"note\":\"Combined 10.5(b)(viii), (x), (xiii) and 10.5(c)(iii). Consent is of all Lenders, not only each affected Lender. Lien subordination is covered only for all or substantially all Collateral, and (x) has an exception for securing additional secured obligations equally and ratably.\"},{\"field_id\":\"G3\",\"found\":false,\"value\":\"\",\"section\":\"\",\"quote\":\"\",\"confidence\":\"medium\",\"note\":\"Guarantor release in 9.10(a)(i) occurs if the Guarantor ceases to be a Subsidiary or per Section 7.11 (not provided). No language protects a guarantor from release solely because it becomes non-wholly owned. The only protection is for guarantors of other specified debt, which is a different test. Section 7.11 is not in the excerpts.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes – material IP cannot be owned, held or exclusively licensed by an Unrestricted Subsidiary, and no Credit Party or Subsidiary may transfer or exclusively license material IP to one; a condition to designation.",
+        "section": "5.13",
+        "quote": "no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)",
+        "confidence": "high",
+        "note": "Blocker is in the designation covenant, covering transfer, exclusive license and holding."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes – all Lenders must consent to subordinating the Obligations to other Indebtedness, to changing the pro rata sharing (Pro Rata Share definition) and to altering the application of prepayments/waterfall (Sections 2.15, 8.3, 2.17). Lien subordination needs all-Lender consent only for all or substantially all Collateral.",
+        "section": "10.5(b)(xiii)",
+        "quote": "subordinate the Obligations under the Credit Documents to any other Indebtedness without the written consent of all Lenders",
+        "confidence": "medium",
+        "note": "Combined 10.5(b)(viii), (x), (xiii) and 10.5(c)(iii). Consent is of all Lenders, not only each affected Lender. Lien subordination is covered only for all or substantially all Collateral, and (x) has an exception for securing additional secured obligations equally and ratably."
+      },
+      {
+        "field_id": "G3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "Guarantor release in 9.10(a)(i) occurs if the Guarantor ceases to be a Subsidiary or per Section 7.11 (not provided). No language protects a guarantor from release solely because it becomes non-wholly owned. The only protection is for guarantors of other specified debt, which is a different test. Section 7.11 is not in the excerpts."
+      }
+    ]
+  }
+}

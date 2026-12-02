@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:38:29.328Z",
+  "attempts": [
+    {
+      "ms": 5965,
+      "usage": {
+        "prompt_tokens": 9215,
+        "completion_tokens": 463,
+        "total_tokens": 9678,
+        "cost": 0.027666,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 9212,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.027666,
+          "upstream_inference_prompt_cost": 0.023036,
+          "upstream_inference_completions_cost": 0.00463
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"E1\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"Section 2.24(c) references the Incremental Fixed Amount, but its definition is omitted from the excerpts. The fixed or grower amount cannot be verified.\"\n    },\n    {\n      \"field_id\": \"E2\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"Section 2.24(c) references the Incremental Ratio Amount and identifies the possible leverage metrics, but the omitted definition is needed to verify the applicable thresholds and any acquisition no-worse-than option.\"\n    },\n    {\n      \"field_id\": \"E3\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"Section 2.24(h) confirms that the MFN Adjustment applies to Incremental Term Loans that constitute MFN Eligible Debt. The definitions of MFN Adjustment and MFN Eligible Debt are omitted, so the yield cushion, sunset and exceptions cannot be verified.\"\n    },\n    {\n      \"field_id\": \"E4\",\n      \"found\": true,\n      \"value\": \"Greater of $10mm and 17.5% of TTM Consolidated Adjusted EBITDA, at any time outstanding.\",\n      \"section\": \"6.1(z)\",\n      \"quote\": \"additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA\",\n      \"confidence\": \"high\",\n      \"note\": \"A separate shared cap applies to Non-Credit Party debt under clauses (i), (k), (r) and (z). Its dollar limb is printed as \\\"$10,00,000\\\" in the excerpt.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 2.24(c) references the Incremental Fixed Amount, but its definition is omitted from the excerpts. The fixed or grower amount cannot be verified."
+      },
+      {
+        "field_id": "E2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 2.24(c) references the Incremental Ratio Amount and identifies the possible leverage metrics, but the omitted definition is needed to verify the applicable thresholds and any acquisition no-worse-than option."
+      },
+      {
+        "field_id": "E3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 2.24(h) confirms that the MFN Adjustment applies to Incremental Term Loans that constitute MFN Eligible Debt. The definitions of MFN Adjustment and MFN Eligible Debt are omitted, so the yield cushion, sunset and exceptions cannot be verified."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "Greater of $10mm and 17.5% of TTM Consolidated Adjusted EBITDA, at any time outstanding.",
+        "section": "6.1(z)",
+        "quote": "additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA",
+        "confidence": "high",
+        "note": "A separate shared cap applies to Non-Credit Party debt under clauses (i), (k), (r) and (z). Its dollar limb is printed as \"$10,00,000\" in the excerpt."
+      }
+    ]
+  }
+}

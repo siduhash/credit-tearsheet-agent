@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:38:38.297Z",
+  "attempts": [
+    {
+      "ms": 8969,
+      "usage": {
+        "prompt_tokens": 12268,
+        "completion_tokens": 645,
+        "total_tokens": 12913,
+        "cost": 0.0371185,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 12265,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0371185,
+          "upstream_inference_prompt_cost": 0.0306685,
+          "upstream_inference_completions_cost": 0.00645
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 120,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"G1\",\n      \"found\": true,\n      \"value\": \"Yes — Credit Parties and Subsidiaries cannot transfer or exclusively license material IP to Unrestricted Subsidiaries, and a Subsidiary cannot be designated Unrestricted while it owns, holds or exclusively licenses material IP.\",\n      \"section\": \"5.13(iv)\",\n      \"quote\": \"(iv) no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"G2\",\n      \"found\": true,\n      \"value\": \"Yes — All-lender consent is required to subordinate Obligations, subordinate liens on all or substantially all Collateral (subject to stated exceptions), change Pro Rata Share (subject to stated exceptions), modify Section 2.17 or alter the inter-class payment waterfall under Sections 2.15 or 8.3.\",\n      \"section\": \"10.5(b)(viii), 10.5(b)(x), 10.5(b)(xiii), 10.5(c)(iii)\",\n      \"quote\": \"(iii) alter the required application of any repayments or prepayments (including payments made from proceeds of Collateral) as between Classes pursuant to Section 2.15 or Section 8.3 or modify Section 2.17 without the consent of all Lenders\",\n      \"confidence\": \"medium\",\n      \"note\": \"Required Lenders may waive prepayments without altering the inter-class allocation of any amount still payable. Sections 2.26 and 10.5(g) contain limited overrides for permitted refinancings and extensions.\"\n    },\n    {\n      \"field_id\": \"G3\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"low\",\n      \"note\": \"Section 9.10(a)(i) permits release when a guarantor ceases to be a Subsidiary or under Section 7.11. Loss of wholly owned status is not itself a release trigger in the excerpt, but Section 7.11 and the definition of Subsidiary are omitted, so the blocker cannot be confirmed.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes — Credit Parties and Subsidiaries cannot transfer or exclusively license material IP to Unrestricted Subsidiaries, and a Subsidiary cannot be designated Unrestricted while it owns, holds or exclusively licenses material IP.",
+        "section": "5.13(iv)",
+        "quote": "(iv) no Unrestricted Subsidiary may own, hold or exclusively license any Intellectual Property that is material to the Borrower and its Subsidiaries (and no Credit Party nor any Subsidiary shall transfer or exclusively license any material Intellectual Property to any Unrestricted Subsidiary)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes — All-lender consent is required to subordinate Obligations, subordinate liens on all or substantially all Collateral (subject to stated exceptions), change Pro Rata Share (subject to stated exceptions), modify Section 2.17 or alter the inter-class payment waterfall under Sections 2.15 or 8.3.",
+        "section": "10.5(b)(viii), 10.5(b)(x), 10.5(b)(xiii), 10.5(c)(iii)",
+        "quote": "(iii) alter the required application of any repayments or prepayments (including payments made from proceeds of Collateral) as between Classes pursuant to Section 2.15 or Section 8.3 or modify Section 2.17 without the consent of all Lenders",
+        "confidence": "medium",
+        "note": "Required Lenders may waive prepayments without altering the inter-class allocation of any amount still payable. Sections 2.26 and 10.5(g) contain limited overrides for permitted refinancings and extensions."
+      },
+      {
+        "field_id": "G3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 9.10(a)(i) permits release when a guarantor ceases to be a Subsidiary or under Section 7.11. Loss of wholly owned status is not itself a release trigger in the excerpt, but Section 7.11 and the definition of Subsidiary are omitted, so the blocker cannot be confirmed."
+      }
+    ]
+  }
+}

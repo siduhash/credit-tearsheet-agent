@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:38:33.560Z",
+  "attempts": [
+    {
+      "ms": 36929,
+      "usage": {
+        "prompt_tokens": 3749,
+        "completion_tokens": 2842,
+        "total_tokens": 6591,
+        "cost": 0.053877,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.053877,
+          "upstream_inference_prompt_cost": 0.011247,
+          "upstream_inference_completions_cost": 0.04263
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2481,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"D1\", \"found\": true, \"value\": \"20% of Consolidated EBITDA (before giving effect to clause (b) add-backs) for post-Effective Date actions, excluding specified pre-Effective Date amounts and acquired broadcast contractual retransmission revenue\", \"section\": \"1.1 \\\"Consolidated EBITDA\\\"\", \"quote\": \"shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).\", \"confidence\": \"high\", \"note\": \"The 20% cap applies to amounts attributable to actions taken or initiated after the Effective Date, including similar add-backs under Consolidated Net Income and other components of Consolidated EBITDA, but carves out pre-Effective Date amounts and specifically identifiable acquired broadcast contractual retransmission revenue.\"}, {\"field_id\": \"D2\", \"found\": true, \"value\": \"12 months (for actions occurring after final consummation; savings added until fully realized)\", \"section\": \"1.1 \\\"Consolidated EBITDA\\\"\", \"quote\": \"occurring on or prior to the date that is 12 full months after the date of final consummation of any investment, disposition of assets, property, Capital Stock or Indebtedness, incurrence, prepayment or repayment of Indebtedness, Restricted Payment, Subsidiary designation, restructuring, cost saving initiative or other initiative (including any Acquisition Transactions)\", \"confidence\": \"medium\", \"note\": \"The 12-full-month window governs when the underlying actions must occur after final consummation of the relevant transaction or initiative; the agreement does not set a separate realization deadline and states that such savings are added until fully realized.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "20% of Consolidated EBITDA (before giving effect to clause (b) add-backs) for post-Effective Date actions, excluding specified pre-Effective Date amounts and acquired broadcast contractual retransmission revenue",
+        "section": "1.1 \"Consolidated EBITDA\"",
+        "quote": "shall not constitute more than twenty percent (20%) of Consolidated EBITDA for such period (before giving effect to add-backs pursuant to this clause (b)).",
+        "confidence": "high",
+        "note": "The 20% cap applies to amounts attributable to actions taken or initiated after the Effective Date, including similar add-backs under Consolidated Net Income and other components of Consolidated EBITDA, but carves out pre-Effective Date amounts and specifically identifiable acquired broadcast contractual retransmission revenue."
+      },
+      {
+        "field_id": "D2",
+        "found": true,
+        "value": "12 months (for actions occurring after final consummation; savings added until fully realized)",
+        "section": "1.1 \"Consolidated EBITDA\"",
+        "quote": "occurring on or prior to the date that is 12 full months after the date of final consummation of any investment, disposition of assets, property, Capital Stock or Indebtedness, incurrence, prepayment or repayment of Indebtedness, Restricted Payment, Subsidiary designation, restructuring, cost saving initiative or other initiative (including any Acquisition Transactions)",
+        "confidence": "medium",
+        "note": "The 12-full-month window governs when the underlying actions must occur after final consummation of the relevant transaction or initiative; the agreement does not set a separate realization deadline and states that such savings are added until fully realized."
+      }
+    ]
+  }
+}

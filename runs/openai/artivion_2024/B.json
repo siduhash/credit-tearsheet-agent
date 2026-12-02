@@ -1,0 +1,102 @@
+{
+  "group": "B",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:47:27.701Z",
+  "attempts": [
+    {
+      "ms": 0,
+      "usage": {},
+      "error": "HTTP 402: {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after yo"
+    },
+    {
+      "ms": 0,
+      "usage": {},
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded: new-account-rpm/openai/gpt-6.2-sol-20261117. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Res"
+    },
+    {
+      "ms": 13706,
+      "usage": {
+        "prompt_tokens": 13958,
+        "completion_tokens": 1045,
+        "total_tokens": 15003,
+        "cost": 0.0453435,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 13955,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0453435,
+          "upstream_inference_prompt_cost": 0.0348935,
+          "upstream_inference_completions_cost": 0.01045
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 79,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"B1\",\n      \"found\": true,\n      \"value\": \"S+650 initially. Starting the third Business Day after the Agent receives the Q2 2025 financial statements and Compliance Certificate: S+650 at total net leverage >3.75x; S+625 at ≤3.75x. Pricing Level I applies if required reporting is overdue or a Default or Event of Default is continuing.\",\n      \"section\": \"1.1 \\\"Applicable Margin\\\"\",\n      \"quote\": \"Pricing Level Total Net Leverage Ratio SOFR Margin Base Rate Margin Greater than 3.75:1.00 6.50% 5.50% Equal to or below 3.75:1.00 6.25% 5.25%\",\n      \"confidence\": \"medium\",\n      \"note\": \"The grid states both spreads; the surrounding clauses set the initial spread, effective date and fallback.\"\n    },\n    {\n      \"field_id\": \"B2\",\n      \"found\": true,\n      \"value\": \"S+400, no grid.\",\n      \"section\": \"1.1 \\\"Applicable Margin\\\"\",\n      \"quote\": \"(c) with respect to Revolving Loans, a percentage per annum equal to (x) for SOFR Loans, 4.00% and (y) for Base Rate Loans, 3.00%.\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"B3\",\n      \"found\": true,\n      \"value\": \"2.00%\",\n      \"section\": \"1.1 \\\"Adjusted Term SOFR\\\"\",\n      \"quote\": \"“Adjusted Term SOFR” means, for purposes of any calculation, the rate per annum equal to Term SOFR for such calculation; provided, however, that if Adjusted Term SOFR at any time would otherwise be less than two percent (2.00%), such rate shall be deemed to be two percent (2.00%) (including for purposes of clause (c) in the definition of “Base Rate”).\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"B4\",\n      \"found\": true,\n      \"value\": \"50 bps p.a. on unused revolving commitments, no grid.\",\n      \"section\": \"1.1 \\\"Applicable Commitment Fee Rate\\\"\",\n      \"quote\": \"“Applicable Commitment Fee Rate” means 0.50% per annum\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 2.11(a)(i) applies the defined rate to the average daily unused commitments.\"\n    },\n    {\n      \"field_id\": \"B5\",\n      \"found\": true,\n      \"value\": \"0.00% p.a.; no scheduled installments. All outstanding Initial Term Loan principal is due at maturity.\",\n      \"section\": \"2.12(a)\",\n      \"quote\": \"The Borrower will repay to the Administrative Agent for the ratable account of the Lenders on the Term Loan Maturity Date, the aggregate principal amount of all Initial Term Loans outstanding on such date.\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 2.12(b) provides for installments only as specified in amendments for other term loan classes.\"\n    },\n    {\n      \"field_id\": \"B6\",\n      \"found\": true,\n      \"value\": \"105 before Jan. 18, 2025; 101 from Jan. 18, 2025 to before Jan. 18, 2026; no premium thereafter. Applies to Initial Term Loan voluntary prepayments, mandatory prepayments other than the §2.14(d) excess cash flow sweep, non-consenting lender replacement assignments under §2.23, and repayments upon defaults under §8.1(a), (f) or (g).\",\n      \"section\": \"2.11(d)\",\n      \"quote\": \"(x) if the fee is triggered prior to January 18, 2025, 5.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid and (y) if the fee is triggered on and after January 18, 2025 but prior to January 18, 2026, 1.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid.\",\n      \"confidence\": \"medium\",\n      \"note\": \"The preceding language in Section 2.11(d) lists the triggers; the premium is not limited to repricing.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "B1",
+        "found": true,
+        "value": "S+650 initially. Starting the third Business Day after the Agent receives the Q2 2025 financial statements and Compliance Certificate: S+650 at total net leverage >3.75x; S+625 at ≤3.75x. Pricing Level I applies if required reporting is overdue or a Default or Event of Default is continuing.",
+        "section": "1.1 \"Applicable Margin\"",
+        "quote": "Pricing Level Total Net Leverage Ratio SOFR Margin Base Rate Margin Greater than 3.75:1.00 6.50% 5.50% Equal to or below 3.75:1.00 6.25% 5.25%",
+        "confidence": "medium",
+        "note": "The grid states both spreads; the surrounding clauses set the initial spread, effective date and fallback."
+      },
+      {
+        "field_id": "B2",
+        "found": true,
+        "value": "S+400, no grid.",
+        "section": "1.1 \"Applicable Margin\"",
+        "quote": "(c) with respect to Revolving Loans, a percentage per annum equal to (x) for SOFR Loans, 4.00% and (y) for Base Rate Loans, 3.00%.",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "B3",
+        "found": true,
+        "value": "2.00%",
+        "section": "1.1 \"Adjusted Term SOFR\"",
+        "quote": "“Adjusted Term SOFR” means, for purposes of any calculation, the rate per annum equal to Term SOFR for such calculation; provided, however, that if Adjusted Term SOFR at any time would otherwise be less than two percent (2.00%), such rate shall be deemed to be two percent (2.00%) (including for purposes of clause (c) in the definition of “Base Rate”).",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "B4",
+        "found": true,
+        "value": "50 bps p.a. on unused revolving commitments, no grid.",
+        "section": "1.1 \"Applicable Commitment Fee Rate\"",
+        "quote": "“Applicable Commitment Fee Rate” means 0.50% per annum",
+        "confidence": "medium",
+        "note": "Section 2.11(a)(i) applies the defined rate to the average daily unused commitments."
+      },
+      {
+        "field_id": "B5",
+        "found": true,
+        "value": "0.00% p.a.; no scheduled installments. All outstanding Initial Term Loan principal is due at maturity.",
+        "section": "2.12(a)",
+        "quote": "The Borrower will repay to the Administrative Agent for the ratable account of the Lenders on the Term Loan Maturity Date, the aggregate principal amount of all Initial Term Loans outstanding on such date.",
+        "confidence": "medium",
+        "note": "Section 2.12(b) provides for installments only as specified in amendments for other term loan classes."
+      },
+      {
+        "field_id": "B6",
+        "found": true,
+        "value": "105 before Jan. 18, 2025; 101 from Jan. 18, 2025 to before Jan. 18, 2026; no premium thereafter. Applies to Initial Term Loan voluntary prepayments, mandatory prepayments other than the §2.14(d) excess cash flow sweep, non-consenting lender replacement assignments under §2.23, and repayments upon defaults under §8.1(a), (f) or (g).",
+        "section": "2.11(d)",
+        "quote": "(x) if the fee is triggered prior to January 18, 2025, 5.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid and (y) if the fee is triggered on and after January 18, 2025 but prior to January 18, 2026, 1.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid.",
+        "confidence": "medium",
+        "note": "The preceding language in Section 2.11(d) lists the triggers; the premium is not limited to repricing."
+      }
+    ]
+  }
+}

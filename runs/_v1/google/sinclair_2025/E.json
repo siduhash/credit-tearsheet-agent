@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:39:08.109Z",
+  "attempts": [
+    {
+      "ms": 71042,
+      "usage": {
+        "prompt_tokens": 16100,
+        "completion_tokens": 5589,
+        "total_tokens": 21689,
+        "cost": 0.132135,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.132135,
+          "upstream_inference_prompt_cost": 0.0483,
+          "upstream_inference_completions_cost": 0.083835
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4823,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"E1\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"high\", \"note\": \"The definition of Incremental Cap (Section 1.01) has no fixed or EBITDA-grower free-and-clear basket; clause (a) only permits incurrence up to the then-outstanding principal amount of the 5.125% Senior Unsecured Notes solely to prepay an equal or greater principal amount of those notes concurrently, and clause (b) is solely ratio-based.\"}, {\"field_id\": \"E2\", \"found\": true, \"value\": \"Second Out Debt: First Lien Leverage <= 3.75:1.00; Junior Lien: Secured Leverage <= 5.00:1.00; Unsecured: Total Leverage <= 7.00:1.00 or Interest Coverage >= 2.00:1.00 (in each case, or no worse than prior for Permitted Acquisitions or permitted Investments).\", \"section\": \"1.01 \\\"Incremental Cap\\\"\", \"quote\": \"to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior to the incurrence of such Indebtedness\", \"confidence\": \"high\", \"note\": \"Clause (b) of Incremental Cap also sets ratio tests for Junior Lien Indebtedness (Secured Leverage Ratio <= 5.00:1.00) and unsecured Indebtedness (Total Leverage Ratio <= 7.00:1.00 or Interest Coverage Ratio >= 2.00:1.00), each with a no-worse-than prong for Permitted Acquisitions or permitted Investments.\"}, {\"field_id\": \"E3\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"high\", \"note\": \"Section 2.20(b)(B) provides no MFN protection for existing Term Lenders; it states that pricing (including any MFN or other pricing terms) for Incremental Term Loans is determined by the Borrower and the applicable Additional Lenders, subject to bearing interest at then-prevailing market rates for similarly situated borrowers or issuers.\"}, {\"field_id\": \"E4\", \"found\": true, \"value\": \"$125mm (must be Junior Lien, maturity >= Latest Second Out Maturity Date, non-Affiliate, market pricing, and no LMT use; up to $50mm sub-basket for ordinary course of business exempt from Junior Lien, maturity, pricing, and covenant restrictions).\", \"section\": \"6.01(a)(xiv)\", \"quote\": \"Indebtedness of the Borrower and the Subsidiary Loan Parties; provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000\", \"confidence\": \"high\", \"note\": \"Fixed dollar basket with no EBITDA grower; up to $50,000,000 incurred in the ordinary course of business is exempt from subclauses (A) through (D) (Junior Lien, maturity, market pricing, and covenant restrictions), while non-Affiliate and anti-LMT restrictions still apply.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "high",
+        "note": "The definition of Incremental Cap (Section 1.01) has no fixed or EBITDA-grower free-and-clear basket; clause (a) only permits incurrence up to the then-outstanding principal amount of the 5.125% Senior Unsecured Notes solely to prepay an equal or greater principal amount of those notes concurrently, and clause (b) is solely ratio-based."
+      },
+      {
+        "field_id": "E2",
+        "found": true,
+        "value": "Second Out Debt: First Lien Leverage <= 3.75:1.00; Junior Lien: Secured Leverage <= 5.00:1.00; Unsecured: Total Leverage <= 7.00:1.00 or Interest Coverage >= 2.00:1.00 (in each case, or no worse than prior for Permitted Acquisitions or permitted Investments).",
+        "section": "1.01 \"Incremental Cap\"",
+        "quote": "to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior to the incurrence of such Indebtedness",
+        "confidence": "high",
+        "note": "Clause (b) of Incremental Cap also sets ratio tests for Junior Lien Indebtedness (Secured Leverage Ratio <= 5.00:1.00) and unsecured Indebtedness (Total Leverage Ratio <= 7.00:1.00 or Interest Coverage Ratio >= 2.00:1.00), each with a no-worse-than prong for Permitted Acquisitions or permitted Investments."
+      },
+      {
+        "field_id": "E3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "high",
+        "note": "Section 2.20(b)(B) provides no MFN protection for existing Term Lenders; it states that pricing (including any MFN or other pricing terms) for Incremental Term Loans is determined by the Borrower and the applicable Additional Lenders, subject to bearing interest at then-prevailing market rates for similarly situated borrowers or issuers."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "$125mm (must be Junior Lien, maturity >= Latest Second Out Maturity Date, non-Affiliate, market pricing, and no LMT use; up to $50mm sub-basket for ordinary course of business exempt from Junior Lien, maturity, pricing, and covenant restrictions).",
+        "section": "6.01(a)(xiv)",
+        "quote": "Indebtedness of the Borrower and the Subsidiary Loan Parties; provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000",
+        "confidence": "high",
+        "note": "Fixed dollar basket with no EBITDA grower; up to $50,000,000 incurred in the ordinary course of business is exempt from subclauses (A) through (D) (Junior Lien, maturity, market pricing, and covenant restrictions), while non-Affiliate and anti-LMT restrictions still apply."
+      }
+    ]
+  }
+}

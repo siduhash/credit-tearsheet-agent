@@ -1,0 +1,74 @@
+{
+  "group": "C",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:37:51.909Z",
+  "attempts": [
+    {
+      "ms": 10312,
+      "usage": {
+        "prompt_tokens": 2825,
+        "completion_tokens": 838,
+        "total_tokens": 3663,
+        "cost": 0.015441,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 2822,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.015441,
+          "upstream_inference_prompt_cost": 0.007061,
+          "upstream_inference_completions_cost": 0.00838
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 211,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"C1\",\n      \"found\": true,\n      \"value\": \"First Lien Leverage Ratio (maximum)\",\n      \"section\": \"6.15(a)\",\n      \"quote\": \"the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"C2\",\n      \"found\": true,\n      \"value\": \"<= 7.65:1.00; no step-downs specified.\",\n      \"section\": \"6.15(a)\",\n      \"quote\": \"the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"C3\",\n      \"found\": true,\n      \"value\": \"Springing revolver covenant, tested at Test Period end from the first full Fiscal Quarter after closing, only when revolving loans (including swingline) plus LC disbursements unreimbursed within three Business Days, excluding undrawn LCs and net of Unrestricted Cash Amount (capped at $35 million), exceed 40% of the Total Revolving Credit Commitment.\",\n      \"section\": \"6.15(a)\",\n      \"quote\": \"On the last day of any Test Period ending on or after the last day of the first full Fiscal Quarter ending after the Closing Date on which the Revolving Facility Test Condition is then satisfied, the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.\",\n      \"confidence\": \"medium\",\n      \"note\": \"The usage trigger is defined in Section 1.1. The excerpts show that revolver usage controls testing but do not establish whether remedies are exclusive to revolving lenders.\"\n    },\n    {\n      \"field_id\": \"C4\",\n      \"found\": true,\n      \"value\": \"5 total (one additional after a Section 2.23 Extension if the Initial Revolving Facility is no longer outstanding); max 2 in any 4 consecutive Fiscal Quarters. No overcure: capped at the amount needed to comply or switch off the revolver test, with an allowance for pro forma compliance with another debt covenant being cured.\",\n      \"section\": \"6.15(b)\",\n      \"quote\": \"(ii) during the term of this Agreement, the Cure Right shall not be exercised more than five times (with one additional Cure Right permitted to be exercised following any Extension pursuant to ‎Section 2.23, so long as the Initial Revolving Facility is no longer outstanding),\",\n      \"confidence\": \"medium\",\n      \"note\": \"Clause (i) requires at least two quarters without a cure in each four-quarter period; clause (iii) caps the Cure Amount.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "C1",
+        "found": true,
+        "value": "First Lien Leverage Ratio (maximum)",
+        "section": "6.15(a)",
+        "quote": "the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "C2",
+        "found": true,
+        "value": "<= 7.65:1.00; no step-downs specified.",
+        "section": "6.15(a)",
+        "quote": "the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "C3",
+        "found": true,
+        "value": "Springing revolver covenant, tested at Test Period end from the first full Fiscal Quarter after closing, only when revolving loans (including swingline) plus LC disbursements unreimbursed within three Business Days, excluding undrawn LCs and net of Unrestricted Cash Amount (capped at $35 million), exceed 40% of the Total Revolving Credit Commitment.",
+        "section": "6.15(a)",
+        "quote": "On the last day of any Test Period ending on or after the last day of the first full Fiscal Quarter ending after the Closing Date on which the Revolving Facility Test Condition is then satisfied, the Borrower shall not permit the First Lien Leverage Ratio to be greater than 7.65:1.00.",
+        "confidence": "medium",
+        "note": "The usage trigger is defined in Section 1.1. The excerpts show that revolver usage controls testing but do not establish whether remedies are exclusive to revolving lenders."
+      },
+      {
+        "field_id": "C4",
+        "found": true,
+        "value": "5 total (one additional after a Section 2.23 Extension if the Initial Revolving Facility is no longer outstanding); max 2 in any 4 consecutive Fiscal Quarters. No overcure: capped at the amount needed to comply or switch off the revolver test, with an allowance for pro forma compliance with another debt covenant being cured.",
+        "section": "6.15(b)",
+        "quote": "(ii) during the term of this Agreement, the Cure Right shall not be exercised more than five times (with one additional Cure Right permitted to be exercised following any Extension pursuant to ‎Section 2.23, so long as the Initial Revolving Facility is no longer outstanding),",
+        "confidence": "medium",
+        "note": "Clause (i) requires at least two quarters without a cure in each four-quarter period; clause (iii) caps the Cure Amount."
+      }
+    ]
+  }
+}

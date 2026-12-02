@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:46:01.452Z",
+  "attempts": [
+    {
+      "ms": 16602,
+      "usage": {
+        "prompt_tokens": 16672,
+        "completion_tokens": 1208,
+        "total_tokens": 17880,
+        "cost": 0.0137529,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 16669,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0137529,
+          "upstream_inference_prompt_cost": 0.0016729,
+          "upstream_inference_completions_cost": 0.01208
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 455,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"E1\",\n      \"found\": true,\n      \"value\": \"No unrestricted fixed or EBITDA grower basket. Non-ratio capacity equals outstanding principal of the 5.125% Senior Unsecured Notes, solely to prepay an equal or greater principal amount of those notes substantially concurrently.\",\n      \"section\": \"1.01 \\\"Incremental Cap\\\"\",\n      \"quote\": \"solely to the extent the proceeds of such Indebtedness are used to prepay an equal or greater principal amount of the 5.125% Senior Unsecured Notes substantially concurrently with the incurrence of such Indebtedness\",\n      \"confidence\": \"high\",\n      \"note\": \"Clause (a) measures capacity by the notes outstanding at incurrence. Section 2.20(b)(D) requires incremental term loan proceeds using this capacity to be applied to repurchase or redeem those notes.\"\n    },\n    {\n      \"field_id\": \"E2\",\n      \"found\": true,\n      \"value\": \"Second Out: First Lien Leverage Ratio ≤ 3.75:1.00; Junior Lien: Secured Leverage Ratio ≤ 5.00:1.00; unsecured: Total Leverage Ratio ≤ 7.00:1.00 or Interest Coverage Ratio ≥ 2.00:1.00. Each test permits no worse than the pre-transaction ratio for Permitted Acquisitions or other permitted or not prohibited Investments.\",\n      \"section\": \"1.01 \\\"Incremental Cap\\\"\",\n      \"quote\": \"to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior\",\n      \"confidence\": \"medium\",\n      \"note\": \"The quote shows the Second Out threshold and the start of its no-worse-than alternative. Clause (b) separately specifies the Junior Lien and unsecured tests and their corresponding alternatives.\"\n    },\n    {\n      \"field_id\": \"E3\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 2.20(b)(B) leaves any MFN terms to the Borrower and the applicable Additional Lenders, subject to prevailing market rates. It sets no contractual yield cushion, sunset or exceptions.\"\n    },\n    {\n      \"field_id\": \"E4\",\n      \"found\": true,\n      \"value\": \"$125mm outstanding cap for the Borrower and Subsidiary Loan Parties. Junior Lien and related maturity, pricing and terms restrictions apply, except for up to $50mm of ordinary-course debt within the cap.\",\n      \"section\": \"6.01(a)(xiv)\",\n      \"quote\": \"Indebtedness of the Borrower and the Subsidiary Loan Parties; provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000;\",\n      \"confidence\": \"medium\",\n      \"note\": \"The $50mm ordinary-course carveout waives conditions (A)–(D), not the affiliate funding restriction or the prohibition on priming financings and liability management transactions.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": true,
+        "value": "No unrestricted fixed or EBITDA grower basket. Non-ratio capacity equals outstanding principal of the 5.125% Senior Unsecured Notes, solely to prepay an equal or greater principal amount of those notes substantially concurrently.",
+        "section": "1.01 \"Incremental Cap\"",
+        "quote": "solely to the extent the proceeds of such Indebtedness are used to prepay an equal or greater principal amount of the 5.125% Senior Unsecured Notes substantially concurrently with the incurrence of such Indebtedness",
+        "confidence": "high",
+        "note": "Clause (a) measures capacity by the notes outstanding at incurrence. Section 2.20(b)(D) requires incremental term loan proceeds using this capacity to be applied to repurchase or redeem those notes."
+      },
+      {
+        "field_id": "E2",
+        "found": true,
+        "value": "Second Out: First Lien Leverage Ratio ≤ 3.75:1.00; Junior Lien: Secured Leverage Ratio ≤ 5.00:1.00; unsecured: Total Leverage Ratio ≤ 7.00:1.00 or Interest Coverage Ratio ≥ 2.00:1.00. Each test permits no worse than the pre-transaction ratio for Permitted Acquisitions or other permitted or not prohibited Investments.",
+        "section": "1.01 \"Incremental Cap\"",
+        "quote": "to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior",
+        "confidence": "medium",
+        "note": "The quote shows the Second Out threshold and the start of its no-worse-than alternative. Clause (b) separately specifies the Junior Lien and unsecured tests and their corresponding alternatives."
+      },
+      {
+        "field_id": "E3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "Section 2.20(b)(B) leaves any MFN terms to the Borrower and the applicable Additional Lenders, subject to prevailing market rates. It sets no contractual yield cushion, sunset or exceptions."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "$125mm outstanding cap for the Borrower and Subsidiary Loan Parties. Junior Lien and related maturity, pricing and terms restrictions apply, except for up to $50mm of ordinary-course debt within the cap.",
+        "section": "6.01(a)(xiv)",
+        "quote": "Indebtedness of the Borrower and the Subsidiary Loan Parties; provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000;",
+        "confidence": "medium",
+        "note": "The $50mm ordinary-course carveout waives conditions (A)–(D), not the affiliate funding restriction or the prohibition on priming financings and liability management transactions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:40:04.228Z",
+  "attempts": [
+    {
+      "ms": 74972,
+      "usage": {
+        "prompt_tokens": 12614,
+        "completion_tokens": 5631,
+        "total_tokens": 18245,
+        "cost": 0.122307,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.122307,
+          "upstream_inference_prompt_cost": 0.037842,
+          "upstream_inference_completions_cost": 0.084465
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4989,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"G1\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"low\", \"note\": \"The excerpts define Material Intellectual Property in Section 1.1 and reference Sections 5.15(a) and (c) and 6.05, but the operative sections governing Unrestricted Subsidiary designations (Section 5.15) and Dispositions (Section 6.05) are omitted from the provided excerpts, so a J.Crew-style blocker cannot be confirmed.\"}, {\"field_id\": \"G2\", \"found\": true, \"value\": \"Yes; altering pro rata sharing (Section 2.18(c) or Collateral Trust Agreement Section 3.3) or subordinating payment or lien priority requires each affected Lender's consent (lowering First/Second Out priority requires >90%), subject to carve-outs for statutory liens, DIP financings, or pro rata participation offered to all affected Lenders with Required Revolving Lender consent.\", \"section\": \"9.02(c)(viii)-(ix)\", \"quote\": \"(ix) (A) subordinate (or have the effect of subordinating) in right of payment any Loans or any Loan Document Obligations in respect thereof to any Indebtedness without the written consent of each Lender affected thereby\", \"confidence\": \"high\", \"note\": \"Section 9.02(c)(viii) covers pro rata sharing, (ix)(B) covers lien subordination (except statutory liens and Section 364 DIP financings), and (ix)(C) covers lowering First/Second Out priority (>90% affected Lenders), with a pro rata participation plus Required Revolving Lender consent exception for (ix)(A)-(F). Section 6.13 also restricts Priming Financing/Liability Management Transactions.\"}, {\"field_id\": \"G3\", \"found\": true, \"value\": \"Yes; a Subsidiary Loan Party ceasing to be wholly-owned is not released unless it occurs via a permitted bona fide joint venture in the ordinary course of business with an unaffiliated third party, and the retained interest must qualify as a permitted new Investment (and not for releasing the Guarantee or an LMT).\", \"section\": \"9.14\", \"quote\": \"such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents unless the transaction or transactions that caused such Subsidiary Loan Party to cease to be wholly-owned by the Borrower or a Subsidiary Loan Party is in connection with a bona fide joint venture in the ordinary course of business\", \"confidence\": \"high\", \"note\": \"Section 9.14 also prohibits release in connection with a Priming Financing/Liability Management Transaction or upon becoming an Excluded Subsidiary for the purpose of releasing the Guarantee, and deems the retained interest a new Investment that must be permitted. Amending this paragraph requires >90% affected Lenders, Required Revolving Lenders, and Required Term Loan Lenders under Section 9.02(c)(ix)(F) and (x)(F).\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "The excerpts define Material Intellectual Property in Section 1.1 and reference Sections 5.15(a) and (c) and 6.05, but the operative sections governing Unrestricted Subsidiary designations (Section 5.15) and Dispositions (Section 6.05) are omitted from the provided excerpts, so a J.Crew-style blocker cannot be confirmed."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes; altering pro rata sharing (Section 2.18(c) or Collateral Trust Agreement Section 3.3) or subordinating payment or lien priority requires each affected Lender's consent (lowering First/Second Out priority requires >90%), subject to carve-outs for statutory liens, DIP financings, or pro rata participation offered to all affected Lenders with Required Revolving Lender consent.",
+        "section": "9.02(c)(viii)-(ix)",
+        "quote": "(ix) (A) subordinate (or have the effect of subordinating) in right of payment any Loans or any Loan Document Obligations in respect thereof to any Indebtedness without the written consent of each Lender affected thereby",
+        "confidence": "high",
+        "note": "Section 9.02(c)(viii) covers pro rata sharing, (ix)(B) covers lien subordination (except statutory liens and Section 364 DIP financings), and (ix)(C) covers lowering First/Second Out priority (>90% affected Lenders), with a pro rata participation plus Required Revolving Lender consent exception for (ix)(A)-(F). Section 6.13 also restricts Priming Financing/Liability Management Transactions."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes; a Subsidiary Loan Party ceasing to be wholly-owned is not released unless it occurs via a permitted bona fide joint venture in the ordinary course of business with an unaffiliated third party, and the retained interest must qualify as a permitted new Investment (and not for releasing the Guarantee or an LMT).",
+        "section": "9.14",
+        "quote": "such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents unless the transaction or transactions that caused such Subsidiary Loan Party to cease to be wholly-owned by the Borrower or a Subsidiary Loan Party is in connection with a bona fide joint venture in the ordinary course of business",
+        "confidence": "high",
+        "note": "Section 9.14 also prohibits release in connection with a Priming Financing/Liability Management Transaction or upon becoming an Excluded Subsidiary for the purpose of releasing the Guarantee, and deems the retained interest a new Investment that must be permitted. Amending this paragraph requires >90% affected Lenders, Required Revolving Lenders, and Required Term Loan Lenders under Section 9.02(c)(ix)(F) and (x)(F)."
+      }
+    ]
+  }
+}

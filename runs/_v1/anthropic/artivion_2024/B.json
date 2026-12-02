@@ -1,0 +1,92 @@
+{
+  "group": "B",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:37:58.268Z",
+  "attempts": [
+    {
+      "ms": 8049,
+      "usage": {
+        "prompt_tokens": 22454,
+        "completion_tokens": 1226,
+        "total_tokens": 23680,
+        "cost": 0.057168,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.057168,
+          "upstream_inference_prompt_cost": 0.044908,
+          "upstream_inference_completions_cost": 0.01226
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"B1\",\"found\":true,\"value\":\"S+650 initially; grid from Q2-2025 test period: S+650 if Total Net Leverage > 3.75x; S+625 if ≤ 3.75x. Defaults/missed reporting revert to Pricing Level I (the 650 level).\",\"section\":\"1.01 \\\"Applicable Margin\\\"\",\"quote\":\"Greater than 3.75:1.00 6.50% 5.50% Equal to or below 3.75:1.00 6.25% 5.25%\",\"confidence\":\"medium\",\"note\":\"The definition is cited as Section 1.1 in the excerpt. Initial Term Loans are the main term loan. Pricing Level I is not expressly labeled in the grid, so it is read as the top level. The Delayed Draw Term Loan margin is not separately stated in the excerpts.\"},{\"field_id\":\"B2\",\"found\":true,\"value\":\"S+400 flat (no grid)\",\"section\":\"1.01 \\\"Applicable Margin\\\"\",\"quote\":\"(c) with respect to Revolving Loans, a percentage per annum equal to (x) for SOFR Loans, 4.00% and (y) for Base Rate Loans, 3.00%.\",\"confidence\":\"high\",\"note\":\"The definition is cited as Section 1.1 in the excerpt.\"},{\"field_id\":\"B3\",\"found\":true,\"value\":\"2.00%\",\"section\":\"1.01 \\\"Adjusted Term SOFR\\\"\",\"quote\":\"if Adjusted Term SOFR at any time would otherwise be less than two percent (2.00%), such rate shall be deemed to be two percent (2.00%)\",\"confidence\":\"high\",\"note\":\"The floor applies to Adjusted Term SOFR, which is the base rate for Initial Term Loans and Revolving Loans under 2.8(a).\"},{\"field_id\":\"B4\",\"found\":true,\"value\":\"50 bps per annum on the undrawn revolver, flat (no grid). The Delayed Draw Term Loan commitment fee is separate, at 100 bps.\",\"section\":\"1.01 \\\"Applicable Commitment Fee Rate\\\"\",\"quote\":\"“Applicable Commitment Fee Rate” means 0.50% per annum\",\"confidence\":\"high\",\"note\":\"The fee is applied under 2.11(a)(i) to the average daily unused Revolving Credit Commitments.\"},{\"field_id\":\"B5\",\"found\":false,\"value\":\"\",\"section\":\"\",\"quote\":\"\",\"confidence\":\"low\",\"note\":\"The excerpts contain no scheduled amortization provision for the term loans (the section on scheduled repayments is not included). Only mandatory prepayments and ECF sweeps appear. The answer may sit in an omitted section.\"},{\"field_id\":\"B6\",\"found\":true,\"value\":\"Fee of 5.00% if triggered before 1/18/2025; 1.00% from 1/18/2025 to before 1/18/2026; none after. Applies to Initial Term Loans on voluntary prepayment, mandatory prepayment under 2.14 (other than 2.14(d)), a non-consenting lender replacement assignment, or repayment on a payment/bankruptcy Event of Default.\",\"section\":\"2.11(d)\",\"quote\":\"if the fee is triggered prior to January 18, 2025, 5.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid and (y) if the fee is triggered on and after January 18, 2025 but prior to January 18, 2026, 1.00%\",\"confidence\":\"high\",\"note\":\"The trigger list is summarized from clauses (i)-(iv) of 2.11(d). The quote is slightly trimmed at its end, though the wording is verbatim. The fee is not limited to repricing transactions.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "B1",
+        "found": true,
+        "value": "S+650 initially; grid from Q2-2025 test period: S+650 if Total Net Leverage > 3.75x; S+625 if ≤ 3.75x. Defaults/missed reporting revert to Pricing Level I (the 650 level).",
+        "section": "1.01 \"Applicable Margin\"",
+        "quote": "Greater than 3.75:1.00 6.50% 5.50% Equal to or below 3.75:1.00 6.25% 5.25%",
+        "confidence": "medium",
+        "note": "The definition is cited as Section 1.1 in the excerpt. Initial Term Loans are the main term loan. Pricing Level I is not expressly labeled in the grid, so it is read as the top level. The Delayed Draw Term Loan margin is not separately stated in the excerpts."
+      },
+      {
+        "field_id": "B2",
+        "found": true,
+        "value": "S+400 flat (no grid)",
+        "section": "1.01 \"Applicable Margin\"",
+        "quote": "(c) with respect to Revolving Loans, a percentage per annum equal to (x) for SOFR Loans, 4.00% and (y) for Base Rate Loans, 3.00%.",
+        "confidence": "high",
+        "note": "The definition is cited as Section 1.1 in the excerpt."
+      },
+      {
+        "field_id": "B3",
+        "found": true,
+        "value": "2.00%",
+        "section": "1.01 \"Adjusted Term SOFR\"",
+        "quote": "if Adjusted Term SOFR at any time would otherwise be less than two percent (2.00%), such rate shall be deemed to be two percent (2.00%)",
+        "confidence": "high",
+        "note": "The floor applies to Adjusted Term SOFR, which is the base rate for Initial Term Loans and Revolving Loans under 2.8(a)."
+      },
+      {
+        "field_id": "B4",
+        "found": true,
+        "value": "50 bps per annum on the undrawn revolver, flat (no grid). The Delayed Draw Term Loan commitment fee is separate, at 100 bps.",
+        "section": "1.01 \"Applicable Commitment Fee Rate\"",
+        "quote": "“Applicable Commitment Fee Rate” means 0.50% per annum",
+        "confidence": "high",
+        "note": "The fee is applied under 2.11(a)(i) to the average daily unused Revolving Credit Commitments."
+      },
+      {
+        "field_id": "B5",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "The excerpts contain no scheduled amortization provision for the term loans (the section on scheduled repayments is not included). Only mandatory prepayments and ECF sweeps appear. The answer may sit in an omitted section."
+      },
+      {
+        "field_id": "B6",
+        "found": true,
+        "value": "Fee of 5.00% if triggered before 1/18/2025; 1.00% from 1/18/2025 to before 1/18/2026; none after. Applies to Initial Term Loans on voluntary prepayment, mandatory prepayment under 2.14 (other than 2.14(d)), a non-consenting lender replacement assignment, or repayment on a payment/bankruptcy Event of Default.",
+        "section": "2.11(d)",
+        "quote": "if the fee is triggered prior to January 18, 2025, 5.00% of the aggregate principal amount of such Initial Term Loans so prepaid, assigned or repaid and (y) if the fee is triggered on and after January 18, 2025 but prior to January 18, 2026, 1.00%",
+        "confidence": "high",
+        "note": "The trigger list is summarized from clauses (i)-(iv) of 2.11(d). The quote is slightly trimmed at its end, though the wording is verbatim. The fee is not limited to repricing transactions."
+      }
+    ]
+  }
+}

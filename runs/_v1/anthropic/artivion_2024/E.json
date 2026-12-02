@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:38:02.055Z",
+  "attempts": [
+    {
+      "ms": 6229,
+      "usage": {
+        "prompt_tokens": 15183,
+        "completion_tokens": 920,
+        "total_tokens": 16103,
+        "cost": 0.039566,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.039566,
+          "upstream_inference_prompt_cost": 0.030366,
+          "upstream_inference_completions_cost": 0.0092
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"E1\",\"found\":false,\"value\":\"\",\"section\":\"\",\"quote\":\"\",\"confidence\":\"low\",\"note\":\"Section 2.24(c) sizes incremental capacity as the sum of the 'Incremental Fixed Amount' and 'Incremental Ratio Amount', but the excerpts do not include the definition of 'Incremental Fixed Amount', so the free-and-clear dollar or EBITDA grower amount cannot be stated. The definition is likely in the omitted text. The only caps shown are the $10mm incremental revolver limit and the $70mm total revolving commitments limit.\"},{\"field_id\":\"E2\",\"found\":false,\"value\":\"\",\"section\":\"\",\"quote\":\"\",\"confidence\":\"low\",\"note\":\"Section 2.24(c) refers to an 'Incremental Ratio Amount' tested on a First Lien Net Leverage, Secured Net Leverage or Total Net Leverage Ratio basis. The excerpts do not include the definition of 'Incremental Ratio Amount', so the ratio level and any acquisition 'no worse than' option are missing. The definition is likely in the omitted text.\"},{\"field_id\":\"E3\",\"found\":true,\"value\":\"MFN Adjustment applies to Incremental Term Loans (and Incremental Equivalent Debt) that constitute MFN Eligible Debt. All-In Yield includes margin, OID/upfront fees (4-yr life), and floors above 2.00% (SOFR) / 3.00% (Base). Cushion, sunset and exceptions are not stated.\",\"section\":\"2.24(h)\",\"quote\":\"provided that the MFN Adjustment will apply to any Incremental Term Loans that constitute MFN Eligible Debt.\",\"confidence\":\"low\",\"note\":\"The definitions of 'MFN Adjustment' and 'MFN Eligible Debt' are not in the excerpts, so the yield cushion in bps, the sunset and the exceptions cannot be confirmed. Only the existence of MFN protection and the All-In Yield mechanics are shown.\"},{\"field_id\":\"E4\",\"found\":true,\"value\":\"Greater of $10,000,000 and 17.5% of TTM Consolidated Adjusted EBITDA, at any time outstanding\",\"section\":\"6.1(z)\",\"quote\":\"additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA\",\"confidence\":\"high\",\"note\":\"A sub-limit applies to Non-Credit Party debt incurred under clauses (i), (k), (r) or (z). The text shows '$10,00,000', which appears to be a typo.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 2.24(c) sizes incremental capacity as the sum of the 'Incremental Fixed Amount' and 'Incremental Ratio Amount', but the excerpts do not include the definition of 'Incremental Fixed Amount', so the free-and-clear dollar or EBITDA grower amount cannot be stated. The definition is likely in the omitted text. The only caps shown are the $10mm incremental revolver limit and the $70mm total revolving commitments limit."
+      },
+      {
+        "field_id": "E2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 2.24(c) refers to an 'Incremental Ratio Amount' tested on a First Lien Net Leverage, Secured Net Leverage or Total Net Leverage Ratio basis. The excerpts do not include the definition of 'Incremental Ratio Amount', so the ratio level and any acquisition 'no worse than' option are missing. The definition is likely in the omitted text."
+      },
+      {
+        "field_id": "E3",
+        "found": true,
+        "value": "MFN Adjustment applies to Incremental Term Loans (and Incremental Equivalent Debt) that constitute MFN Eligible Debt. All-In Yield includes margin, OID/upfront fees (4-yr life), and floors above 2.00% (SOFR) / 3.00% (Base). Cushion, sunset and exceptions are not stated.",
+        "section": "2.24(h)",
+        "quote": "provided that the MFN Adjustment will apply to any Incremental Term Loans that constitute MFN Eligible Debt.",
+        "confidence": "low",
+        "note": "The definitions of 'MFN Adjustment' and 'MFN Eligible Debt' are not in the excerpts, so the yield cushion in bps, the sunset and the exceptions cannot be confirmed. Only the existence of MFN protection and the All-In Yield mechanics are shown."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "Greater of $10,000,000 and 17.5% of TTM Consolidated Adjusted EBITDA, at any time outstanding",
+        "section": "6.1(z)",
+        "quote": "additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA",
+        "confidence": "high",
+        "note": "A sub-limit applies to Non-Credit Party debt incurred under clauses (i), (k), (r) or (z). The text shows '$10,00,000', which appears to be a typo."
+      }
+    ]
+  }
+}

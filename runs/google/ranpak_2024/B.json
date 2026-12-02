@@ -1,0 +1,92 @@
+{
+  "group": "B",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:52:06.584Z",
+  "attempts": [
+    {
+      "ms": 90651,
+      "usage": {
+        "prompt_tokens": 15621,
+        "completion_tokens": 7011,
+        "total_tokens": 22632,
+        "cost": 0.152028,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.152028,
+          "upstream_inference_prompt_cost": 0.046863,
+          "upstream_inference_completions_cost": 0.105165
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5783,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"B1\", \"found\": true, \"value\": \"S+450 if First Lien Leverage Ratio > 3.60x; S+425 if <= 3.60x (Category 1 applies until first Adjustment Date after one full Fiscal Quarter)\", \"section\": \"1.01 \\\"Applicable Rate\\\"\", \"quote\": \"First Lien Leverage Ratio ABR Spread for Initial Term Loans Adjusted Term SOFR Spread for Initial Term Loans Category 1 Greater than 3.60 to 1.00 3.50% 4.50% Category 2 Less than or equal to 3.60 to 1.00 3.25% 4.25%\", \"confidence\": \"high\", \"note\": \"Adjusted Term SOFR equals Term SOFR plus 0.00% per Section 1.01. Category 1 applies until the first Adjustment Date following at least one full Fiscal Quarter ended after the Closing Date.\"}, {\"field_id\": \"B2\", \"found\": true, \"value\": \"First Lien Leverage Ratio grid: >3.85x: S+400; <=3.85x and >3.60x: S+375; <=3.60x and >3.35x: S+350; <=3.35x: S+325 (Category 1 until first Adjustment Date after one full Fiscal Quarter)\", \"section\": \"1.01 \\\"Applicable Rate\\\"\", \"quote\": \"First Lien Leverage Ratio ABR Spread for Revolving Loans Adjusted Term SOFR Spread and Eurocurrency Rate Spread for Revolving Loans Category 1 Greater than 3.85 to 1.00 3.00% 4.00% Category 2 Less than or equal to 3.85 to 1.00 and greater than 3.60 to 1.00 2.75% 3.75%\", \"confidence\": \"high\", \"note\": \"Grid continues with Category 3 (<=3.60x and >3.35x: 3.50%) and Category 4 (<=3.35x: 3.25%). Category 1 applies until the first Adjustment Date following at least one full Fiscal Quarter ended after the Closing Date.\"}, {\"field_id\": \"B3\", \"found\": true, \"value\": \"0.00%\", \"section\": \"1.01 \\\"Adjusted Term SOFR\\\"\", \"quote\": \"provided that, if Adjusted Term SOFR as so determined shall ever be less than 0.00%, then, so long as Adjusted Term SOFR as so determined remains less than 0.00%, Adjusted Term SOFR shall be deemed to be the Floor.\", \"confidence\": \"high\", \"note\": \"Section 1.01 \\\"Floor\\\" also defines Floor as a rate of interest per annum equal to 0.00%.\"}, {\"field_id\": \"B4\", \"found\": true, \"value\": \"37.5 bps p.a. if First Lien Leverage Ratio > 3.60x; 25.0 bps p.a. if <= 3.60x (Category 1 applies until first Adjustment Date after one full Fiscal Quarter)\", \"section\": \"1.01 \\\"Commitment Fee Rate\\\"\", \"quote\": \"First Lien Leverage Ratio Commitment Fee Rate Category 1 Greater than 3.60 to 1.00 0.375% Category Equal to or less than 3.60 to 1.00 0.250%\", \"confidence\": \"high\", \"note\": \"Operative obligation is in Section 2.12(a), accruing on the average daily Unused Revolving Credit Commitment and payable quarterly in arrears.\"}, {\"field_id\": \"B5\", \"found\": true, \"value\": \"1.00% p.a., quarterly (0.25% of original principal on the last Business Day of each March, June, September and December, commencing March 2025)\", \"section\": \"2.10(a)\", \"quote\": \"commencing on the last Business Day of March 2025, on the last Business Day of each March, June, September and December prior to the Initial Term Loan Maturity Date (each such date being referred to as a “Loan Installment Date”), in each case in an amount equal to 0.25% of the original principal amount of the Initial Term Loans\", \"confidence\": \"high\", \"note\": \"Remainder of principal is due on the Initial Term Loan Maturity Date.\"}, {\"field_id\": \"B6\", \"found\": true, \"value\": \"101 (1.00% premium/fee) soft call, 6 months after Closing Date, Repricing Transactions only (excluding Change of Control, IPO, Material Acquisition/Disposition, or Transformative Transaction)\", \"section\": \"2.12(f)\", \"quote\": \"resulting in a Repricing Transaction, such Borrower shall pay to the Administrative Agent, for the ratable account of each of the applicable Initial Term Lenders, (I) in the case of clause (x), a premium of 1.00% of the aggregate principal amount of the Initial Term Loans so prepaid, repaid, refinanced, substituted or replaced\", \"confidence\": \"high\", \"note\": \"Applies prior to six months after the Closing Date (Soft Call Termination Date) to repricing prepayments or amendments; Section 1.01 \\\"Repricing Transaction\\\" carves out Change of Control, public offering, Material Acquisition, Material Disposition, and Transformative Transaction.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "B1",
+        "found": true,
+        "value": "S+450 if First Lien Leverage Ratio > 3.60x; S+425 if <= 3.60x (Category 1 applies until first Adjustment Date after one full Fiscal Quarter)",
+        "section": "1.01 \"Applicable Rate\"",
+        "quote": "First Lien Leverage Ratio ABR Spread for Initial Term Loans Adjusted Term SOFR Spread for Initial Term Loans Category 1 Greater than 3.60 to 1.00 3.50% 4.50% Category 2 Less than or equal to 3.60 to 1.00 3.25% 4.25%",
+        "confidence": "high",
+        "note": "Adjusted Term SOFR equals Term SOFR plus 0.00% per Section 1.01. Category 1 applies until the first Adjustment Date following at least one full Fiscal Quarter ended after the Closing Date."
+      },
+      {
+        "field_id": "B2",
+        "found": true,
+        "value": "First Lien Leverage Ratio grid: >3.85x: S+400; <=3.85x and >3.60x: S+375; <=3.60x and >3.35x: S+350; <=3.35x: S+325 (Category 1 until first Adjustment Date after one full Fiscal Quarter)",
+        "section": "1.01 \"Applicable Rate\"",
+        "quote": "First Lien Leverage Ratio ABR Spread for Revolving Loans Adjusted Term SOFR Spread and Eurocurrency Rate Spread for Revolving Loans Category 1 Greater than 3.85 to 1.00 3.00% 4.00% Category 2 Less than or equal to 3.85 to 1.00 and greater than 3.60 to 1.00 2.75% 3.75%",
+        "confidence": "high",
+        "note": "Grid continues with Category 3 (<=3.60x and >3.35x: 3.50%) and Category 4 (<=3.35x: 3.25%). Category 1 applies until the first Adjustment Date following at least one full Fiscal Quarter ended after the Closing Date."
+      },
+      {
+        "field_id": "B3",
+        "found": true,
+        "value": "0.00%",
+        "section": "1.01 \"Adjusted Term SOFR\"",
+        "quote": "provided that, if Adjusted Term SOFR as so determined shall ever be less than 0.00%, then, so long as Adjusted Term SOFR as so determined remains less than 0.00%, Adjusted Term SOFR shall be deemed to be the Floor.",
+        "confidence": "high",
+        "note": "Section 1.01 \"Floor\" also defines Floor as a rate of interest per annum equal to 0.00%."
+      },
+      {
+        "field_id": "B4",
+        "found": true,
+        "value": "37.5 bps p.a. if First Lien Leverage Ratio > 3.60x; 25.0 bps p.a. if <= 3.60x (Category 1 applies until first Adjustment Date after one full Fiscal Quarter)",
+        "section": "1.01 \"Commitment Fee Rate\"",
+        "quote": "First Lien Leverage Ratio Commitment Fee Rate Category 1 Greater than 3.60 to 1.00 0.375% Category Equal to or less than 3.60 to 1.00 0.250%",
+        "confidence": "high",
+        "note": "Operative obligation is in Section 2.12(a), accruing on the average daily Unused Revolving Credit Commitment and payable quarterly in arrears."
+      },
+      {
+        "field_id": "B5",
+        "found": true,
+        "value": "1.00% p.a., quarterly (0.25% of original principal on the last Business Day of each March, June, September and December, commencing March 2025)",
+        "section": "2.10(a)",
+        "quote": "commencing on the last Business Day of March 2025, on the last Business Day of each March, June, September and December prior to the Initial Term Loan Maturity Date (each such date being referred to as a “Loan Installment Date”), in each case in an amount equal to 0.25% of the original principal amount of the Initial Term Loans",
+        "confidence": "high",
+        "note": "Remainder of principal is due on the Initial Term Loan Maturity Date."
+      },
+      {
+        "field_id": "B6",
+        "found": true,
+        "value": "101 (1.00% premium/fee) soft call, 6 months after Closing Date, Repricing Transactions only (excluding Change of Control, IPO, Material Acquisition/Disposition, or Transformative Transaction)",
+        "section": "2.12(f)",
+        "quote": "resulting in a Repricing Transaction, such Borrower shall pay to the Administrative Agent, for the ratable account of each of the applicable Initial Term Lenders, (I) in the case of clause (x), a premium of 1.00% of the aggregate principal amount of the Initial Term Loans so prepaid, repaid, refinanced, substituted or replaced",
+        "confidence": "high",
+        "note": "Applies prior to six months after the Closing Date (Soft Call Termination Date) to repricing prepayments or amendments; Section 1.01 \"Repricing Transaction\" carves out Change of Control, public offering, Material Acquisition, Material Disposition, and Transformative Transaction."
+      }
+    ]
+  }
+}

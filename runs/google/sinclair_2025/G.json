@@ -1,0 +1,65 @@
+{
+  "group": "G",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:50:35.501Z",
+  "attempts": [
+    {
+      "ms": 69702,
+      "usage": {
+        "prompt_tokens": 13245,
+        "completion_tokens": 5585,
+        "total_tokens": 18830,
+        "cost": 0.12351,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.12351,
+          "upstream_inference_prompt_cost": 0.039735,
+          "upstream_inference_completions_cost": 0.083775
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4814,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"G1\", \"found\": true, \"value\": \"Yes; no non-Guarantor/non-Borrower Person (including Unrestricted Subsidiaries) may hold or receive by sale, transfer, exclusive license, Investment, or other disposition any Material Intellectual Property, Material Broadcast Licenses, or Other Material Assets, except for bona fide third-party cash sales, third-party joint ventures, non-exclusive licenses, or Permitted Receivables Financings.\", \"section\": \"5.15(c)\", \"quote\": \"in no event shall the Borrower or any of its Restricted Subsidiaries sell, transfer or otherwise dispose of any Covered Assets (in each case, whether pursuant to a sale, lease, license, transfer, Investment, Restricted Payment, dividend or otherwise or relating to the exclusive rights thereto) to any Person that is neither a Guarantor nor the Borrower\", \"confidence\": \"high\", \"note\": \"Covered Assets is defined in Section 5.15(c) to include Material Intellectual Property, Material Broadcast Licenses, and Other Material Assets; Section 5.15(c) also prohibits any non-Borrower, non-Guarantor Person from holding Covered Assets, effectively barring designation of a subsidiary holding such assets.\"}, {\"field_id\": \"G2\", \"found\": true, \"value\": \"Yes; each affected Lender's consent is required for payment or lien subordination (excluding operation-of-law or DIP financing) unless all affected Lenders are offered pro rata participation and Required Revolving Lenders consent; altering pro rata sharing requires each directly and adversely affected Lender, while lowering First Out/Second Out waterfall priority requires >90% of affected Lenders.\", \"section\": \"9.02(c)(viii)-(ix)\", \"quote\": \"subordinate (or have the effect of subordinating) in right of payment any Loans or any Loan Document Obligations in respect thereof to any Indebtedness without the written consent of each Lender affected thereby\", \"confidence\": \"high\", \"note\": \"Section 9.02(c)(viii) covers pro rata sharing (with carve-outs for buybacks, incremental, and refinancing amendments requiring Required Lenders); Section 9.02(c)(ix)(B) covers lien subordination (carving out operation of law and Section 364 DIP financings); Section 9.02(c)(ix)(C) and (x)(C) govern lowering First Out/Second Out waterfall priority; Section 6.13 also bars Priming Financing/Liability Management Transactions.\"}, {\"field_id\": \"G3\", \"found\": true, \"value\": \"Yes; a Subsidiary Loan Party ceasing to be wholly-owned is not released unless it occurs via a permitted bona fide ordinary-course joint venture with an unaffiliated third party, is not for a Priming Financing/Liability Management Transaction or to release the Guarantee, and the deemed Investment in the retained equity is permitted.\", \"section\": \"9.14\", \"quote\": \"such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents unless the transaction or transactions that caused such Subsidiary Loan Party to cease to be wholly-owned by the Borrower or a Subsidiary Loan Party is in connection with a bona fide joint venture in the ordinary course of business\", \"confidence\": \"high\", \"note\": \"The last paragraph of Section 9.14 also bars release in furtherance of a Priming Financing/Liability Management Transaction or upon becoming an Excluded Subsidiary for the purpose of releasing the Guarantee, requires a permitted deemed Investment for the retained equity, and is protected by supermajority voting under Section 9.02(c)(ix)(F) and (x)(F).\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "G1",
+        "found": true,
+        "value": "Yes; no non-Guarantor/non-Borrower Person (including Unrestricted Subsidiaries) may hold or receive by sale, transfer, exclusive license, Investment, or other disposition any Material Intellectual Property, Material Broadcast Licenses, or Other Material Assets, except for bona fide third-party cash sales, third-party joint ventures, non-exclusive licenses, or Permitted Receivables Financings.",
+        "section": "5.15(c)",
+        "quote": "in no event shall the Borrower or any of its Restricted Subsidiaries sell, transfer or otherwise dispose of any Covered Assets (in each case, whether pursuant to a sale, lease, license, transfer, Investment, Restricted Payment, dividend or otherwise or relating to the exclusive rights thereto) to any Person that is neither a Guarantor nor the Borrower",
+        "confidence": "high",
+        "note": "Covered Assets is defined in Section 5.15(c) to include Material Intellectual Property, Material Broadcast Licenses, and Other Material Assets; Section 5.15(c) also prohibits any non-Borrower, non-Guarantor Person from holding Covered Assets, effectively barring designation of a subsidiary holding such assets."
+      },
+      {
+        "field_id": "G2",
+        "found": true,
+        "value": "Yes; each affected Lender's consent is required for payment or lien subordination (excluding operation-of-law or DIP financing) unless all affected Lenders are offered pro rata participation and Required Revolving Lenders consent; altering pro rata sharing requires each directly and adversely affected Lender, while lowering First Out/Second Out waterfall priority requires >90% of affected Lenders.",
+        "section": "9.02(c)(viii)-(ix)",
+        "quote": "subordinate (or have the effect of subordinating) in right of payment any Loans or any Loan Document Obligations in respect thereof to any Indebtedness without the written consent of each Lender affected thereby",
+        "confidence": "high",
+        "note": "Section 9.02(c)(viii) covers pro rata sharing (with carve-outs for buybacks, incremental, and refinancing amendments requiring Required Lenders); Section 9.02(c)(ix)(B) covers lien subordination (carving out operation of law and Section 364 DIP financings); Section 9.02(c)(ix)(C) and (x)(C) govern lowering First Out/Second Out waterfall priority; Section 6.13 also bars Priming Financing/Liability Management Transactions."
+      },
+      {
+        "field_id": "G3",
+        "found": true,
+        "value": "Yes; a Subsidiary Loan Party ceasing to be wholly-owned is not released unless it occurs via a permitted bona fide ordinary-course joint venture with an unaffiliated third party, is not for a Priming Financing/Liability Management Transaction or to release the Guarantee, and the deemed Investment in the retained equity is permitted.",
+        "section": "9.14",
+        "quote": "such Subsidiary Loan Party shall not be released from its obligations under the Loan Documents unless the transaction or transactions that caused such Subsidiary Loan Party to cease to be wholly-owned by the Borrower or a Subsidiary Loan Party is in connection with a bona fide joint venture in the ordinary course of business",
+        "confidence": "high",
+        "note": "The last paragraph of Section 9.14 also bars release in furtherance of a Priming Financing/Liability Management Transaction or upon becoming an Excluded Subsidiary for the purpose of releasing the Guarantee, requires a permitted deemed Investment for the retained equity, and is protected by supermajority voting under Section 9.02(c)(ix)(F) and (x)(F)."
+      }
+    ]
+  }
+}

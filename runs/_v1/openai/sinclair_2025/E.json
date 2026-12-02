@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:37:34.231Z",
+  "attempts": [
+    {
+      "ms": 12839,
+      "usage": {
+        "prompt_tokens": 16672,
+        "completion_tokens": 984,
+        "total_tokens": 17656,
+        "cost": 0.0515185,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 16669,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0515185,
+          "upstream_inference_prompt_cost": 0.0416785,
+          "upstream_inference_completions_cost": 0.00984
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 322,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"E1\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"medium\",\n      \"note\": \"No fixed or grower free-and-clear basket. Clause (a) of the Incremental Cap provides non-ratio capacity equal to the outstanding principal of the 5.125% Senior Unsecured Notes, solely to fund substantially concurrent prepayment of an equal or greater principal amount of those notes.\"\n    },\n    {\n      \"field_id\": \"E2\",\n      \"found\": true,\n      \"value\": \"Second Out: First Lien Leverage Ratio ≤ 3.75:1.00; junior lien: Secured Leverage Ratio ≤ 5.00:1.00; unsecured: Total Leverage Ratio ≤ 7.00:1.00 or Interest Coverage Ratio ≥ 2.00:1.00. Each test allows a no-worse-than-prior option for Permitted Acquisitions or other permitted or not prohibited Investments.\",\n      \"section\": \"1.01 \\\"Incremental Cap\\\"\",\n      \"quote\": \"to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior\",\n      \"confidence\": \"medium\",\n      \"note\": \"The quote supports the Second Out threshold and acquisition alternative. The junior lien and unsecured tests are in clauses (b)(2) and (b)(3) of the same definition.\"\n    },\n    {\n      \"field_id\": \"E3\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"medium\",\n      \"note\": \"Section 2.20(b)(B) leaves any MFN terms to the Borrower and applicable Additional Lenders, subject to prevailing market rates. It does not prescribe an MFN cushion, sunset, or exceptions.\"\n    },\n    {\n      \"field_id\": \"E4\",\n      \"found\": true,\n      \"value\": \"$125mm outstanding for Borrower and Subsidiary Loan Party debt, generally junior lien. Within that cap, up to $50mm of ordinary-course debt is exempt from the lien, maturity, pricing and terms restrictions in clauses (A)–(D).\",\n      \"section\": \"6.01(a)(xiv)\",\n      \"quote\": \"provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000\",\n      \"confidence\": \"medium\",\n      \"note\": \"The $50mm ordinary-course carveout is part of, not additional to, the $125mm basket. The affiliate-lender and priming transaction restrictions still apply.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "No fixed or grower free-and-clear basket. Clause (a) of the Incremental Cap provides non-ratio capacity equal to the outstanding principal of the 5.125% Senior Unsecured Notes, solely to fund substantially concurrent prepayment of an equal or greater principal amount of those notes."
+      },
+      {
+        "field_id": "E2",
+        "found": true,
+        "value": "Second Out: First Lien Leverage Ratio ≤ 3.75:1.00; junior lien: Secured Leverage Ratio ≤ 5.00:1.00; unsecured: Total Leverage Ratio ≤ 7.00:1.00 or Interest Coverage Ratio ≥ 2.00:1.00. Each test allows a no-worse-than-prior option for Permitted Acquisitions or other permitted or not prohibited Investments.",
+        "section": "1.01 \"Incremental Cap\"",
+        "quote": "to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior",
+        "confidence": "medium",
+        "note": "The quote supports the Second Out threshold and acquisition alternative. The junior lien and unsecured tests are in clauses (b)(2) and (b)(3) of the same definition."
+      },
+      {
+        "field_id": "E3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "Section 2.20(b)(B) leaves any MFN terms to the Borrower and applicable Additional Lenders, subject to prevailing market rates. It does not prescribe an MFN cushion, sunset, or exceptions."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "$125mm outstanding for Borrower and Subsidiary Loan Party debt, generally junior lien. Within that cap, up to $50mm of ordinary-course debt is exempt from the lien, maturity, pricing and terms restrictions in clauses (A)–(D).",
+        "section": "6.01(a)(xiv)",
+        "quote": "provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000",
+        "confidence": "medium",
+        "note": "The $50mm ordinary-course carveout is part of, not additional to, the $125mm basket. The affiliate-lender and priming transaction restrictions still apply."
+      }
+    ]
+  }
+}

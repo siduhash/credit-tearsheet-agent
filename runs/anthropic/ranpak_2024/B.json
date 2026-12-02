@@ -1,0 +1,92 @@
+{
+  "group": "B",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:46:10.409Z",
+  "attempts": [
+    {
+      "ms": 8874,
+      "usage": {
+        "prompt_tokens": 26303,
+        "completion_tokens": 1419,
+        "total_tokens": 27722,
+        "cost": 0.066796,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.066796,
+          "upstream_inference_prompt_cost": 0.052606,
+          "upstream_inference_completions_cost": 0.01419
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"B1\",\"found\":true,\"value\":\"Initial Term Loans: S+450 (Category 1, First Lien Leverage Ratio > 3.60x) stepping down to S+425 (Category 2, ≤ 3.60x). Category 1 applies until the first Adjustment Date after one full fiscal quarter post-closing.\",\"section\":\"1.01 \\\"Applicable Rate\\\"\",\"quote\":\"Category 1 Greater than 3.60 to 1.00 3.50% 4.50% Category 2 Less than or equal to 3.60 to 1.00 3.25% 4.25%\",\"confidence\":\"high\",\"note\":\"Margin is over Adjusted Term SOFR, which equals Term SOFR plus 0.00%, so no CSA. Definition cited as Section 1.1 in the excerpt.\"},{\"field_id\":\"B2\",\"found\":true,\"value\":\"Initial Revolving Loans: Cat 1 (>3.85x) S+400; Cat 2 (≤3.85x and >3.60x) S+375; Cat 3 (≤3.60x and >3.35x) S+350; Cat 4 (≤3.35x) S+325. Cat 1 applies until the first Adjustment Date after one full fiscal quarter.\",\"section\":\"1.01 \\\"Applicable Rate\\\"\",\"quote\":\"Category 2 Less than or equal to 3.85 to 1.00 and greater than 3.60 to 1.00 2.75% 3.75%\",\"confidence\":\"high\",\"note\":\"Grid is based on First Lien Leverage Ratio. The Category 3 and 4 rows were split across the table text in the excerpt but are readable.\"},{\"field_id\":\"B3\",\"found\":true,\"value\":\"0.00%\",\"section\":\"1.01 \\\"Floor\\\"\",\"quote\":\"“Floor” means a rate of interest per annum equal to 0.00%.\",\"confidence\":\"medium\",\"note\":\"The Floor is applied through the Adjusted Term SOFR definition, which deems Adjusted Term SOFR to be the Floor if it is below 0.00%. The Floor is 0.00%, so effectively no positive floor.\"},{\"field_id\":\"B4\",\"found\":true,\"value\":\"Initial Revolving Credit Commitment: 37.5 bps p.a. when First Lien Leverage Ratio > 3.60x (Category 1); 25.0 bps p.a. when ≤ 3.60x. Category 1 applies until the first Adjustment Date after one full fiscal quarter.\",\"section\":\"1.01 \\\"Commitment Fee Rate\\\"\",\"quote\":\"Category 1 Greater than 3.60 to 1.00 0.375% Category Equal to or less than 3.60 to 1.00 0.250%\",\"confidence\":\"high\",\"note\":\"Fee accrues on the average daily Unused Revolving Credit Commitment under Section 2.12(a) and is payable quarterly in arrears.\"},{\"field_id\":\"B5\",\"found\":true,\"value\":\"0.25% of original principal per quarter (1.00% p.a.), paid quarterly on the last Business Day of March, June, September and December, starting March 2025, with the balance due at maturity.\",\"section\":\"2.10(a)\",\"quote\":\"in each case in an amount equal to 0.25% of the original principal amount of the Initial Term Loans made to such Borrower\",\"confidence\":\"high\",\"note\":\"Annualized 1.00% is computed from the quarterly 0.25% installments. Additional Term Loans amortize as set out in their amendments.\"},{\"field_id\":\"B6\",\"found\":true,\"value\":\"101 soft call, 6 months from Closing Date, on Initial Term Loans; triggered by a Repricing Transaction (prepayment/refinancing, or amendment reducing Effective Yield). 1.00% premium or fee. 101 also applies on a non-consenting lender replacement.\",\"section\":\"2.12(f)\",\"quote\":\"a premium of 1.00% of the aggregate principal amount of the Initial Term Loans so prepaid, repaid, refinanced, substituted or replaced\",\"confidence\":\"high\",\"note\":\"Soft Call Termination Date is the date six months after the Closing Date. Repricing Transaction excludes Change of Control, IPO, material acquisition and similar transactions, and requires that the sole purpose is to reduce Effective Yield.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "B1",
+        "found": true,
+        "value": "Initial Term Loans: S+450 (Category 1, First Lien Leverage Ratio > 3.60x) stepping down to S+425 (Category 2, ≤ 3.60x). Category 1 applies until the first Adjustment Date after one full fiscal quarter post-closing.",
+        "section": "1.01 \"Applicable Rate\"",
+        "quote": "Category 1 Greater than 3.60 to 1.00 3.50% 4.50% Category 2 Less than or equal to 3.60 to 1.00 3.25% 4.25%",
+        "confidence": "high",
+        "note": "Margin is over Adjusted Term SOFR, which equals Term SOFR plus 0.00%, so no CSA. Definition cited as Section 1.1 in the excerpt."
+      },
+      {
+        "field_id": "B2",
+        "found": true,
+        "value": "Initial Revolving Loans: Cat 1 (>3.85x) S+400; Cat 2 (≤3.85x and >3.60x) S+375; Cat 3 (≤3.60x and >3.35x) S+350; Cat 4 (≤3.35x) S+325. Cat 1 applies until the first Adjustment Date after one full fiscal quarter.",
+        "section": "1.01 \"Applicable Rate\"",
+        "quote": "Category 2 Less than or equal to 3.85 to 1.00 and greater than 3.60 to 1.00 2.75% 3.75%",
+        "confidence": "high",
+        "note": "Grid is based on First Lien Leverage Ratio. The Category 3 and 4 rows were split across the table text in the excerpt but are readable."
+      },
+      {
+        "field_id": "B3",
+        "found": true,
+        "value": "0.00%",
+        "section": "1.01 \"Floor\"",
+        "quote": "“Floor” means a rate of interest per annum equal to 0.00%.",
+        "confidence": "medium",
+        "note": "The Floor is applied through the Adjusted Term SOFR definition, which deems Adjusted Term SOFR to be the Floor if it is below 0.00%. The Floor is 0.00%, so effectively no positive floor."
+      },
+      {
+        "field_id": "B4",
+        "found": true,
+        "value": "Initial Revolving Credit Commitment: 37.5 bps p.a. when First Lien Leverage Ratio > 3.60x (Category 1); 25.0 bps p.a. when ≤ 3.60x. Category 1 applies until the first Adjustment Date after one full fiscal quarter.",
+        "section": "1.01 \"Commitment Fee Rate\"",
+        "quote": "Category 1 Greater than 3.60 to 1.00 0.375% Category Equal to or less than 3.60 to 1.00 0.250%",
+        "confidence": "high",
+        "note": "Fee accrues on the average daily Unused Revolving Credit Commitment under Section 2.12(a) and is payable quarterly in arrears."
+      },
+      {
+        "field_id": "B5",
+        "found": true,
+        "value": "0.25% of original principal per quarter (1.00% p.a.), paid quarterly on the last Business Day of March, June, September and December, starting March 2025, with the balance due at maturity.",
+        "section": "2.10(a)",
+        "quote": "in each case in an amount equal to 0.25% of the original principal amount of the Initial Term Loans made to such Borrower",
+        "confidence": "high",
+        "note": "Annualized 1.00% is computed from the quarterly 0.25% installments. Additional Term Loans amortize as set out in their amendments."
+      },
+      {
+        "field_id": "B6",
+        "found": true,
+        "value": "101 soft call, 6 months from Closing Date, on Initial Term Loans; triggered by a Repricing Transaction (prepayment/refinancing, or amendment reducing Effective Yield). 1.00% premium or fee. 101 also applies on a non-consenting lender replacement.",
+        "section": "2.12(f)",
+        "quote": "a premium of 1.00% of the aggregate principal amount of the Initial Term Loans so prepaid, repaid, refinanced, substituted or replaced",
+        "confidence": "high",
+        "note": "Soft Call Termination Date is the date six months after the Closing Date. Repricing Transaction excludes Change of Control, IPO, material acquisition and similar transactions, and requires that the sole purpose is to reduce Effective Yield."
+      }
+    ]
+  }
+}

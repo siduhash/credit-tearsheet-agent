@@ -1,0 +1,74 @@
+{
+  "group": "F",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:45:13.899Z",
+  "attempts": [
+    {
+      "ms": 72718,
+      "usage": {
+        "prompt_tokens": 11788,
+        "completion_tokens": 6005,
+        "total_tokens": 17793,
+        "cost": 0.125439,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.125439,
+          "upstream_inference_prompt_cost": 0.035364,
+          "upstream_inference_completions_cost": 0.090075
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5211,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"F1\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"low\", \"note\": \"Section 6.4 (Restricted Junior Payments), where a general RP basket would appear, was omitted from the provided excerpts.\"}, {\"field_id\": \"F2\", \"found\": true, \"value\": \"starter: $10mm; + Cumulative Retained ECF + net cash proceeds from non-Disqualified Capital Stock issuances + retained Waivable Mandatory Prepayments + debt/Disqualified Capital Stock converted into non-Disqualified Capital Stock + net cash disposition proceeds and cash returns on Available Amount investments (up to original investment)\", \"section\": \"1.1 \\\"Available Amount\\\"\", \"quote\": \"“Available Amount” means, as at any date of determination, an amount equal to: (a) the sum (and, in the case of clauses (ii) through (vii) below, received or retained, as applicable, after the Closing Date and prior to such date of determination), without duplication, of: (i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;\", \"confidence\": \"high\", \"note\": \"Reduced by Restricted Junior Payments under Section 6.4(f) and Investments under Section 6.6(l).\"}, {\"field_id\": \"F3\", \"found\": true, \"value\": \"50% / 25% / 0% at Total Net Leverage Ratio >= 4.00x / >= 3.50x and < 4.00x / < 3.50x (commencing FY ending Dec 31, 2025; step-downs require no Default or Event of Default)\", \"section\": \"2.14(d)\", \"quote\": \"calculating the Total Net Leverage Ratio on a Pro Forma Basis as of the last day of such Fiscal Year) is (i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.\", \"confidence\": \"high\", \"note\": \"Base ECF Percentage is 50%, reduced dollar-for-dollar by voluntary prepayments and discounted purchases of Term Loans and Pari Passu Lien Indebtedness (and Revolving Loans with permanent commitment reductions) per Section 2.14(d)(ii)-(iii).\"}, {\"field_id\": \"F4\", \"found\": true, \"value\": \"100% of Net Cash Proceeds exceeding $5mm/year (no step-downs); 365-day reinvestment period (+180 days if committed within 365 days)\", \"section\": \"2.14(a)\", \"quote\": \"in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f)); provided that: (i) the Borrower will have the option, directly or through one or more Subsidiaries, to invest such Net Cash Proceeds within three hundred sixty-five (365) days of receipt thereof\", \"confidence\": \"high\", \"note\": \"Applies to Asset Sales made pursuant to Section 6.8(e) exceeding $5,000,000 in the aggregate per year; 180-day extension applies if a legally binding commitment is entered into within the initial 365-day period and copied to the Administrative Agent.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "F1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 6.4 (Restricted Junior Payments), where a general RP basket would appear, was omitted from the provided excerpts."
+      },
+      {
+        "field_id": "F2",
+        "found": true,
+        "value": "starter: $10mm; + Cumulative Retained ECF + net cash proceeds from non-Disqualified Capital Stock issuances + retained Waivable Mandatory Prepayments + debt/Disqualified Capital Stock converted into non-Disqualified Capital Stock + net cash disposition proceeds and cash returns on Available Amount investments (up to original investment)",
+        "section": "1.1 \"Available Amount\"",
+        "quote": "“Available Amount” means, as at any date of determination, an amount equal to: (a) the sum (and, in the case of clauses (ii) through (vii) below, received or retained, as applicable, after the Closing Date and prior to such date of determination), without duplication, of: (i) $10,000,000; (ii) the Cumulative Retained Excess Cash Flow as of such date;",
+        "confidence": "high",
+        "note": "Reduced by Restricted Junior Payments under Section 6.4(f) and Investments under Section 6.6(l)."
+      },
+      {
+        "field_id": "F3",
+        "found": true,
+        "value": "50% / 25% / 0% at Total Net Leverage Ratio >= 4.00x / >= 3.50x and < 4.00x / < 3.50x (commencing FY ending Dec 31, 2025; step-downs require no Default or Event of Default)",
+        "section": "2.14(d)",
+        "quote": "calculating the Total Net Leverage Ratio on a Pro Forma Basis as of the last day of such Fiscal Year) is (i) less than 4.00:1.00 but equal to or greater than 3.50:1.00, the ECF Percentage will be 25% and (ii) less than 3.50:1.00, the ECF Percentage will be 0%.",
+        "confidence": "high",
+        "note": "Base ECF Percentage is 50%, reduced dollar-for-dollar by voluntary prepayments and discounted purchases of Term Loans and Pari Passu Lien Indebtedness (and Revolving Loans with permanent commitment reductions) per Section 2.14(d)(ii)-(iii)."
+      },
+      {
+        "field_id": "F4",
+        "found": true,
+        "value": "100% of Net Cash Proceeds exceeding $5mm/year (no step-downs); 365-day reinvestment period (+180 days if committed within 365 days)",
+        "section": "2.14(a)",
+        "quote": "in an aggregate amount equal to 100% of such excess (subject to Sections 2.15(e) and 2.15(f)); provided that: (i) the Borrower will have the option, directly or through one or more Subsidiaries, to invest such Net Cash Proceeds within three hundred sixty-five (365) days of receipt thereof",
+        "confidence": "high",
+        "note": "Applies to Asset Sales made pursuant to Section 6.8(e) exceeding $5,000,000 in the aggregate per year; 180-day extension applies if a legally binding commitment is entered into within the initial 365-day period and copied to the Administrative Agent."
+      }
+    ]
+  }
+}

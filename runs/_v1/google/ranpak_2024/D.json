@@ -1,0 +1,56 @@
+{
+  "group": "D",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:41:44.020Z",
+  "attempts": [
+    {
+      "ms": 47827,
+      "usage": {
+        "prompt_tokens": 4650,
+        "completion_tokens": 3771,
+        "total_tokens": 8421,
+        "cost": 0.070515,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.070515,
+          "upstream_inference_prompt_cost": 0.01395,
+          "upstream_inference_completions_cost": 0.056565
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3304,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"D1\", \"found\": true, \"value\": \"35% of Consolidated Adjusted EBITDA (calculated after giving effect to add-backs), shared with clauses (vi), (xi), (xx)(z), (xxi), (xxii) and (xxiii); 15% sub-cap (after add-backs) for revenue enhancements and/or customer contract price increases\", \"section\": \"1.1 \\\"Consolidated Adjusted EBITDA\\\" (b)(x)\", \"quote\": \"the aggregate amount added to or included in Consolidated Adjusted EBITDA pursuant to this clause (x), clause (vi) above, and clauses (xi), (xx)(z), (xxi), (xxii) and (xxiii) below, shall not, for any Test Period, exceed 35% of Consolidated Adjusted EBITDA for such Test Period, calculated after giving effect to any such adjustments, add-backs and/or inclusions\", \"confidence\": \"high\", \"note\": \"The 35% cap is shared across receivables fees/losses, cost savings/synergies, supply chain disruptions, QoE adjustments, de novo/renovated facility annualizations, and new contract losses; clause (b)(x) also imposes a 15% sub-cap (after add-backs) on revenue enhancements and customer contract price increases.\"}, {\"field_id\": \"D2\", \"found\": true, \"value\": \"24 months (actions taken or expected to be taken within 24 months after the Closing Date for Transactions, or after the last day of the applicable Test Period for other initiatives)\", \"section\": \"1.1 \\\"Consolidated Adjusted EBITDA\\\" (b)(x)\", \"quote\": \"expected to be taken (in the good faith determination of such Person) within 24 months after (i) with respect to the Transactions, the Closing Date and (ii) with respect to any other Expected Cost Savings and/or Cost Saving Initiative, the last day of the applicable Test Period\", \"confidence\": \"high\", \"note\": \"The 24-month window measures when actions are taken or expected to be taken rather than strictly when savings are realized.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "D1",
+        "found": true,
+        "value": "35% of Consolidated Adjusted EBITDA (calculated after giving effect to add-backs), shared with clauses (vi), (xi), (xx)(z), (xxi), (xxii) and (xxiii); 15% sub-cap (after add-backs) for revenue enhancements and/or customer contract price increases",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\" (b)(x)",
+        "quote": "the aggregate amount added to or included in Consolidated Adjusted EBITDA pursuant to this clause (x), clause (vi) above, and clauses (xi), (xx)(z), (xxi), (xxii) and (xxiii) below, shall not, for any Test Period, exceed 35% of Consolidated Adjusted EBITDA for such Test Period, calculated after giving effect to any such adjustments, add-backs and/or inclusions",
+        "confidence": "high",
+        "note": "The 35% cap is shared across receivables fees/losses, cost savings/synergies, supply chain disruptions, QoE adjustments, de novo/renovated facility annualizations, and new contract losses; clause (b)(x) also imposes a 15% sub-cap (after add-backs) on revenue enhancements and customer contract price increases."
+      },
+      {
+        "field_id": "D2",
+        "found": true,
+        "value": "24 months (actions taken or expected to be taken within 24 months after the Closing Date for Transactions, or after the last day of the applicable Test Period for other initiatives)",
+        "section": "1.1 \"Consolidated Adjusted EBITDA\" (b)(x)",
+        "quote": "expected to be taken (in the good faith determination of such Person) within 24 months after (i) with respect to the Transactions, the Closing Date and (ii) with respect to any other Expected Cost Savings and/or Cost Saving Initiative, the last day of the applicable Test Period",
+        "confidence": "high",
+        "note": "The 24-month window measures when actions are taken or expected to be taken rather than strictly when savings are realized."
+      }
+    ]
+  }
+}

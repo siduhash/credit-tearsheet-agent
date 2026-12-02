@@ -1,0 +1,114 @@
+{
+  "models": {
+    "openai": {
+      "provider": "OpenAI",
+      "model_id": "openai/gpt-6.2-sol",
+      "answers": 84,
+      "graded": 84,
+      "ungraded": 0,
+      "key_errors": 0,
+      "accuracy_core": 0.98,
+      "accuracy_core_strict": 0.96,
+      "accuracy_all": 0.982,
+      "invented_values": 0,
+      "missed_values": 0,
+      "quotes_verified_in_cited_section": 1.0,
+      "section_matches_key": 0.943,
+      "auto_accepted": 38,
+      "auto_accepted_share": 0.452,
+      "auto_accepted_errors": 0,
+      "accuracy_by_group": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 0.833,
+        "E": 1.0,
+        "F": 0.958,
+        "G": 1.0
+      },
+      "run": {
+        "calls": 25,
+        "retries": 4,
+        "input_tokens": 219343,
+        "output_tokens": 18091,
+        "cost_usd": 0.6068,
+        "seconds": 243.094
+      }
+    },
+    "google": {
+      "provider": "Google",
+      "model_id": "google/gemini-4-neon",
+      "answers": 84,
+      "graded": 84,
+      "ungraded": 0,
+      "key_errors": 0,
+      "accuracy_core": 0.993,
+      "accuracy_core_strict": 0.987,
+      "accuracy_all": 0.988,
+      "invented_values": 0,
+      "missed_values": 0,
+      "quotes_verified_in_cited_section": 1.0,
+      "section_matches_key": 0.971,
+      "auto_accepted": 72,
+      "auto_accepted_share": 0.857,
+      "auto_accepted_errors": 0,
+      "accuracy_by_group": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 0.958,
+        "G": 0.944
+      },
+      "run": {
+        "calls": 21,
+        "retries": 0,
+        "input_tokens": 216687,
+        "output_tokens": 102161,
+        "cost_usd": 2.1825,
+        "seconds": 1338.973
+      }
+    },
+    "anthropic": {
+      "provider": "Anthropic",
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "answers": 84,
+      "graded": 84,
+      "ungraded": 0,
+      "key_errors": 0,
+      "accuracy_core": 0.993,
+      "accuracy_core_strict": 0.987,
+      "accuracy_all": 0.988,
+      "invented_values": 0,
+      "missed_values": 0,
+      "quotes_verified_in_cited_section": 1.0,
+      "section_matches_key": 0.944,
+      "auto_accepted": 61,
+      "auto_accepted_share": 0.726,
+      "auto_accepted_errors": 0,
+      "accuracy_by_group": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 0.958,
+        "G": 0.944
+      },
+      "run": {
+        "calls": 24,
+        "retries": 3,
+        "input_tokens": 362714,
+        "output_tokens": 20881,
+        "cost_usd": 0.9343,
+        "seconds": 142.183
+      }
+    }
+  },
+  "manual_minutes": {
+    "sinclair_2025": null,
+    "ranpak_2024": null,
+    "artivion_2024": null
+  }
+}

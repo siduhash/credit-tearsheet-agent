@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:46:29.745Z",
+  "attempts": [
+    {
+      "ms": 55440,
+      "usage": {
+        "prompt_tokens": 8565,
+        "completion_tokens": 3842,
+        "total_tokens": 12407,
+        "cost": 0.083325,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.083325,
+          "upstream_inference_prompt_cost": 0.025695,
+          "upstream_inference_completions_cost": 0.05763
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3261,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"A1\", \"found\": true, \"value\": \"Sinclair Television Group, Inc.\", \"section\": \"Preamble; 1.01 \\\"Borrower\\\"\", \"quote\": \"SINCLAIR TELEVISION GROUP, INC., as the Borrower,\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A2\", \"found\": true, \"value\": \"Sinclair Broadcast Group, LLC\", \"section\": \"Preamble; 1.01 \\\"Parent\\\"\", \"quote\": \"SINCLAIR BROADCAST GROUP, LLC, as Parent\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A3\", \"found\": true, \"value\": \"JPMorgan Chase Bank, N.A.\", \"section\": \"Preamble; 1.01 \\\"Administrative Agent\\\"\", \"quote\": \"JPMORGAN CHASE BANK, N.A., as Administrative Agent,\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A4\", \"found\": true, \"value\": \"2025-02-12\", \"section\": \"Preamble; 1.01 \\\"Effective Date\\\"\", \"quote\": \"CREDIT AGREEMENT dated as of February 12, 2025,\", \"confidence\": \"high\", \"note\": \"\"}, {\"field_id\": \"A5\", \"found\": true, \"value\": \"Revolving Commitments | revolver | $575.0mm | 2030-02-12 (91-day springing maturity if >$25mm of specified debt remains outstanding); Term B-6 Loans | term loan | $711.37mm | 2029-12-31; Term B-7 Loans | term loan | $731.25mm | 2030-12-31\", \"section\": \"2.01; 1.01 \\\"Revolving Commitment\\\", \\\"Revolving Maturity Date\\\", \\\"Term B-6 Commitment\\\", \\\"Term B-6 Loan Maturity Date\\\", \\\"Term B-7 Commitment\\\", \\\"Term B-7 Loan Maturity Date\\\"\", \"quote\": \"The initial aggregate amount of the Lenders’ Revolving Commitments as of the Effective Date is $575,000,000.\", \"confidence\": \"high\", \"note\": \"Exact Term B-6 Commitment is $711,373,373.78 and Term B-7 Commitment is $731,250,000. Revolving Commitments include $50mm Letter of Credit and $50mm Swingline sublimits.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Sinclair Television Group, Inc.",
+        "section": "Preamble; 1.01 \"Borrower\"",
+        "quote": "SINCLAIR TELEVISION GROUP, INC., as the Borrower,",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A2",
+        "found": true,
+        "value": "Sinclair Broadcast Group, LLC",
+        "section": "Preamble; 1.01 \"Parent\"",
+        "quote": "SINCLAIR BROADCAST GROUP, LLC, as Parent",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "JPMorgan Chase Bank, N.A.",
+        "section": "Preamble; 1.01 \"Administrative Agent\"",
+        "quote": "JPMORGAN CHASE BANK, N.A., as Administrative Agent,",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2025-02-12",
+        "section": "Preamble; 1.01 \"Effective Date\"",
+        "quote": "CREDIT AGREEMENT dated as of February 12, 2025,",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "Revolving Commitments | revolver | $575.0mm | 2030-02-12 (91-day springing maturity if >$25mm of specified debt remains outstanding); Term B-6 Loans | term loan | $711.37mm | 2029-12-31; Term B-7 Loans | term loan | $731.25mm | 2030-12-31",
+        "section": "2.01; 1.01 \"Revolving Commitment\", \"Revolving Maturity Date\", \"Term B-6 Commitment\", \"Term B-6 Loan Maturity Date\", \"Term B-7 Commitment\", \"Term B-7 Loan Maturity Date\"",
+        "quote": "The initial aggregate amount of the Lenders’ Revolving Commitments as of the Effective Date is $575,000,000.",
+        "confidence": "high",
+        "note": "Exact Term B-6 Commitment is $711,373,373.78 and Term B-7 Commitment is $731,250,000. Revolving Commitments include $50mm Letter of Credit and $50mm Swingline sublimits."
+      }
+    ]
+  }
+}

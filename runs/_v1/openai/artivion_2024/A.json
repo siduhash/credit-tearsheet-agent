@@ -1,0 +1,83 @@
+{
+  "group": "A",
+  "model": "openai/gpt-6.2-sol",
+  "ran_at": "2026-12-02T02:38:23.362Z",
+  "attempts": [
+    {
+      "ms": 7918,
+      "usage": {
+        "prompt_tokens": 7391,
+        "completion_tokens": 630,
+        "total_tokens": 8021,
+        "cost": 0.024776,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 7388,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.024776,
+          "upstream_inference_prompt_cost": 0.018476,
+          "upstream_inference_completions_cost": 0.0063
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\n  \"fields\": [\n    {\n      \"field_id\": \"A1\",\n      \"found\": true,\n      \"value\": \"Artivion, Inc.\",\n      \"section\": \"Preamble\",\n      \"quote\": \"ARTIVION, INC., a Delaware corporation (the “Borrower”)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A2\",\n      \"found\": false,\n      \"value\": \"\",\n      \"section\": \"\",\n      \"quote\": \"\",\n      \"confidence\": \"high\",\n      \"note\": \"The preamble names only subsidiaries as guarantors and identifies no Holdings or Parent entity as a party. The definition of “Parent” is generic.\"\n    },\n    {\n      \"field_id\": \"A3\",\n      \"found\": true,\n      \"value\": \"Ares Capital Corporation\",\n      \"section\": \"Preamble\",\n      \"quote\": \"ARES CAPITAL CORPORATION, as administrative agent (together with its permitted successors in such capacity, the “Administrative Agent”)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A4\",\n      \"found\": true,\n      \"value\": \"2024-01-18\",\n      \"section\": \"Preamble\",\n      \"quote\": \"This CREDIT AND GUARANTY AGREEMENT, dated as of January 18, 2024 (this “Agreement”)\",\n      \"confidence\": \"high\",\n      \"note\": \"\"\n    },\n    {\n      \"field_id\": \"A5\",\n      \"found\": true,\n      \"value\": \"Initial Term Loans | term loan | $190mm | 2030-01-18\\nDelayed Draw Term Loans | delayed-draw term loan | $100mm | 2030-01-18\\nRevolving Credit Commitments | revolver | $60mm | Revolving Credit Commitment Termination Date (definition not provided)\",\n      \"section\": \"Recitals; 2.1(a); 2.1(b); 2.2(a); 1.1 \\\"Term Loan Maturity Date\\\"\",\n      \"quote\": \"WHEREAS, the Lenders have agreed to extend certain credit facilities to the Borrower, in an aggregate principal amount of $350,000,000, consisting of (a) $190,000,000 in aggregate principal amount of Initial Term Loans, (b) $100,000,000 in aggregate principal amount of Delayed Draw Term Loan Commitments and (c) $60,000,000 in aggregate principal amount of Revolving Credit Commitments;\",\n      \"confidence\": \"low\",\n      \"note\": \"Term loan dates shown are scheduled maturities, subject to extension or earlier payment in full. The $100mm delayed-draw commitment was in place at closing but drawable only after closing. Section 2.2(a) ties revolver maturity to the Revolving Credit Commitment Termination Date, whose definition is omitted from the excerpts.\"\n    }\n  ]\n}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "A1",
+        "found": true,
+        "value": "Artivion, Inc.",
+        "section": "Preamble",
+        "quote": "ARTIVION, INC., a Delaware corporation (the “Borrower”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "high",
+        "note": "The preamble names only subsidiaries as guarantors and identifies no Holdings or Parent entity as a party. The definition of “Parent” is generic."
+      },
+      {
+        "field_id": "A3",
+        "found": true,
+        "value": "Ares Capital Corporation",
+        "section": "Preamble",
+        "quote": "ARES CAPITAL CORPORATION, as administrative agent (together with its permitted successors in such capacity, the “Administrative Agent”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A4",
+        "found": true,
+        "value": "2024-01-18",
+        "section": "Preamble",
+        "quote": "This CREDIT AND GUARANTY AGREEMENT, dated as of January 18, 2024 (this “Agreement”)",
+        "confidence": "high",
+        "note": ""
+      },
+      {
+        "field_id": "A5",
+        "found": true,
+        "value": "Initial Term Loans | term loan | $190mm | 2030-01-18\nDelayed Draw Term Loans | delayed-draw term loan | $100mm | 2030-01-18\nRevolving Credit Commitments | revolver | $60mm | Revolving Credit Commitment Termination Date (definition not provided)",
+        "section": "Recitals; 2.1(a); 2.1(b); 2.2(a); 1.1 \"Term Loan Maturity Date\"",
+        "quote": "WHEREAS, the Lenders have agreed to extend certain credit facilities to the Borrower, in an aggregate principal amount of $350,000,000, consisting of (a) $190,000,000 in aggregate principal amount of Initial Term Loans, (b) $100,000,000 in aggregate principal amount of Delayed Draw Term Loan Commitments and (c) $60,000,000 in aggregate principal amount of Revolving Credit Commitments;",
+        "confidence": "low",
+        "note": "Term loan dates shown are scheduled maturities, subject to extension or earlier payment in full. The $100mm delayed-draw commitment was in place at closing but drawable only after closing. Section 2.2(a) ties revolver maturity to the Revolving Credit Commitment Termination Date, whose definition is omitted from the excerpts."
+      }
+    ]
+  }
+}

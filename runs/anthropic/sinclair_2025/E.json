@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "anthropic/claude-sonnet-5.5",
+  "ran_at": "2026-12-02T02:45:53.688Z",
+  "attempts": [
+    {
+      "ms": 8664,
+      "usage": {
+        "prompt_tokens": 27348,
+        "completion_tokens": 1138,
+        "total_tokens": 28486,
+        "cost": 0.066076,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.066076,
+          "upstream_inference_prompt_cost": 0.054696,
+          "upstream_inference_completions_cost": 0.01138
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\":[{\"field_id\":\"E1\",\"found\":true,\"value\":\"No fixed-dollar or EBITDA grower amount. Clause (a) of Incremental Cap is a dollar-for-dollar amount equal to the outstanding 5.125% Senior Unsecured Notes, usable only if proceeds prepay an equal or greater principal amount of those notes.\",\"section\":\"1.1 \\\"Incremental Cap\\\"\",\"quote\":\"an amount equal to the then outstanding principal amount of the 5.125% Senior Unsecured Notes at the time of incurrence of Indebtedness using the capacity under this clause (a) solely to the extent the proceeds of such Indebtedness are used to prepay an equal or greater principal amount of the 5.125% Senior Unsecured Notes\",\"confidence\":\"medium\",\"note\":\"No true free-and-clear or grower basket in the Incremental Cap. Clause (a) is a refinancing-linked basket and is the closest analogue, so the answer is interpretive.\"},{\"field_id\":\"E2\",\"found\":true,\"value\":\"Clause (b), by tranche: Second Out Debt First Lien Leverage <= 3.75:1.00; Junior Lien Secured Leverage <= 5.00:1.00; Unsecured Total Leverage <= 7.00:1.00 or Interest Coverage >= 2.00:1.00. For acquisitions/Investments, the test is met if no worse than the same ratio immediately prior to the incurrence.\",\"section\":\"1.1 \\\"Incremental Cap\\\"\",\"quote\":\"to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior to the incurrence\",\"confidence\":\"high\",\"note\":\"Second Out tranche quoted. The Junior Lien and unsecured levels come from parallel language in the same definition.\"},{\"field_id\":\"E3\",\"found\":false,\"value\":\"\",\"section\":\"\",\"quote\":\"\",\"confidence\":\"medium\",\"note\":\"No MFN yield protection. Section 2.20(b)(B) leaves pricing, including any \\\"MFN\\\", to the Borrower and the Additional Lenders, subject to then-prevailing market rates.\"},{\"field_id\":\"E4\",\"found\":true,\"value\":\"No EBITDA-based general debt basket. Fixed-dollar baskets: $125mm Junior Lien Indebtedness (6.01(a)(xiv)); $150mm capital asset/financing lease/film debt (6.01(a)(v)); $25mm non-Loan Party subsidiary debt (6.01(a)(xxv)). The $125mm basket is the closest to a general basket.\",\"section\":\"6.01(a)(xiv)\",\"quote\":\"Indebtedness of the Borrower and the Subsidiary Loan Parties; provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000\",\"confidence\":\"medium\",\"note\":\"The agreement has no clause labeled general basket. Clause (xiv) was chosen as the closest general-purpose basket and is restricted to Junior Lien debt with other conditions.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": true,
+        "value": "No fixed-dollar or EBITDA grower amount. Clause (a) of Incremental Cap is a dollar-for-dollar amount equal to the outstanding 5.125% Senior Unsecured Notes, usable only if proceeds prepay an equal or greater principal amount of those notes.",
+        "section": "1.1 \"Incremental Cap\"",
+        "quote": "an amount equal to the then outstanding principal amount of the 5.125% Senior Unsecured Notes at the time of incurrence of Indebtedness using the capacity under this clause (a) solely to the extent the proceeds of such Indebtedness are used to prepay an equal or greater principal amount of the 5.125% Senior Unsecured Notes",
+        "confidence": "medium",
+        "note": "No true free-and-clear or grower basket in the Incremental Cap. Clause (a) is a refinancing-linked basket and is the closest analogue, so the answer is interpretive."
+      },
+      {
+        "field_id": "E2",
+        "found": true,
+        "value": "Clause (b), by tranche: Second Out Debt First Lien Leverage <= 3.75:1.00; Junior Lien Secured Leverage <= 5.00:1.00; Unsecured Total Leverage <= 7.00:1.00 or Interest Coverage >= 2.00:1.00. For acquisitions/Investments, the test is met if no worse than the same ratio immediately prior to the incurrence.",
+        "section": "1.1 \"Incremental Cap\"",
+        "quote": "to exceed (i) 3.75:1.00 for the most recent Test Period then ended or (ii) in the case of any such amount being applied to finance a Permitted Acquisition or other Investment permitted or not prohibited hereunder, either 3.75:1.00 for the most recent Test Period then ended or the First Lien Leverage Ratio immediately prior to the incurrence",
+        "confidence": "high",
+        "note": "Second Out tranche quoted. The Junior Lien and unsecured levels come from parallel language in the same definition."
+      },
+      {
+        "field_id": "E3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "medium",
+        "note": "No MFN yield protection. Section 2.20(b)(B) leaves pricing, including any \"MFN\", to the Borrower and the Additional Lenders, subject to then-prevailing market rates."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "No EBITDA-based general debt basket. Fixed-dollar baskets: $125mm Junior Lien Indebtedness (6.01(a)(xiv)); $150mm capital asset/financing lease/film debt (6.01(a)(v)); $25mm non-Loan Party subsidiary debt (6.01(a)(xxv)). The $125mm basket is the closest to a general basket.",
+        "section": "6.01(a)(xiv)",
+        "quote": "Indebtedness of the Borrower and the Subsidiary Loan Parties; provided that at the time of the incurrence thereof and after giving Pro Forma Effect thereto, the aggregate principal amount of Indebtedness outstanding in reliance on this clause (xiv) shall not exceed $125,000,000",
+        "confidence": "medium",
+        "note": "The agreement has no clause labeled general basket. Clause (xiv) was chosen as the closest general-purpose basket and is restricted to Junior Lien debt with other conditions."
+      }
+    ]
+  }
+}

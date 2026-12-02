@@ -1,0 +1,74 @@
+{
+  "group": "E",
+  "model": "google/gemini-4-neon",
+  "ran_at": "2026-12-02T02:44:23.403Z",
+  "attempts": [
+    {
+      "ms": 44423,
+      "usage": {
+        "prompt_tokens": 8916,
+        "completion_tokens": 3099,
+        "total_tokens": 12015,
+        "cost": 0.073233,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.073233,
+          "upstream_inference_prompt_cost": 0.026748,
+          "upstream_inference_completions_cost": 0.046485
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2615,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw": "{\"fields\": [{\"field_id\": \"E1\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"low\", \"note\": \"Section 2.24(c) caps incremental capacity at the sum of the 'Incremental Fixed Amount' and 'Incremental Ratio Amount', but the definition of 'Incremental Fixed Amount' was omitted from the provided excerpts.\"}, {\"field_id\": \"E2\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"low\", \"note\": \"Section 2.24(c) references the 'Incremental Ratio Amount' and mentions First Lien Net Leverage Ratio, Secured Net Leverage Ratio, or Total Net Leverage Ratio, but the definition of 'Incremental Ratio Amount' containing the specific ratio levels was omitted from the provided excerpts.\"}, {\"field_id\": \"E3\", \"found\": false, \"value\": \"\", \"section\": \"\", \"quote\": \"\", \"confidence\": \"low\", \"note\": \"Section 2.24(h) states that the 'MFN Adjustment' applies to Incremental Term Loans constituting 'MFN Eligible Debt', but the definitions of 'MFN Adjustment' and 'MFN Eligible Debt' containing the yield cushion, sunset, and exceptions were omitted from the provided excerpts.\"}, {\"field_id\": \"E4\", \"found\": true, \"value\": \"Greater of $10mm and 17.5% of TTM Consolidated Adjusted EBITDA\", \"section\": \"6.1(z)\", \"quote\": \"additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA\", \"confidence\": \"high\", \"note\": \"Non-Credit Party Indebtedness incurred under clauses (i), (k), (r), or (z) is subject to a shared cap of the greater of $10,000,000 (printed as '$10,00,000' in the excerpt) and 17.5% of TTM Consolidated Adjusted EBITDA.\"}]}"
+    }
+  ],
+  "parsed": {
+    "fields": [
+      {
+        "field_id": "E1",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 2.24(c) caps incremental capacity at the sum of the 'Incremental Fixed Amount' and 'Incremental Ratio Amount', but the definition of 'Incremental Fixed Amount' was omitted from the provided excerpts."
+      },
+      {
+        "field_id": "E2",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 2.24(c) references the 'Incremental Ratio Amount' and mentions First Lien Net Leverage Ratio, Secured Net Leverage Ratio, or Total Net Leverage Ratio, but the definition of 'Incremental Ratio Amount' containing the specific ratio levels was omitted from the provided excerpts."
+      },
+      {
+        "field_id": "E3",
+        "found": false,
+        "value": "",
+        "section": "",
+        "quote": "",
+        "confidence": "low",
+        "note": "Section 2.24(h) states that the 'MFN Adjustment' applies to Incremental Term Loans constituting 'MFN Eligible Debt', but the definitions of 'MFN Adjustment' and 'MFN Eligible Debt' containing the yield cushion, sunset, and exceptions were omitted from the provided excerpts."
+      },
+      {
+        "field_id": "E4",
+        "found": true,
+        "value": "Greater of $10mm and 17.5% of TTM Consolidated Adjusted EBITDA",
+        "section": "6.1(z)",
+        "quote": "additional Indebtedness of the Borrower or any Subsidiary in an aggregate principal amount, at any time outstanding, not to exceed the greater of (i) $10,000,000 and (ii) an amount equal to 17.5% of TTM Consolidated Adjusted EBITDA",
+        "confidence": "high",
+        "note": "Non-Credit Party Indebtedness incurred under clauses (i), (k), (r), or (z) is subject to a shared cap of the greater of $10,000,000 (printed as '$10,00,000' in the excerpt) and 17.5% of TTM Consolidated Adjusted EBITDA."
+      }
+    ]
+  }
+}
