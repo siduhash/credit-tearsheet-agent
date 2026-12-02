@@ -9,8 +9,8 @@
       "A4",
       "A5"
     ],
-    "chars": 27490,
-    "est_tokens": 6873,
+    "chars": 28820,
+    "est_tokens": 7205,
     "excerpts": [
       {
         "ref": "Title page and preamble",
@@ -25,11 +25,6 @@
       {
         "ref": "Section 2.2 (Revolving Loans)",
         "chars": 3811,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Borrower Existing Credit Agreement” (Section 1.1)",
-        "chars": 538,
         "truncated": false
       },
       {
@@ -73,8 +68,28 @@
         "truncated": false
       },
       {
-        "ref": "Definition of “Refinancing Term Commitments” (Section 1.1)",
-        "chars": 133,
+        "ref": "Definition of “Revolving Credit Commitment” (Section 1.1)",
+        "chars": 309,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Revolving Credit Commitments” (Section 1.1)",
+        "chars": 582,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Revolving Credit Commitment Period” (Section 1.1)",
+        "chars": 156,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Revolving Credit Commitment Termination Date” (Section 1.1)",
+        "chars": 448,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Total Utilization of Revolving Credit Commitments” (Section 1.1)",
+        "chars": 373,
         "truncated": false
       },
       {
@@ -88,11 +103,6 @@
         "truncated": false
       },
       {
-        "ref": "Definition of “Delayed Draw Term Loan Exposure” (Section 1.1)",
-        "chars": 255,
-        "truncated": false
-      },
-      {
         "ref": "Definition of “Incremental Term Loan Commitment” (Section 1.1)",
         "chars": 135,
         "truncated": false
@@ -100,6 +110,21 @@
       {
         "ref": "Definition of “Incremental Term Loan Commitments” (Section 1.1)",
         "chars": 91,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Refinancing Term Commitments” (Section 1.1)",
+        "chars": 133,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term Loan Commitment” (Section 1.1)",
+        "chars": 267,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Delayed Draw Term Loan Exposure” (Section 1.1)",
+        "chars": 255,
         "truncated": false
       },
       {
@@ -135,11 +160,6 @@
       {
         "ref": "Definition of “Term Loan” (Section 1.1)",
         "chars": 174,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Term Loan Commitment” (Section 1.1)",
-        "chars": 267,
         "truncated": false
       },
       {
@@ -186,8 +206,8 @@
       "B5",
       "B6"
     ],
-    "chars": 58453,
-    "est_tokens": 14613,
+    "chars": 60039,
+    "est_tokens": 15010,
     "excerpts": [
       {
         "ref": "Section 2.8 (Interest on Loans)",
@@ -202,6 +222,11 @@
       {
         "ref": "Section 2.11 (Fees; Loan Call Protection)",
         "chars": 8535,
+        "truncated": false
+      },
+      {
+        "ref": "Section 2.12 (Scheduled Payments)",
+        "chars": 1586,
         "truncated": false
       },
       {
@@ -235,6 +260,11 @@
         "truncated": false
       },
       {
+        "ref": "Definition of “Applicable Commitment Fee Rate” (Section 1.1)",
+        "chars": 113,
+        "truncated": false
+      },
+      {
         "ref": "Definition of “Adjusted Term SOFR” (Section 1.1)",
         "chars": 411,
         "truncated": false
@@ -262,11 +292,6 @@
       {
         "ref": "Definition of “Term SOFR Reference Rate” (Section 1.1)",
         "chars": 125,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Applicable Commitment Fee Rate” (Section 1.1)",
-        "chars": 113,
         "truncated": false
       }
     ],
@@ -349,8 +374,8 @@
       "E3",
       "E4"
     ],
-    "chars": 39905,
-    "est_tokens": 9976,
+    "chars": 43382,
+    "est_tokens": 10846,
     "excerpts": [
       {
         "ref": "Section 2.24 (Incremental Facilities)",
@@ -368,8 +393,28 @@
         "truncated": false
       },
       {
+        "ref": "Definition of “Incremental Fixed Amount” (Section 1.1)",
+        "chars": 1065,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Incremental Ratio Amount” (Section 1.1)",
+        "chars": 1330,
+        "truncated": false
+      },
+      {
         "ref": "Definition of “All-In Yield” (Section 1.1)",
         "chars": 1612,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “MFN Adjustment” (Section 1.1)",
+        "chars": 846,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “MFN Eligible Debt” (Section 1.1)",
+        "chars": 236,
         "truncated": false
       },
       {
@@ -389,8 +434,8 @@
       "F3",
       "F4"
     ],
-    "chars": 51930,
-    "est_tokens": 12983,
+    "chars": 58979,
+    "est_tokens": 14745,
     "excerpts": [
       {
         "ref": "Section 2.13 (Voluntary Prepayments/Commitment Reductions)",
@@ -410,6 +455,11 @@
       {
         "ref": "Section 2.25 (Discounted Prepayments)",
         "chars": 9587,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.4 (Restricted Junior Payments)",
+        "chars": 7049,
         "truncated": false
       },
       {
@@ -453,8 +503,8 @@
       "G2",
       "G3"
     ],
-    "chars": 55455,
-    "est_tokens": 13864,
+    "chars": 56017,
+    "est_tokens": 14004,
     "excerpts": [
       {
         "ref": "Section 2.5 (Pro Rata Shares; Availability of Funds)",
@@ -504,6 +554,11 @@
       {
         "ref": "Definition of “Unrestricted Subsidiary” (Section 1.1)",
         "chars": 2189,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Excluded Foreign Subsidiary” (Section 1.1)",
+        "chars": 562,
         "truncated": false
       },
       {

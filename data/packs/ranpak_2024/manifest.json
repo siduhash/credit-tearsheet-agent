@@ -9,8 +9,8 @@
       "A4",
       "A5"
     ],
-    "chars": 37673,
-    "est_tokens": 9418,
+    "chars": 36284,
+    "est_tokens": 9071,
     "excerpts": [
       {
         "ref": "Title page and preamble",
@@ -43,83 +43,8 @@
         "truncated": false
       },
       {
-        "ref": "Definition of “Additional Borrower” (Section 1.1)",
-        "chars": 79,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Additional Borrower Agreement” (Section 1.1)",
-        "chars": 89,
-        "truncated": false
-      },
-      {
         "ref": "Definition of “Borrower” (Section 1.1)",
         "chars": 537,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Domestic Borrower” (Section 1.1)",
-        "chars": 181,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Dutch Borrower” (Section 1.1)",
-        "chars": 256,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Foreign Borrower” (Section 1.1)",
-        "chars": 71,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial Dutch Borrower” (Section 1.1)",
-        "chars": 97,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial Dutch Borrower Term Lender” (Section 1.1)",
-        "chars": 157,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial Dutch Borrower Term Loan Commitment” (Section 1.1)",
-        "chars": 675,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial Dutch Borrower Term Loans” (Section 1.1)",
-        "chars": 158,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial U.S. Borrower” (Section 1.1)",
-        "chars": 96,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial U.S. Borrower Term Lender” (Section 1.1)",
-        "chars": 154,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial U.S. Borrower Term Loan Commitment” (Section 1.1)",
-        "chars": 672,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial U.S. Borrower Term Loans” (Section 1.1)",
-        "chars": 155,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Successor Borrower” (Section 1.1)",
-        "chars": 78,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “U.S. Borrower” (Section 1.1)",
-        "chars": 273,
         "truncated": false
       },
       {
@@ -128,28 +53,8 @@
         "truncated": false
       },
       {
-        "ref": "Definition of “Holdings Reorganization Transaction” (Section 1.1)",
-        "chars": 1055,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Initial Holdings” (Section 1.1)",
-        "chars": 91,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “New Holdings” (Section 1.1)",
-        "chars": 237,
-        "truncated": false
-      },
-      {
         "ref": "Definition of “Parent” (Section 1.1)",
         "chars": 133,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Parent Company” (Section 1.1)",
-        "chars": 180,
         "truncated": false
       },
       {
@@ -163,8 +68,28 @@
         "truncated": false
       },
       {
-        "ref": "Definition of “Term Commitment” (Section 1.1)",
-        "chars": 113,
+        "ref": "Definition of “Additional Revolving Credit Commitment” (Section 1.1)",
+        "chars": 132,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Extended Revolving Credit Commitment” (Section 1.1)",
+        "chars": 99,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Initial Revolving Credit Commitment” (Section 1.1)",
+        "chars": 752,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Revolving Credit Commitment” (Section 1.1)",
+        "chars": 123,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Total Revolving Credit Commitment” (Section 1.1)",
+        "chars": 216,
         "truncated": false
       },
       {
@@ -173,8 +98,33 @@
         "truncated": false
       },
       {
+        "ref": "Definition of “Initial Dutch Borrower Term Loan Commitment” (Section 1.1)",
+        "chars": 675,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Initial Term Loan Commitment” (Section 1.1)",
+        "chars": 240,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Initial U.S. Borrower Term Loan Commitment” (Section 1.1)",
+        "chars": 672,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term Commitment” (Section 1.1)",
+        "chars": 113,
+        "truncated": false
+      },
+      {
         "ref": "Definition of “Additional Term Loans” (Section 1.1)",
         "chars": 96,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Customary Term A Loans” (Section 1.1)",
+        "chars": 383,
         "truncated": false
       },
       {
@@ -188,8 +138,8 @@
         "truncated": false
       },
       {
-        "ref": "Definition of “Initial Term Loan Commitment” (Section 1.1)",
-        "chars": 240,
+        "ref": "Definition of “Initial Dutch Borrower Term Loans” (Section 1.1)",
+        "chars": 158,
         "truncated": false
       },
       {
@@ -200,6 +150,11 @@
       {
         "ref": "Definition of “Initial Term Loans” (Section 1.1)",
         "chars": 118,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Initial U.S. Borrower Term Loans” (Section 1.1)",
+        "chars": 155,
         "truncated": false
       },
       {
@@ -444,8 +399,8 @@
       "E3",
       "E4"
     ],
-    "chars": 54670,
-    "est_tokens": 13668,
+    "chars": 54746,
+    "est_tokens": 13687,
     "excerpts": [
       {
         "ref": "Section 2.22 (Incremental Credit Extensions)",
@@ -473,6 +428,11 @@
         "truncated": false
       },
       {
+        "ref": "Definition of “MFN Provision” (Section 1.1)",
+        "chars": 76,
+        "truncated": false
+      },
+      {
         "ref": "Definition of “Incremental Equivalent Debt” (Section 1.1)",
         "chars": 2891,
         "truncated": false
@@ -489,8 +449,8 @@
       "F3",
       "F4"
     ],
-    "chars": 68731,
-    "est_tokens": 17183,
+    "chars": 73617,
+    "est_tokens": 18404,
     "excerpts": [
       {
         "ref": "Section 2.11 (Prepayment of Loans)",
@@ -505,6 +465,21 @@
       {
         "ref": "Definition of “Available Amount” (Section 1.1)",
         "chars": 5375,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Available Excluded Contribution Amount” (Section 1.1)",
+        "chars": 919,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Available RDP Capacity Amount” (Section 1.1)",
+        "chars": 318,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Available RP Capacity Amount” (Section 1.1)",
+        "chars": 434,
         "truncated": false
       },
       {
@@ -525,6 +500,11 @@
       {
         "ref": "Definition of “Retained Excess Cash Flow Amount” (Section 1.1)",
         "chars": 446,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Net Insurance/Condemnation Proceeds” (Section 1.1)",
+        "chars": 3215,
         "truncated": false
       },
       {
@@ -558,8 +538,8 @@
       "G2",
       "G3"
     ],
-    "chars": 66620,
-    "est_tokens": 16655,
+    "chars": 78534,
+    "est_tokens": 19634,
     "excerpts": [
       {
         "ref": "Section 2.18 (Payments Generally; Allocation of Proceeds; Sharing of Payments)",
@@ -597,6 +577,11 @@
         "truncated": false
       },
       {
+        "ref": "Definition of “Unrestricted Escrow Subsidiary” (Section 1.1)",
+        "chars": 88,
+        "truncated": false
+      },
+      {
         "ref": "Definition of “Unrestricted Subsidiary” (Section 1.1)",
         "chars": 741,
         "truncated": false
@@ -604,6 +589,26 @@
       {
         "ref": "Definition of “Excluded Subsidiary” (Section 1.1)",
         "chars": 2894,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.4 (Restricted Payments; Restricted Debt Payments), passages mentioning “Material Intellectual Property”",
+        "chars": 3385,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.6 (Investments), passages mentioning “Material Intellectual Property”",
+        "chars": 3102,
+        "truncated": false
+      },
+      {
+        "ref": "Section 6.7 (Fundamental Changes; Disposition of Assets), passages mentioning “Material Intellectual Property”",
+        "chars": 2656,
+        "truncated": false
+      },
+      {
+        "ref": "Section 5.10 (Designation of Subsidiaries), passages mentioning “Material Intellectual Property”",
+        "chars": 2683,
         "truncated": false
       }
     ],

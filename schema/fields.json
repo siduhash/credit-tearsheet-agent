@@ -1,78 +1,509 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "notes": "Tear-sheet fields extracted from a leveraged credit agreement. Groups A-F are the core 25 fields; group G (liability-management protections) is a stretch set. 'grading' says how a model answer is scored against the hand-built answer key: auto_text and auto_number are scored by script, manual is scored by a reviewer blind to which model produced the answer.",
   "groups": {
     "A": {
       "name": "Parties & facilities",
-      "section_title_hints": ["Commitments", "The Credits", "Loans and Borrowings", "Term Loans", "Revolving"],
-      "definition_hints": ["Borrower", "Holdings", "Parent", "Administrative Agent", "Closing Date", "Effective Date", "Revolving Commitment", "Term Commitment", "Term Loan", "Maturity Date", "Revolving Maturity Date", "Term Maturity Date", "Delayed Draw"],
+      "section_title_hints": [
+        "Commitments",
+        "The Credits",
+        "Loans and Borrowings",
+        "Term Loans",
+        "Revolving"
+      ],
+      "definition_hints": [
+        "Borrower",
+        "Holdings",
+        "Parent",
+        "Administrative Agent",
+        "Closing Date",
+        "Effective Date",
+        "Revolving Commitment",
+        "Term Commitment",
+        "Term Loan",
+        "Maturity Date",
+        "Revolving Maturity Date",
+        "Term Maturity Date",
+        "Delayed Draw"
+      ],
       "include_cover_page": true
     },
     "B": {
       "name": "Pricing & repayment",
-      "section_title_hints": ["Fees", "Interest", "Amortization", "Repayment", "Optional Prepayment", "Prepayment of Loans", "Prepayment Premium", "Repricing"],
-      "definition_hints": ["Applicable Margin", "Applicable Rate", "Term SOFR", "Adjusted Term SOFR", "Floor", "Commitment Fee", "Commitment Fee Rate", "Unused Commitment Fee", "Repricing Transaction", "Prepayment Premium"]
+      "section_title_hints": [
+        "Fees",
+        "Interest",
+        "Amortization",
+        "Repayment",
+        "Optional Prepayment",
+        "Prepayment of Loans",
+        "Prepayment Premium",
+        "Repricing",
+        "Scheduled Payments",
+        "Scheduled Repayments",
+        "Prepayment"
+      ],
+      "definition_hints": [
+        "Applicable Margin",
+        "Applicable Rate",
+        "Term SOFR",
+        "Adjusted Term SOFR",
+        "Floor",
+        "Commitment Fee",
+        "Commitment Fee Rate",
+        "Unused Commitment Fee",
+        "Repricing Transaction",
+        "Prepayment Premium"
+      ]
     },
     "C": {
       "name": "Financial covenant",
-      "section_title_hints": ["Financial Covenant", "Right to Cure", "Equity Cure", "Cure Right"],
-      "definition_hints": ["First Lien Net Leverage Ratio", "First Lien Leverage Ratio", "Senior Secured Net Leverage Ratio", "Secured Net Leverage Ratio", "Total Net Leverage Ratio", "Total Leverage Ratio", "Interest Coverage Ratio", "Fixed Charge Coverage Ratio", "Test Period", "Testing Condition", "Test Condition", "Springing", "Cure Amount"]
+      "section_title_hints": [
+        "Financial Covenant",
+        "Right to Cure",
+        "Equity Cure",
+        "Cure Right"
+      ],
+      "definition_hints": [
+        "First Lien Net Leverage Ratio",
+        "First Lien Leverage Ratio",
+        "Senior Secured Net Leverage Ratio",
+        "Secured Net Leverage Ratio",
+        "Total Net Leverage Ratio",
+        "Total Leverage Ratio",
+        "Interest Coverage Ratio",
+        "Fixed Charge Coverage Ratio",
+        "Test Period",
+        "Testing Condition",
+        "Test Condition",
+        "Springing",
+        "Cure Amount"
+      ]
     },
     "D": {
       "name": "EBITDA definition",
-      "section_title_hints": ["Pro Forma", "Calculations"],
-      "definition_hints": ["Consolidated EBITDA", "Consolidated Adjusted EBITDA", "EBITDA", "Pro Forma Basis", "Run Rate"]
+      "section_title_hints": [
+        "Pro Forma",
+        "Calculations"
+      ],
+      "definition_hints": [
+        "Consolidated EBITDA",
+        "Consolidated Adjusted EBITDA",
+        "EBITDA",
+        "Pro Forma Basis",
+        "Run Rate"
+      ]
     },
     "E": {
       "name": "Debt capacity",
-      "section_title_hints": ["Incremental", "Indebtedness"],
-      "definition_hints": ["Incremental Amount", "Available Incremental Amount", "Incremental Cap", "Incremental Base Amount", "Free and Clear", "Ratio Based Incremental Amount", "Non-Ratio Based Incremental Amount", "Effective Yield", "All-In Yield", "MFN", "Incremental Equivalent Debt"]
+      "section_title_hints": [
+        "Incremental",
+        "Indebtedness"
+      ],
+      "definition_hints": [
+        "Incremental Amount",
+        "Available Incremental Amount",
+        "Incremental Cap",
+        "Incremental Base Amount",
+        "Free and Clear",
+        "Ratio Based Incremental Amount",
+        "Non-Ratio Based Incremental Amount",
+        "Effective Yield",
+        "All-In Yield",
+        "MFN",
+        "Incremental Equivalent Debt"
+      ]
     },
     "F": {
       "name": "Restricted payments & sweeps",
-      "section_title_hints": ["Restricted Payments", "Mandatory Prepayment", "Prepayment of Loans", "Prepayments"],
-      "definition_hints": ["Available Amount", "Builder Basket", "Cumulative Credit", "Excess Cash Flow", "ECF Percentage", "Applicable ECF Percentage", "Retained ECF", "Net Proceeds", "Net Cash Proceeds", "Asset Sale", "Reinvest", "Reinvestment Period", "Asset Sale Percentage"]
+      "section_title_hints": [
+        "Restricted Payments",
+        "Mandatory Prepayment",
+        "Prepayment of Loans",
+        "Prepayments",
+        "Dividends"
+      ],
+      "definition_hints": [
+        "Available Amount",
+        "Builder Basket",
+        "Cumulative Credit",
+        "Excess Cash Flow",
+        "ECF Percentage",
+        "Applicable ECF Percentage",
+        "Retained ECF",
+        "Net Proceeds",
+        "Net Cash Proceeds",
+        "Asset Sale",
+        "Reinvest",
+        "Reinvestment Period",
+        "Asset Sale Percentage"
+      ]
     },
     "G": {
       "name": "Liability-management protections (stretch)",
-      "section_title_hints": ["Liability Management", "Priming", "Unrestricted Subsidiar", "Amendments", "Waivers", "Release", "Guarantee", "Pro Rata", "Sharing of Payments", "Application of Payments"],
-      "definition_hints": ["Material Intellectual Property", "Material IP", "Unrestricted Subsidiary", "Excluded Subsidiary", "Liability Management Transaction", "Priming Financing"]
+      "section_title_hints": [
+        "Liability Management",
+        "Priming",
+        "Unrestricted Subsidiar",
+        "Amendments",
+        "Waivers",
+        "Release",
+        "Guarantee",
+        "Pro Rata",
+        "Sharing of Payments",
+        "Application of Payments"
+      ],
+      "definition_hints": [
+        "Material Intellectual Property",
+        "Material IP",
+        "Unrestricted Subsidiary",
+        "Excluded Subsidiary",
+        "Liability Management Transaction",
+        "Priming Financing"
+      ],
+      "usage_terms": [
+        "Material Intellectual Property",
+        "Material IP"
+      ],
+      "usage_sections": 6
     }
   },
   "fields": [
-    {"id": "A1", "group": "A", "key": "borrower", "label": "Borrower", "capture": "Legal name of each borrower, as defined in the agreement.", "format": "Text. Separate multiple borrowers with '; '.", "grading": "auto_text", "na_allowed": false, "stretch": false, "example": "Northwind Holdings, Inc."},
-    {"id": "A2", "group": "A", "key": "parent_guarantor", "label": "Holdings / parent guarantor", "capture": "The parent entity party to the agreement as Holdings or Parent, if any.", "format": "Text, or N/A.", "grading": "auto_text", "na_allowed": true, "stretch": false, "example": "Northwind Intermediate, LLC (\"Holdings\")"},
-    {"id": "A3", "group": "A", "key": "admin_agent", "label": "Administrative agent", "capture": "The administrative agent named in the agreement.", "format": "Text.", "grading": "auto_text", "na_allowed": false, "stretch": false, "example": "Example Bank, N.A."},
-    {"id": "A4", "group": "A", "key": "agreement_date", "label": "Agreement date", "capture": "The 'dated as of' date of the agreement.", "format": "YYYY-MM-DD.", "grading": "auto_text", "na_allowed": false, "stretch": false, "example": "2025-03-14"},
-    {"id": "A5", "group": "A", "key": "facilities", "label": "Facilities at closing", "capture": "Each facility available at closing: name as defined, type (revolver, term loan, delayed-draw term loan), amount at closing, and maturity.", "format": "One facility per line: Name | type | amount ($mm unless stated) | maturity (date or rule).", "grading": "manual", "na_allowed": false, "stretch": false, "example": "Revolving Commitments | revolver | $150mm | 2030-03-14\nInitial Term Loans | term loan | $600mm | 2032-03-14"},
-
-    {"id": "B1", "group": "B", "key": "tl_margin", "label": "Term loan margin", "capture": "Applicable margin on the main term loan(s) for Term SOFR loans, including any grid or step-down.", "format": "Spread in bps over Term SOFR, e.g. 'S+325'; describe any grid level by level.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "S+325; S+300 if First Lien Net Leverage <= 3.75x"},
-    {"id": "B2", "group": "B", "key": "rc_margin", "label": "Revolver margin", "capture": "Applicable margin on revolving loans for Term SOFR loans, including any grid.", "format": "Spread in bps over Term SOFR; describe any grid level by level.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "S+300 / S+275 / S+250 by First Lien Net Leverage (>4.0x / 3.5-4.0x / <3.5x)"},
-    {"id": "B3", "group": "B", "key": "sofr_floor", "label": "SOFR floor", "capture": "Floor on Term SOFR for the main term loan(s).", "format": "Percent, e.g. '0.50%', or N/A if none.", "grading": "auto_number", "na_allowed": true, "stretch": false, "example": "0.50%"},
-    {"id": "B4", "group": "B", "key": "commitment_fee", "label": "Revolver commitment fee", "capture": "Unused commitment fee on the revolver, including any grid.", "format": "bps per annum; describe any grid.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "50 bps; 37.5 bps if First Lien Net Leverage <= 3.5x"},
-    {"id": "B5", "group": "B", "key": "amortization", "label": "Term loan amortization", "capture": "Scheduled amortization of the main term loan(s).", "format": "Percent of original principal per year and payment frequency, e.g. '1.00% p.a., quarterly'.", "grading": "auto_number", "na_allowed": true, "stretch": false, "example": "1.00% p.a., quarterly"},
-    {"id": "B6", "group": "B", "key": "call_protection", "label": "Call protection", "capture": "Prepayment premium or soft call on the term loan(s): premium, period, and what triggers it.", "format": "e.g. '101 soft call, 6 months, repricing transactions only', or N/A.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "101 soft call for 6 months after closing on Repricing Transactions"},
-
-    {"id": "C1", "group": "C", "key": "fin_cov_metric", "label": "Financial covenant metric", "capture": "The ratio(s) tested under the financial covenant, and whether each is a maximum or minimum.", "format": "Ratio name and direction, or N/A if the agreement has no financial maintenance covenant.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "Maximum First Lien Net Leverage Ratio"},
-    {"id": "C2", "group": "C", "key": "fin_cov_level", "label": "Financial covenant level", "capture": "The covenant level(s), including any step-downs and their timing.", "format": "e.g. '<= 4.50:1.00, stepping to 4.25:1.00 from Q4 2026'.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "<= 4.50:1.00 through Q3 2026; <= 4.25:1.00 thereafter"},
-    {"id": "C3", "group": "C", "key": "fin_cov_scope", "label": "Covenant scope and test condition", "capture": "Which facilities benefit from the covenant and when it is tested (for example, revolver only and only when revolver usage exceeds a threshold).", "format": "Free text.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "Revolver only; tested at quarter-end if revolving exposure > 35% of revolving commitments"},
-    {"id": "C4", "group": "C", "key": "equity_cure", "label": "Equity cure", "capture": "Equity cure right: how many cures are allowed (in total and in any four consecutive quarters) and any limit on the cure amount.", "format": "e.g. '5 total, 2 in any 4 consecutive quarters, no overcure', or N/A.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "Max 5 over the life; no more than 2 in any 4 consecutive fiscal quarters; amount capped at the shortfall"},
-
-    {"id": "D1", "group": "D", "key": "cost_savings_cap", "label": "Cost-savings add-back cap", "capture": "Cap on the add-back for projected cost savings, synergies, and similar run-rate adjustments in the EBITDA definition.", "format": "Percent of EBITDA and how it is measured (before or after the add-back), or 'uncapped'.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "25% of Consolidated EBITDA for the period (calculated before giving effect to the add-back)"},
-    {"id": "D2", "group": "D", "key": "cost_savings_window", "label": "Cost-savings realization window", "capture": "Period within which the projected savings must be expected to be realized.", "format": "Months, e.g. '24 months'.", "grading": "auto_number", "na_allowed": true, "stretch": false, "example": "24 months"},
-
-    {"id": "E1", "group": "E", "key": "incremental_fixed", "label": "Incremental free-and-clear", "capture": "The fixed or grower (free-and-clear) incremental amount.", "format": "e.g. 'greater of $250mm and 100% of Consolidated EBITDA'.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "Greater of $200mm and 100% of Consolidated EBITDA (LTM)"},
-    {"id": "E2", "group": "E", "key": "incremental_ratio", "label": "Incremental ratio test", "capture": "Ratio-based incremental capacity: the ratio and level, including any 'no worse than' option for acquisitions.", "format": "e.g. 'First Lien Net Leverage <= 4.00:1.00 (or no worse, for acquisitions)'.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "Unlimited if pro forma First Lien Net Leverage <= 4.25x, or not worse for permitted acquisitions"},
-    {"id": "E3", "group": "E", "key": "mfn", "label": "MFN protection", "capture": "Most-favored-nation protection on incremental term loans: yield cushion, sunset, and key exceptions.", "format": "e.g. '50 bps, 6-month sunset, excludes debt maturing > 1 year after the TLB', or N/A.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "50 bps; 12-month sunset; only pari passu term loans incurred under the free-and-clear"},
-    {"id": "E4", "group": "E", "key": "general_debt_basket", "label": "General debt basket", "capture": "The general-purpose debt basket in the debt covenant.", "format": "e.g. 'greater of $100mm and 50% of Consolidated EBITDA'.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "Greater of $75mm and 37.5% of Consolidated EBITDA"},
-
-    {"id": "F1", "group": "F", "key": "rp_general", "label": "General RP basket", "capture": "The general restricted-payments basket.", "format": "e.g. 'greater of $50mm and 25% of Consolidated EBITDA'.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "Greater of $40mm and 20% of Consolidated EBITDA"},
-    {"id": "F2", "group": "F", "key": "available_amount", "label": "Available Amount (builder)", "capture": "Starter amount and build components of the Available Amount or builder basket (for example, 50% of Consolidated Net Income or retained ECF).", "format": "e.g. 'starter: greater of $50mm and 25% EBITDA; + 50% CNI'.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "Starter: greater of $50mm and 25% of EBITDA; plus 50% of CNI (or retained ECF, at the Borrower's election)"},
-    {"id": "F3", "group": "F", "key": "ecf_sweep", "label": "ECF sweep", "capture": "Excess cash flow sweep percentage and any leverage-based step-downs.", "format": "e.g. '50% / 25% / 0% at First Lien Net Leverage > 4.0x / 3.5-4.0x / <= 3.5x', or N/A.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "50%, stepping to 25% at <= 3.75x and 0% at <= 3.25x First Lien Net Leverage"},
-    {"id": "F4", "group": "F", "key": "asset_sale_sweep", "label": "Asset sale sweep", "capture": "Mandatory prepayment from asset-sale proceeds: percentage, any step-downs, and the reinvestment period.", "format": "e.g. '100%, 12-month reinvestment (+6 if committed)'.", "grading": "manual", "na_allowed": true, "stretch": false, "example": "100% (stepping to 50% at <= 3.5x); 18-month reinvestment right (+6 months if committed)"},
-
-    {"id": "G1", "group": "G", "key": "jcrew_blocker", "label": "J.Crew-style blocker", "capture": "Whether the agreement restricts moving material intellectual property to unrestricted subsidiaries (by transfer, exclusive license, or designation).", "format": "Yes / No, plus a one-line description.", "grading": "manual", "na_allowed": false, "stretch": true, "example": "Yes: no transfer or exclusive license of Material IP to an Unrestricted Subsidiary"},
-    {"id": "G2", "group": "G", "key": "serta_protection", "label": "Serta-style protection", "capture": "Whether subordinating the loans or liens, or changing pro rata sharing or the payment waterfall, requires consent of each affected lender.", "format": "Yes / No, plus a one-line description.", "grading": "manual", "na_allowed": false, "stretch": true, "example": "Yes: lien or payment subordination requires each adversely affected lender's consent"},
-    {"id": "G3", "group": "G", "key": "chewy_blocker", "label": "Chewy-style blocker", "capture": "Whether a subsidiary guarantor is protected from release solely because it becomes non-wholly owned.", "format": "Yes / No, plus a one-line description.", "grading": "manual", "na_allowed": false, "stretch": true, "example": "Yes: no release solely because a guarantor becomes non-wholly owned, unless sold to a bona fide unaffiliated third party"}
+    {
+      "id": "A1",
+      "group": "A",
+      "key": "borrower",
+      "label": "Borrower",
+      "capture": "Legal name of each borrower, as defined in the agreement.",
+      "format": "Text. Separate multiple borrowers with '; '.",
+      "grading": "auto_text",
+      "na_allowed": false,
+      "stretch": false,
+      "example": "Northwind Holdings, Inc."
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "key": "parent_guarantor",
+      "label": "Holdings / parent guarantor",
+      "capture": "The parent entity party to the agreement as Holdings or Parent, if any.",
+      "format": "Text, or N/A.",
+      "grading": "auto_text",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Northwind Intermediate, LLC (\"Holdings\")"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "key": "admin_agent",
+      "label": "Administrative agent",
+      "capture": "The administrative agent named in the agreement.",
+      "format": "Text.",
+      "grading": "auto_text",
+      "na_allowed": false,
+      "stretch": false,
+      "example": "Example Bank, N.A."
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "key": "agreement_date",
+      "label": "Agreement date",
+      "capture": "The 'dated as of' date of the agreement.",
+      "format": "YYYY-MM-DD.",
+      "grading": "auto_text",
+      "na_allowed": false,
+      "stretch": false,
+      "example": "2025-03-14"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "key": "facilities",
+      "label": "Facilities at closing",
+      "capture": "Each facility available at closing: name as defined, type (revolver, term loan, delayed-draw term loan), amount at closing, and maturity.",
+      "format": "One facility per line: Name | type | amount ($mm unless stated) | maturity (date or rule).",
+      "grading": "manual",
+      "na_allowed": false,
+      "stretch": false,
+      "example": "Revolving Commitments | revolver | $150mm | 2030-03-14\nInitial Term Loans | term loan | $600mm | 2032-03-14"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "key": "tl_margin",
+      "label": "Term loan margin",
+      "capture": "Applicable margin on the main term loan(s) for Term SOFR loans, including any grid or step-down.",
+      "format": "Spread in bps over Term SOFR, e.g. 'S+325'; describe any grid level by level.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "S+325; S+300 if First Lien Net Leverage <= 3.75x"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "key": "rc_margin",
+      "label": "Revolver margin",
+      "capture": "Applicable margin on revolving loans for Term SOFR loans, including any grid.",
+      "format": "Spread in bps over Term SOFR; describe any grid level by level.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "S+300 / S+275 / S+250 by First Lien Net Leverage (>4.0x / 3.5-4.0x / <3.5x)"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "key": "sofr_floor",
+      "label": "SOFR floor",
+      "capture": "Floor on Term SOFR for the main term loan(s).",
+      "format": "Percent, e.g. '0.50%', or N/A if none.",
+      "grading": "auto_number",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "0.50%"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "key": "commitment_fee",
+      "label": "Revolver commitment fee",
+      "capture": "Unused commitment fee on the revolver, including any grid.",
+      "format": "bps per annum; describe any grid.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "50 bps; 37.5 bps if First Lien Net Leverage <= 3.5x"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "key": "amortization",
+      "label": "Term loan amortization",
+      "capture": "Scheduled amortization of the main term loan(s).",
+      "format": "Percent of original principal per year and payment frequency, e.g. '1.00% p.a., quarterly'.",
+      "grading": "auto_number",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "1.00% p.a., quarterly"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "key": "call_protection",
+      "label": "Call protection",
+      "capture": "Prepayment premium or soft call on the term loan(s): premium, period, and what triggers it.",
+      "format": "e.g. '101 soft call, 6 months, repricing transactions only', or N/A.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "101 soft call for 6 months after closing on Repricing Transactions"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "key": "fin_cov_metric",
+      "label": "Financial covenant metric",
+      "capture": "The ratio(s) tested under the financial covenant, and whether each is a maximum or minimum.",
+      "format": "Ratio name and direction, or N/A if the agreement has no financial maintenance covenant.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Maximum First Lien Net Leverage Ratio"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "key": "fin_cov_level",
+      "label": "Financial covenant level",
+      "capture": "The covenant level(s), including any step-downs and their timing.",
+      "format": "e.g. '<= 4.50:1.00, stepping to 4.25:1.00 from Q4 2026'.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "<= 4.50:1.00 through Q3 2026; <= 4.25:1.00 thereafter"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "key": "fin_cov_scope",
+      "label": "Covenant scope and test condition",
+      "capture": "Which facilities benefit from the covenant and when it is tested (for example, revolver only and only when revolver usage exceeds a threshold).",
+      "format": "Free text.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Revolver only; tested at quarter-end if revolving exposure > 35% of revolving commitments"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "key": "equity_cure",
+      "label": "Equity cure",
+      "capture": "Equity cure right: how many cures are allowed (in total and in any four consecutive quarters) and any limit on the cure amount.",
+      "format": "e.g. '5 total, 2 in any 4 consecutive quarters, no overcure', or N/A.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Max 5 over the life; no more than 2 in any 4 consecutive fiscal quarters; amount capped at the shortfall"
+    },
+    {
+      "id": "D1",
+      "group": "D",
+      "key": "cost_savings_cap",
+      "label": "Cost-savings add-back cap",
+      "capture": "Cap on the add-back for projected cost savings, synergies, and similar run-rate adjustments in the EBITDA definition.",
+      "format": "Percent of EBITDA and how it is measured (before or after the add-back), or 'uncapped'.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "25% of Consolidated EBITDA for the period (calculated before giving effect to the add-back)"
+    },
+    {
+      "id": "D2",
+      "group": "D",
+      "key": "cost_savings_window",
+      "label": "Cost-savings realization window",
+      "capture": "Period within which the projected savings must be expected to be realized.",
+      "format": "Months, e.g. '24 months'.",
+      "grading": "auto_number",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "24 months"
+    },
+    {
+      "id": "E1",
+      "group": "E",
+      "key": "incremental_fixed",
+      "label": "Incremental free-and-clear",
+      "capture": "The fixed or grower (free-and-clear) incremental amount.",
+      "format": "e.g. 'greater of $250mm and 100% of Consolidated EBITDA'.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Greater of $200mm and 100% of Consolidated EBITDA (LTM)"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "key": "incremental_ratio",
+      "label": "Incremental ratio test",
+      "capture": "Ratio-based incremental capacity: the ratio and level, including any 'no worse than' option for acquisitions.",
+      "format": "e.g. 'First Lien Net Leverage <= 4.00:1.00 (or no worse, for acquisitions)'.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Unlimited if pro forma First Lien Net Leverage <= 4.25x, or not worse for permitted acquisitions"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "key": "mfn",
+      "label": "MFN protection",
+      "capture": "Most-favored-nation protection on incremental term loans: yield cushion, sunset, and key exceptions.",
+      "format": "e.g. '50 bps, 6-month sunset, excludes debt maturing > 1 year after the TLB', or N/A.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "50 bps; 12-month sunset; only pari passu term loans incurred under the free-and-clear"
+    },
+    {
+      "id": "E4",
+      "group": "E",
+      "key": "general_debt_basket",
+      "label": "General debt basket",
+      "capture": "The general-purpose debt basket in the debt covenant.",
+      "format": "e.g. 'greater of $100mm and 50% of Consolidated EBITDA'.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Greater of $75mm and 37.5% of Consolidated EBITDA"
+    },
+    {
+      "id": "F1",
+      "group": "F",
+      "key": "rp_general",
+      "label": "General RP basket",
+      "capture": "The general restricted-payments basket.",
+      "format": "e.g. 'greater of $50mm and 25% of Consolidated EBITDA'.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Greater of $40mm and 20% of Consolidated EBITDA"
+    },
+    {
+      "id": "F2",
+      "group": "F",
+      "key": "available_amount",
+      "label": "Available Amount (builder)",
+      "capture": "Starter amount and build components of the Available Amount or builder basket (for example, 50% of Consolidated Net Income or retained ECF).",
+      "format": "e.g. 'starter: greater of $50mm and 25% EBITDA; + 50% CNI'.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "Starter: greater of $50mm and 25% of EBITDA; plus 50% of CNI (or retained ECF, at the Borrower's election)"
+    },
+    {
+      "id": "F3",
+      "group": "F",
+      "key": "ecf_sweep",
+      "label": "ECF sweep",
+      "capture": "Excess cash flow sweep percentage and any leverage-based step-downs.",
+      "format": "e.g. '50% / 25% / 0% at First Lien Net Leverage > 4.0x / 3.5-4.0x / <= 3.5x', or N/A.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "50%, stepping to 25% at <= 3.75x and 0% at <= 3.25x First Lien Net Leverage"
+    },
+    {
+      "id": "F4",
+      "group": "F",
+      "key": "asset_sale_sweep",
+      "label": "Asset sale sweep",
+      "capture": "Mandatory prepayment from asset-sale proceeds: percentage, any step-downs, and the reinvestment period.",
+      "format": "e.g. '100%, 12-month reinvestment (+6 if committed)'.",
+      "grading": "manual",
+      "na_allowed": true,
+      "stretch": false,
+      "example": "100% (stepping to 50% at <= 3.5x); 18-month reinvestment right (+6 months if committed)"
+    },
+    {
+      "id": "G1",
+      "group": "G",
+      "key": "jcrew_blocker",
+      "label": "J.Crew-style blocker",
+      "capture": "Whether the agreement restricts moving material intellectual property to unrestricted subsidiaries (by transfer, exclusive license, or designation).",
+      "format": "Yes / No, plus a one-line description.",
+      "grading": "manual",
+      "na_allowed": false,
+      "stretch": true,
+      "example": "Yes: no transfer or exclusive license of Material IP to an Unrestricted Subsidiary"
+    },
+    {
+      "id": "G2",
+      "group": "G",
+      "key": "serta_protection",
+      "label": "Serta-style protection",
+      "capture": "Whether subordinating the loans or liens, or changing pro rata sharing or the payment waterfall, requires consent of each affected lender.",
+      "format": "Yes / No, plus a one-line description.",
+      "grading": "manual",
+      "na_allowed": false,
+      "stretch": true,
+      "example": "Yes: lien or payment subordination requires each adversely affected lender's consent"
+    },
+    {
+      "id": "G3",
+      "group": "G",
+      "key": "chewy_blocker",
+      "label": "Chewy-style blocker",
+      "capture": "Whether a subsidiary guarantor is protected from release solely because it becomes non-wholly owned.",
+      "format": "Yes / No, plus a one-line description.",
+      "grading": "manual",
+      "na_allowed": false,
+      "stretch": true,
+      "example": "Yes: no release solely because a guarantor becomes non-wholly owned, unless sold to a bona fide unaffiliated third party"
+    }
   ]
 }

@@ -144,9 +144,10 @@ def auto_verdict(field, key, ans):
     if not found:
         return "Wrong", "missed: key has a value"
     if field["grading"] == "auto_number":
-        kn, an = numbers(key["value"]), numbers(ans.get("value"))
-        if kn and kn <= an:
-            return "Correct", "numbers match"
+        # The key's first number is the headline (e.g. "1.00% p.a., quarterly (...)" -> 1.00).
+        m = re.search(r"\d[\d,]*\.?\d*", key["value"] or "")
+        if m and float(m.group(0).replace(",", "")) in numbers(ans.get("value")):
+            return "Correct", "headline number matches"
         return None, "numbers differ: check"
     if field["grading"] == "auto_text":
         if field["id"] == "A4":
@@ -182,25 +183,37 @@ def cmd_sheet(key_path):
                 if ans:
                     answers.append((model, ans))
             rng.shuffle(answers)
-            for n, (model, ans) in enumerate(answers, start=1):
+            # Identical answers (same found flag, same value text) share one row and one verdict.
+            groups_ = []
+            for model, ans in answers:
+                sig = (bool(ans.get("found")), norm_text(ans.get("value")))
+                hit = next((g for g in groups_ if g[0] == sig), None)
+                if hit:
+                    hit[1].append(model)
+                else:
+                    groups_.append((sig, [model], ans))
+            for n, (_, models_, ans) in enumerate(groups_, start=1):
                 rid = f"{slug}|{fid}|{n}"
-                blind[rid] = model
+                blind[rid] = models_
                 k = key.get(fid) if key else None
                 verdict, reason = auto_verdict(f, k, ans)
+                label = f"Answer {n}" + (f" (same as {len(models_) - 1} other)" if len(models_) > 1 else "")
                 rows.append([
                     rid, a["company"], fid, f["label"],
                     (k or {}).get("present") or ("(adjudicate)" if key is None else ""),
-                    (k or {}).get("value", ""), (k or {}).get("section", ""),
-                    f"Answer {n}", "Y" if ans.get("found") else "N", ans.get("value", ""), ans.get("section", ""),
-                    ans.get("quote", ""), ans.get("check", {}).get("status", ""), verdict or "", reason, "", "",
+                    (k or {}).get("value", ""), (k or {}).get("section", ""), (k or {}).get("notes", ""),
+                    label, "Y" if ans.get("found") else "N", ans.get("value", ""), ans.get("section", ""),
+                    ans.get("quote", ""), ans.get("note", ""), ans.get("check", {}).get("status", ""), verdict or "", reason, "", "",
                 ])
     wb = Workbook()
     ws = wb.active
     ws.title = "Grade"
-    head = ["Row ID", "Agreement", "Field ID", "Field", "Key: in agreement?", "Key: value", "Key: section", "Answer",
-            "Found?", "Answer value", "Answer section", "Answer quote", "Quote check", "Auto verdict", "Why",
-            "Your verdict", "Notes"]
-    widths = [22, 20, 7, 22, 10, 36, 12, 10, 8, 40, 14, 50, 14, 12, 26, 13, 28]
+    head = ["Row ID", "Agreement", "Field ID", "Field", "Key: in agreement?", "Key: value", "Key: section", "Key: notes",
+            "Answer", "Found?", "Answer value", "Answer section", "Answer quote", "Model note", "Quote check",
+            "Auto verdict", "Why", "Your verdict", "Notes"]
+    widths = [22, 16, 7, 20, 9, 34, 12, 30, 9, 7, 38, 13, 44, 26, 13, 11, 20, 12, 24]
+    # column positions (1-based) used below and when scoring
+    COL_AUTO, COL_WHY, COL_VERDICT, COL_NOTES = 16, 17, 18, 19
     hdr_fill = PatternFill("solid", fgColor="1F3864")
     yellow = PatternFill("solid", fgColor="FFF2CC")
     thin = Side(style="thin", color="BFBFBF")
@@ -216,13 +229,13 @@ def cmd_sheet(key_path):
             cell.font = Font(name="Arial", size=9)
             cell.alignment = Alignment(wrap_text=True, vertical="top")
             cell.border = Border(left=thin, right=thin, top=thin, bottom=thin)
-        for c in (16, 17):
+        for c in (COL_VERDICT, COL_NOTES):
             ws.cell(r, c).fill = yellow
     dv = DataValidation(type="list", formula1='"' + ",".join(VERDICTS) + '"', allow_blank=True)
     ws.add_data_validation(dv)
-    dv.add(f"P2:P{len(rows) + 1}")
+    dv.add(f"R2:R{len(rows) + 1}")
     ws.freeze_panes = "E2"
-    ws.auto_filter.ref = f"A1:Q{len(rows) + 1}"
+    ws.auto_filter.ref = f"A1:S{len(rows) + 1}"
     ws.column_dimensions["A"].hidden = True
     info = wb.create_sheet("How to grade")
     lines = [
@@ -230,7 +243,7 @@ def cmd_sheet(key_path):
         "Correct = matches the agreement. Partial = right but incomplete (e.g. missed a step-down). Wrong = incorrect, missed, or invented.",
         "Key error = the answer key itself was wrong; fix the key and note why. These rows are left out of the score.",
         "Rows marked '(adjudicate)' have no answer key: check the answer against the agreement, starting from the quoted section.",
-        "Answers are shuffled within each field and labelled Answer 1/2/3. Don't open eval/blind_map.json until you're done.",
+        "Answers are shuffled within each field and labelled Answer 1/2/3; identical answers share one row. Don't open eval/blind_map.json until you're done.",
     ]
     for i, t in enumerate(lines, start=1):
         info.cell(i, 1, t).font = Font(name="Arial", size=10)
@@ -238,8 +251,10 @@ def cmd_sheet(key_path):
     SHEET.parent.mkdir(parents=True, exist_ok=True)
     wb.save(SHEET)
     BLIND.write_text(json.dumps(blind, indent=1))
-    todo = sum(1 for r in rows if not r[13])
-    print(f"wrote {SHEET}: {len(rows)} answers, {len(rows) - todo} pre-scored, {todo} need a verdict")
+    todo = sum(1 for r in rows if not r[15])
+    total_answers = sum(len(v) for v in blind.values())
+    print(f"wrote {SHEET}: {total_answers} answers in {len(rows)} rows (identical answers share a row), "
+          f"{len(rows) - todo} rows pre-scored, {todo} need a verdict")
 
 
 # ---------- scoring ----------
@@ -255,16 +270,17 @@ def cmd_score(key_path):
         rid = ws.cell(r, 1).value
         if not rid:
             continue
-        final = (ws.cell(r, 16).value or ws.cell(r, 14).value or "").strip()
-        graded[rid] = {"verdict": final or None, "reason": ws.cell(r, 15).value}
+        final = (ws.cell(r, 18).value or ws.cell(r, 16).value or "").strip()
+        graded[rid] = {"verdict": final or None, "reason": ws.cell(r, 17).value, "grader_note": ws.cell(r, 19).value}
     by_model = {}
     for rid, g in graded.items():
         slug, fid, _ = rid.split("|")
-        model = blind[rid]
-        ans = next(x for x in runs[model][slug]["answers"] if x["field_id"] == fid)
-        k = (keys.get(slug) or {}).get(fid)
-        by_model.setdefault(model, []).append({"slug": slug, "fid": fid, "group": fields[fid]["group"],
-                                               "stretch": fields[fid]["stretch"], "ans": ans, "key": k, **g})
+        owners = blind[rid] if isinstance(blind[rid], list) else [blind[rid]]
+        for model in owners:
+            ans = next(x for x in runs[model][slug]["answers"] if x["field_id"] == fid)
+            k = (keys.get(slug) or {}).get(fid)
+            by_model.setdefault(model, []).append({"slug": slug, "fid": fid, "group": fields[fid]["group"],
+                                                   "stretch": fields[fid]["stretch"], "ans": ans, "key": k, **g})
     report = {"models": {}, "manual_minutes": minutes}
     for model, items in by_model.items():
         scored = [i for i in items if i["verdict"] in SCORE]

@@ -27,41 +27,11 @@ SECTION 2.08 Termination and Reduction of Commitments. (a) Unless previously ter
 [Section 2.10 (Amortization of Term Loans)]
 SECTION 2.10 Amortization of Term Loans. (a) Subject to adjustment pursuant to paragraph (b) of this Section, the Borrower shall repay Term B-6 Loan Borrowings and Term B-7 Loan Borrowings on the last Business Day of each of March, June, September and December (commencing on June 30, 2025) in the amount equal to (i) in the case of the Term B-6 Loans, (A) in the case of each such installment due prior to the Term B-6 Loan Maturity Date, 0.25% of the aggregate original principal amount of the Term B-6 Loans outstanding as of the Effective Date and (B) in the case of the installment due on the Term B-6 Loan Maturity Date, the entire remaining balance of the Term B-6 Loan and (ii) in the case of the Term B-7 Loans, (A) in the case of each such installment due prior to the Term B-7 Loan Maturity Date, 0.25% of the aggregate original principal amount of the Term B-7 Loans outstanding as of the Effective Date and (B) in the case of the installment due on the Term B-7 Loan Maturity Date, the entire remaining balance of the Term B-7 Loans. (b) Any prepayment of a Term Loan Borrowing of any Class (i) pursuant to Section 2.11(a)(i) shall be applied to reduce the subsequent scheduled and outstanding repayments of the Term Loan Borrowings of such Class to be made pursuant to this Section as directed by the Borrower (and absent such direction in direct order of maturity) and (ii) pursuant to Section 2.11(c) shall be applied to reduce the subsequent scheduled and outstanding repayments of the Term Loan Borrowings of such Class to be made pursuant to this Section, or, except as otherwise provided in any Refinancing Amendment or Loan Modification Offer, pursuant to the corresponding section of such Refinancing Amendment or Loan Modification Offer, as applicable, in direct order of maturity. (c) Prior to any repayment of any Term Loan Borrowings of any Class hereunder, the Borrower shall select the Borrowing or Borrowings of the applicable Class to be repaid and shall notify the Administrative Agent in writing of such election not later than 2:00 p.m., New York City time, two Business Day before the scheduled date of such repayment. In the absence of a designation by the Borrower as described in the preceding sentence, the Administrative Agent shall make such designation in its reasonable discretion with a view, but no obligation, to minimize breakage costs owing under Section 2.16. Each repayment of a Borrowing shall be applied ratably to the Loans included in the repaid Borrowing. Repayments of Term Loan Borrowings shall be accompanied by accrued interest on the amount repaid.
 
-[Definition of “Applicable Borrower Indebtedness” (Section 1.1)]
-“Applicable Borrower Indebtedness” has the meaning assigned to such term in Section 9.14.
-
 [Definition of “Borrower” (Section 1.1)]
 “Borrower” has the meaning provided in the preamble hereto.
 
-[Definition of “Borrower Materials” (Section 1.1)]
-“Borrower Materials” has the meaning specified in Section 5.01.
-
-[Definition of “Borrower Offer of Specified Discount Prepayment” (Section 1.1)]
-“Borrower Offer of Specified Discount Prepayment” means the offer by the Borrower to make a voluntary prepayment of Term Loans at a specified discount to par pursuant to Section 2.11(a)(ii)(B).
-
-[Definition of “Borrower Solicitation of Discount Range Prepayment Offers” (Section 1.1)]
-“Borrower Solicitation of Discount Range Prepayment Offers” means the solicitation by the Borrower of offers for, and the corresponding acceptance by a Term Lender of, a voluntary prepayment of Term Loans at a specified range at a discount to par pursuant to Section 2.11(a)(ii)(C).
-
-[Definition of “Borrower Solicitation of Discounted Prepayment Offers” (Section 1.1)]
-“Borrower Solicitation of Discounted Prepayment Offers” means the solicitation by the Borrower of offers for, and the subsequent acceptance, if any, by a Term Lender of, a voluntary prepayment of Term Loans at a discount to par pursuant to Section 2.11(a)(ii)(D).
-
-[Definition of “Purchasing Borrower Party” (Section 1.1)]
-“Purchasing Borrower Party” means Parent or any subsidiary of Parent.
-
-[Definition of “Successor Borrower” (Section 1.1)]
-“Successor Borrower” has the meaning assigned to such term in Section 6.03(d).
-
-[Definition of “Designated Parent Contribution” (Section 1.1)]
-“Designated Parent Contribution” means any cash equity contribution made by Parent to the Borrower and designated by the Borrower as a “Designated Parent Contribution”.
-
 [Definition of “Parent” (Section 1.1)]
 “Parent” has the meaning assigned to such term in the preamble hereto.
-
-[Definition of “Parent Entity” (Section 1.1)]
-“Parent Entity” means any Person that, with respect to another Person, owns (directly or indirectly) 50% or more of the total voting power of the Voting Equity Interests entitled to vote for the election of directors of such other Person having a majority of the aggregate votes on the Board of Directors of such other Person. Unless the context otherwise requires, any references to Parent Entity refer to a Parent Entity of the Borrower (including Parent or Sinclair).
-
-[Definition of “Permitted Parent” (Section 1.1)]
-“Permitted Parent” means any Parent Entity that at the time it became a Parent Entity of the Borrower was a Permitted Holder pursuant to clause (1) of the definition thereof and was not formed in connection with, or in contemplation of, a transaction (other than the Transactions) that (assuming such parent was not formed) would otherwise constitute a Change in Control.
 
 [Definition of “Administrative Agent” (Section 1.1)]
 “Administrative Agent” has the meaning assigned to such term in the preamble hereto.
@@ -90,6 +60,12 @@ SECTION 2.10 Amortization of Term Loans. (a) Subject to adjustment pursuant to p
 [Definition of “Other Term Commitments” (Section 1.1)]
 “Other Term Commitments” means one or more Classes of term loan commitments hereunder that result from a Refinancing Amendment or Loan Modification Agreement.
 
+[Definition of “Term B-6 Commitment” (Section 1.1)]
+“Term B-6 Commitment” means, as to each Term B-6 Lender, its obligation to make (or otherwise fund, exchange or convert into, including by way of a cashless roll) a Term B-6 Loan to the Borrower hereunder, expressed as an amount representing the maximum principal amount of the Term B-6 Loan to be made (or otherwise be funded, exchanged or converted into, including by way of a cashless roll, a Term B-6 Loan) by such Term B-6 Lender under this Agreement, as such commitment may be (a) reduced from time to time pursuant to Section 2.08 and (b) reduced or increased from time to time pursuant to (i) assignments by or to such Term B-6 Lender pursuant to an Assignment and Assumption, (ii) an Incremental Facility Amendment, (iii) a Loan Modification Agreement or (iv) a Refinancing Amendment. The initial amount of each Term B-6 Lender’s Term B-6 Commitment is set forth on Schedule 2.01(a) or in the Assignment and Assumption pursuant to which such Term Lender shall have assumed its Term Commitment or an Incremental Facility Amendment, a Loan Modification Agreement or a Refinancing Amendment, as applicable. As of the Effective Date, the total Term B-6 Commitment is $711,373,373.78.
+
+[Definition of “Term B-7 Commitment” (Section 1.1)]
+“Term B-7 Commitment” means, as to each Term B-7 Lender, its obligation to make (or otherwise fund, exchange or convert into, including by way of a cashless roll) a Term B-7 Loan to the Borrower hereunder, expressed as an amount representing the maximum principal amount of the Term B-7 Loan to be made (or otherwise be funded, exchanged or converted into, including by way of a cashless roll, a Term B-7 Loan) by such Term B-7 Lender under this Agreement, as such commitment may be (a) reduced from time to time pursuant to Section 2.08 and (b) reduced or increased from time to time pursuant to (i) assignments by or to such Term B-7 Lender pursuant to an Assignment and Assumption, (ii) an Incremental Facility Amendment, (iii) a Loan Modification Agreement or (iv) a Refinancing Amendment. The initial amount of each Term B-7 Lender’s Term B-7 Commitment is set forth on Schedule 2.01(a) or in the Assignment and Assumption pursuant to which such Term Lender shall have assumed its Term Commitment or an Incremental Facility Amendment, a Loan Modification Agreement or a Refinancing Amendment, as applicable. As of the Effective Date, the total Term B-7 Commitment is $731,250,000.
+
 [Definition of “Term Commitments” (Section 1.1)]
 “Term Commitments” means each of the Term B-6 Commitments and the Term B-7 Commitments.
 
@@ -108,6 +84,18 @@ SECTION 2.10 Amortization of Term Loans. (a) Subject to adjustment pursuant to p
 [Definition of “Required Term Loan Lenders” (Section 1.1)]
 “Required Term Loan Lenders” means, at any time, Lenders having Term Loans representing more than 50.0% of the aggregate outstanding Term Loans at such time; provided that (a) the Term Loans of the Borrower or any Affiliate thereof (other than an Affiliated Debt Fund) and (b) whenever there are one or more Defaulting Lenders, the total outstanding Term Loans of each Defaulting Lender, shall, in each case of clauses (a) and (b), be excluded purposes of making a determination of Required Lenders and Required Term Loan Lenders.
 
+[Definition of “Term B-6 Loan” (Section 1.1)]
+“Term B-6 Loan” means a Term Loan made pursuant to clause (a)(i) of Section 2.01.
+
+[Definition of “Term B-6 Loan Maturity Date” (Section 1.1)]
+“Term B-6 Loan Maturity Date” means December 31, 2029.
+
+[Definition of “Term B-7 Loan” (Section 1.1)]
+“Term B-7 Loan” means a Term Loan made pursuant to clause (a)(ii) of Section 2.01.
+
+[Definition of “Term B-7 Loan Maturity Date” (Section 1.1)]
+“Term B-7 Loan Maturity Date” means December 31, 2030.
+
 [Definition of “Term Loans” (Section 1.1)]
 “Term Loans” means, individually or collectively as the context requires, the Term B-6 Loans and the Term B-7 Loans.
 
@@ -122,9 +110,3 @@ SECTION 2.10 Amortization of Term Loans. (a) Subject to adjustment pursuant to p
 
 [Definition of “Revolving Maturity Date” (Section 1.1)]
 “Revolving Maturity Date” means February 12, 2030; provided that, in the event that more than $25,000,000 in principal amount of any of (i) the Term B-3 Loans (as defined in the Existing Credit Agreement in effect on the Effective Date), (ii) the Term B-4 Loans (as defined in the Existing Credit Agreement in effect on the Effective Date), (iii) the Existing Senior Unsecured Notes or (iv) any tranche of First Out Facilities, 8.125% First Out First Lien Senior Secured Notes or Second Out Debt, in each case, outstanding as of the Effective Date remains outstanding on the date that is the date that is 91 days prior to the respective stated maturity date of such existing outstanding Indebtedness (including any amendment, refinancing, or replacement of such tranche or notes, and as such maturity date may be extended in any such amendment, refinancing or replacement), the Revolving Maturity Date shall be such date, with only the principal amount of such existing Indebtedness tranche outstanding on the date that is 91 days prior to its stated maturity date counting towards the $25,000,000 limit for such tranche.
-
-[Definition of “Term B-6 Loan Maturity Date” (Section 1.1)]
-“Term B-6 Loan Maturity Date” means December 31, 2029.
-
-[Definition of “Term B-7 Loan Maturity Date” (Section 1.1)]
-“Term B-7 Loan Maturity Date” means December 31, 2030.

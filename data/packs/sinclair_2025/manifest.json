@@ -9,8 +9,8 @@
       "A4",
       "A5"
     ],
-    "chars": 31453,
-    "est_tokens": 7863,
+    "chars": 31943,
+    "est_tokens": 7986,
     "excerpts": [
       {
         "ref": "Title page and preamble",
@@ -43,63 +43,13 @@
         "truncated": false
       },
       {
-        "ref": "Definition of “Applicable Borrower Indebtedness” (Section 1.1)",
-        "chars": 89,
-        "truncated": false
-      },
-      {
         "ref": "Definition of “Borrower” (Section 1.1)",
         "chars": 59,
         "truncated": false
       },
       {
-        "ref": "Definition of “Borrower Materials” (Section 1.1)",
-        "chars": 63,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Borrower Offer of Specified Discount Prepayment” (Section 1.1)",
-        "chars": 193,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Borrower Solicitation of Discount Range Prepayment Offers” (Section 1.1)",
-        "chars": 282,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Borrower Solicitation of Discounted Prepayment Offers” (Section 1.1)",
-        "chars": 263,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Purchasing Borrower Party” (Section 1.1)",
-        "chars": 69,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Successor Borrower” (Section 1.1)",
-        "chars": 78,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Designated Parent Contribution” (Section 1.1)",
-        "chars": 168,
-        "truncated": false
-      },
-      {
         "ref": "Definition of “Parent” (Section 1.1)",
         "chars": 70,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Parent Entity” (Section 1.1)",
-        "chars": 470,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Permitted Parent” (Section 1.1)",
-        "chars": 371,
         "truncated": false
       },
       {
@@ -148,6 +98,16 @@
         "truncated": false
       },
       {
+        "ref": "Definition of “Term B-6 Commitment” (Section 1.1)",
+        "chars": 1188,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term B-7 Commitment” (Section 1.1)",
+        "chars": 1185,
+        "truncated": false
+      },
+      {
         "ref": "Definition of “Term Commitments” (Section 1.1)",
         "chars": 87,
         "truncated": false
@@ -178,6 +138,26 @@
         "truncated": false
       },
       {
+        "ref": "Definition of “Term B-6 Loan” (Section 1.1)",
+        "chars": 81,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term B-6 Loan Maturity Date” (Section 1.1)",
+        "chars": 54,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term B-7 Loan” (Section 1.1)",
+        "chars": 82,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Term B-7 Loan Maturity Date” (Section 1.1)",
+        "chars": 54,
+        "truncated": false
+      },
+      {
         "ref": "Definition of “Term Loans” (Section 1.1)",
         "chars": 116,
         "truncated": false
@@ -200,16 +180,6 @@
       {
         "ref": "Definition of “Revolving Maturity Date” (Section 1.1)",
         "chars": 1121,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Term B-6 Loan Maturity Date” (Section 1.1)",
-        "chars": 54,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Term B-7 Loan Maturity Date” (Section 1.1)",
-        "chars": 54,
         "truncated": false
       }
     ],
@@ -275,6 +245,11 @@
         "truncated": false
       },
       {
+        "ref": "Definition of “Applicable Revolving Commitment Fee Rate” (Section 1.1)",
+        "chars": 3909,
+        "truncated": false
+      },
+      {
         "ref": "Definition of “Adjusted Term SOFR Rate” (Section 1.1)",
         "chars": 1676,
         "truncated": false
@@ -302,11 +277,6 @@
       {
         "ref": "Definition of “Floor” (Section 1.1)",
         "chars": 366,
-        "truncated": false
-      },
-      {
-        "ref": "Definition of “Applicable Revolving Commitment Fee Rate” (Section 1.1)",
-        "chars": 3909,
         "truncated": false
       }
     ],
@@ -454,8 +424,8 @@
       "F3",
       "F4"
     ],
-    "chars": 78227,
-    "est_tokens": 19557,
+    "chars": 79712,
+    "est_tokens": 19928,
     "excerpts": [
       {
         "ref": "Section 2.11 (Prepayment of Loans)",
@@ -470,6 +440,11 @@
       {
         "ref": "Definition of “Available Amount” (Section 1.1)",
         "chars": 1644,
+        "truncated": false
+      },
+      {
+        "ref": "Definition of “Available Equity Amount” (Section 1.1)",
+        "chars": 1485,
         "truncated": false
       },
       {
@@ -498,8 +473,8 @@
       "G2",
       "G3"
     ],
-    "chars": 58268,
-    "est_tokens": 14567,
+    "chars": 61581,
+    "est_tokens": 15395,
     "excerpts": [
       {
         "ref": "Section 2.18 (Payments Generally; Pro Rata Treatment; Sharing of Setoffs)",
@@ -554,6 +529,11 @@
       {
         "ref": "Definition of “Priming Financing/Liability Management Transaction” (Section 1.1)",
         "chars": 1896,
+        "truncated": false
+      },
+      {
+        "ref": "Section 5.15 (Designation of Subsidiaries; Limitations on Covered Assets), passages mentioning “Material Intellectual Property”",
+        "chars": 3313,
         "truncated": false
       }
     ],

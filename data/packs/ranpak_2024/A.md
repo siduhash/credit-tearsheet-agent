@@ -27,71 +27,14 @@ EX-10.1 dp222355_ex1001.htm EXHIBIT 10.1 Exhibit 10.1 FIRST LIEN CREDIT AGREEMEN
 [Section 2.23 (Extensions of Loans and Revolving Credit Commitments)]
 2.23. Extensions of Loans and Revolving Credit Commitments. (a) Notwithstanding anything to the contrary in this Agreement, pursuant to one or more offers (each, an “Extension Offer”) made from time to time by the Borrower, the Borrower is hereby permitted from time to time to consummate transactions with any individual Lender who accepts the terms contained in the relevant Extension Offer to extend the Maturity Date of all or a portion of such Lender’s Loans and/or Commitments of such Class and otherwise modify the terms of all or a portion of such Loans and/or Commitments pursuant to the terms of the relevant Extension Offer (including by increasing the interest rate or fees payable in respect of such Loans and/or Commitments (and related outstandings) and/or modifying the amortization schedule, if any, in respect of such Loans) (each, an “Extension”); it being understood that any Extended Term Loans shall constitute a separate Class of Loans from the Class of Loans from which they were converted and any Extended Revolving Credit Commitments shall constitute a separate Class of Revolving Credit Commitments from the Class of Revolving Credit Commitments from which they were converted, so long as the following terms are satisfied: (i) except as to (x) interest rates, fees and final maturity (which shall, subject to clause (iii)(y) below, be determined by the Borrower and set forth in the relevant Extension Offer), (y) terms applicable to such Extended Revolving Credit Commitments or Extended Revolving Loans that are more favorable to the lenders or the agent of such Extended Revolving Credit Commitments or Extended Revolving Loans than those contained in the Loan Documents and are then conformed (or added) to the Loan Documents on or prior to the effectiveness of such Extension for the benefit of the Revolving Lenders or, as applicable, the Administrative Agent pursuant to the applicable Extension Amendment and (z) any terms or other provisions applicable only to periods after the Latest Revolving Credit Maturity Date (in each case, as of the date of such Extension), the commitment of any Revolving Lender that agrees to an Extension (an “Extended Revolving Credit Commitment”; and the Loans thereunder, “Extended Revolving Loans”), and the related outstandings, shall be a revolving commitment (or related outstandings, as the case may be) with substantially consistent terms (or terms not less favorable to existing Revolving Lenders) as the Class of Revolving Credit Commitments subject to the relevant Extension Offer (and related outstandings) provided hereunder; provided that to the extent more than one Revolving Facility exists after giving effect to any such Extension, (1) the borrowing and repayment (except for (A) payments of interest and fees at different rates on any Revolving Facility (and related outstandings), (B) repayments required upon the Maturity Date of any Revolving Facility and (C) repayments made in connection with any permanent repayment and termination of any Revolving Credit Commitments (subject to clause (3) below)) of Extended Revolving Loans after the effective date of such Extended Revolving Credit Commitments shall be made on a pro rata basis with all other Revolving Facilities, (2) all swingline loans and/or letters of credit made or issued, as applicable, under any Extended Revolving Credit Commitment shall be participated on a pro rata basis by all Revolving Lenders of the applicable Class and (3) any permanent repayment of Revolving Loans with respect to, and reduction or termination of Revolving Credit Commitments under, any Revolving Facility after the effective date of such Extended Revolving Credit Commitments shall be made on a pro rata basis or less than pro rata basis with all other Revolving Facilities, except that the applicable Borrower shall be permitted to permanently repay Revolving Loans and terminate Revolving Credit Commitments of any Revolving Facility on a greater than pro rata basis (I) as compared to any other Revolving Facilities with a later Maturity Date than such Revolving Facility or (II) to the extent refinanced or replaced with a Replacement Revolving Facility or Replacement Debt; (ii) except as to (x) interest rates, fees, amortization, final maturity date, premiums, required prepayment dates and participation in prepayments (which shall, subject to immediately succeeding clauses (iii)(x), (iv) and (v), be determined by the Borrower and set forth in the relevant Extension Offer), (y) terms applicable to such Extended Term Loans that are more favorable to the lenders or the agent of such Extended Term Loans than those contained in the Loan Documents and are then conformed (or added) to the Loan Documents on or prior to the effectiveness of such Extension for the benefit of the Term Lenders or, as applicable, the Administrative Agent pursuant to the applicable Extension Amendment and (z) any terms or other provisions applicable only to periods after the Latest Term Loan Maturity Date (in each case, as of the date of such Extension), the Term Loans of any Lender extended pursuant to any Extension (any such extended Term Loans, the “Extended Term Loans”) shall have substantially consistent terms (or terms not less favorable to existing Lenders) as the tranche of Term Loans subject to the relevant Extension Offer; (iii) (x) the final maturity date of any Extended Term Loans shall be no earlier than the then applicable Latest Term Loan Maturity Date at the time of extension and (y) no Extended Revolving Credit Commitments or Extended Revolving Loans shall have a final maturity date earlier than (or require commitment reductions prior to) the then applicable Latest Revolving Credit Maturity Date; (iv) the Weighted Average Life to Maturity of any Extended Term Loans shall be no shorter than the remaining Weighted Average Life to Maturity of any then-existing Term Loans; (v) subject to clauses (iii) and (iv) above, any Extended Term Loans may otherwise have an amortization schedule as determined by the Borrower and the Lenders providing such Extended Term Loans; (vi) any Extended Term Loans may provide for the ability to participate (A) on a pro rata basis or non-pro rata basis in any voluntary prepayment of Term Loans made pursuant to Section 2.11(a) and (B) on a pro rata or less than pro rata basis (but not on a greater than pro rata basis other than in the case of prepayment with proceeds of Indebtedness refinancing such Extended Term Loans) in any mandatory prepayment of Term Loans required pursuant to Section 2.11(b); (vii) if the aggregate principal amount of Loans or commitments, as the case may be, in respect of which Lenders shall have accepted the relevant Extension Offer exceeds the maximum aggregate principal amount of Loans or commitments, as the case may be, offered to be extended by the Borrower pursuant to such Extension Offer, then the Loans or commitments, as the case may be, of such Lenders shall be extended ratably up to such maximum amount based on the respective principal amounts (but not to exceed actual holdings of record) held by Lenders that have accepted such Extension Offer; (viii) unless the Administrative Agent otherwise agrees, each Extension shall be in a minimum amount of $5,000,000 (or, in the case of an Extension of Loans denominated in Euros, €5,000,000); (ix) any applicable Minimum Extension Condition shall be satisfied or waived by the Borrower; and (x) all documentation in respect of such Extension shall be consistent with the foregoing. (b) With respect to any Extension consummated pursuant to this Section 2.23, (i) no such Extension shall constitute a voluntary or mandatory prepayment for purposes of Section 2.11, (ii) the scheduled amortization payments (in so far as such schedule affects payments due to Lenders participating in the relevant Class) set forth in Section 2.10 shall be adjusted to give effect to such Extension of the relevant Class and (iii) except as set forth in clause (a)(viii) above, no Extension Offer is required to be in any minimum amount or any minimum increment; provided that the Borrower may, at its election, specify as a condition (a “Minimum Extension Condition”) to consummating such Extension that a minimum amount (to be determined and specified in the relevant Extension Offer in the Borrower’s sole discretion and which may be waived by the Borrower in its sole discretion) of Loans or commitments (as applicable) of any or all applicable Classes be tendered. The Administrative Agent and the Lenders hereby consent to the transactions contemplated by this Section 2.23 (including, for the avoidance of doubt, any payment of any interest, fees or premium in respect of any tranche of Extended Term Loans and/or Extended Revolving Credit Commitments on such terms as may be set forth in the relevant Extension Offer) and hereby waive the requirements of any provision of this Agreement (including Sections 2.10, 2.11 or 2.18) or any other Loan Document that may otherwise prohibit any Extension or any other transaction contemplated by this Section. (c) No consent of any Lender or the Administrative Agent shall be required to effectuate any Extension, other than (A) the consent of each Lender agreeing to such Extension with respect to one or more of its Loans and/or commitments under any Class (or a portion thereof), (B) with respect to any Extension of the Revolving Credit Commitments, the consent of each Issuing Bank to the extent the commitment to provide Letters of Credit is to be extended and (C) with respect to any Extension of the Revolving Credit Commitments, the consent of the Swingline Lender to the extent the swingline facility is to be extended (in each case which consent shall not be unreasonably withheld, conditioned or delayed). All Extended Term Loans and Extended Revolving Credit Commitments and all obligations in respect thereof shall constitute Secured Obligations under this Agreement and the other Loan Documents that are secured by the Collateral and guaranteed on a pari passu basis with all other Secured Obligations under this Agreement and the other Loan Documents. The Lenders hereby irrevocably authorize (and direct) the Administrative Agent to enter into any Extension Amendment and such other amendments to this Agreement and the other Loan Documents with the Borrower as may be necessary in order to establish new Classes or sub-Classes in respect of Loans or commitments so extended and such technical amendments as may be necessary or appropriate in the reasonable opinion of the Administrative Agent and the Borrower in connection with the establishment of such new Classes or sub-Classes, in each case on terms consistent with this Section 2.23. (d) In connection with any Extension, the Borrower shall provide the Administrative Agent at least five Business Days’ (or such shorter period as may be agreed by the Administrative Agent) prior written notice thereof, and shall agree to such procedures (including regarding timing, rounding and other adjustments and to ensure reasonable administrative management of the credit facilities hereunder after such Extension), if any, as may be established by, or acceptable to, the Administrative Agent, in each case acting reasonably to accomplish the purposes of this Section 2.23. Section
 
-[Definition of “Additional Borrower” (Section 1.1)]
-“Additional Borrower” has the meaning assigned to such term in Section 1.11(a).
-
-[Definition of “Additional Borrower Agreement” (Section 1.1)]
-“Additional Borrower Agreement” has the meaning assigned to such term in Section 1.11(a).
-
 [Definition of “Borrower” (Section 1.1)]
 “Borrower” means, as the context may require, the U.S. Borrower, the Dutch Borrower and/or any Additional Borrower. Unless the context may otherwise require, as used in this Agreement and each other Loan Document, “the Borrower” shall refer to the U.S. Borrower. Notwithstanding anything herein or in any other Loan Document to the contrary, no Foreign Borrower shall be jointly and severally liable with, or otherwise be responsible for any Obligation of, any Domestic Borrower with respect to the Obligations of such Domestic Borrower.
-
-[Definition of “Domestic Borrower” (Section 1.1)]
-“Domestic Borrower” means the U.S. Borrower and each Additional Borrower that is incorporated or organized under the laws of the U.S., any state thereof or the District of Columbia.
-
-[Definition of “Dutch Borrower” (Section 1.1)]
-“Dutch Borrower” means (a) prior to the consummation of a transaction described in clause (b), the Initial Dutch Borrower and (b) following the consummation of a transaction permitted hereunder that results in a Successor Borrower, such Successor Borrower.
-
-[Definition of “Foreign Borrower” (Section 1.1)]
-“Foreign Borrower” means each Borrower that is not a Domestic Borrower.
-
-[Definition of “Initial Dutch Borrower” (Section 1.1)]
-“Initial Dutch Borrower” has the meaning assigned to such term in the preamble to this Agreement.
-
-[Definition of “Initial Dutch Borrower Term Lender” (Section 1.1)]
-“Initial Dutch Borrower Term Lender” means any Lender with an Initial Dutch Borrower Term Loan Commitment or an outstanding Initial Dutch Borrower Term Loan.
-
-[Definition of “Initial Dutch Borrower Term Loan Commitment” (Section 1.1)]
-“Initial Dutch Borrower Term Loan Commitment” means, with respect to each Term Lender, the commitment of such Term Lender to make Initial Dutch Borrower Term Loans hereunder in an aggregate amount not to exceed the amount set forth opposite such Term Lender’s name on the Commitment Schedule, as the same may be (a) reduced from time to time pursuant to Section 2.09 or Section 2.19 and (b) reduced or increased from time to time pursuant to (x) assignments by or to such Term Lender pursuant to Section 9.05 or (y) an Additional Term Loan Commitment. The aggregate amount of the Term Lenders’ Initial Dutch Borrower Term Loan Commitments on the Closing Date is $160,000,000.
-
-[Definition of “Initial Dutch Borrower Term Loans” (Section 1.1)]
-“Initial Dutch Borrower Term Loans” means the term loans made by the Initial Dutch Borrower Term Lenders to the Dutch Borrower pursuant to Section 2.01(a)(i).
-
-[Definition of “Initial U.S. Borrower” (Section 1.1)]
-“Initial U.S. Borrower” has the meaning assigned to such term in the preamble to this Agreement.
-
-[Definition of “Initial U.S. Borrower Term Lender” (Section 1.1)]
-“Initial U.S. Borrower Term Lender” means any Lender with an Initial U.S. Borrower Term Loan Commitment or an outstanding Initial U.S. Borrower Term Loan.
-
-[Definition of “Initial U.S. Borrower Term Loan Commitment” (Section 1.1)]
-“Initial U.S. Borrower Term Loan Commitment” means, with respect to each Term Lender, the commitment of such Term Lender to make Initial U.S. Borrower Term Loans hereunder in an aggregate amount not to exceed the amount set forth opposite such Term Lender’s name on the Commitment Schedule, as the same may be (a) reduced from time to time pursuant to Section 2.09 or Section 2.19 and (b) reduced or increased from time to time pursuant to (x) assignments by or to such Term Lender pursuant to Section 9.05 or (y) an Additional Term Loan Commitment. The aggregate amount of the Term Lenders’ Initial U.S. Borrower Term Loan Commitments on the Closing Date is $250,000,000.
-
-[Definition of “Initial U.S. Borrower Term Loans” (Section 1.1)]
-“Initial U.S. Borrower Term Loans” means the term loans made by the Initial U.S. Borrower Term Lenders to the U.S. Borrower pursuant to Section 2.01(a)(i).
-
-[Definition of “Successor Borrower” (Section 1.1)]
-“Successor Borrower” has the meaning assigned to such term in Section 6.07(a).
-
-[Definition of “U.S. Borrower” (Section 1.1)]
-“U.S. Borrower” means (a) prior to the consummation of a transaction described in clause (b) of this definition, the Initial U.S. Borrower and (b) following the consummation of a transaction permitted hereunder that results in a Successor Borrower, such Successor Borrower.
 
 [Definition of “Holdings” (Section 1.1)]
 “Holdings” means (a) prior to the consummation of a transaction described in clause (b) of this definition, Initial Holdings and (b) following the consummation of a Holdings Reorganization Transaction that results in a New Holdings, New Holdings.
 
-[Definition of “Holdings Reorganization Transaction” (Section 1.1)]
-“Holdings Reorganization Transaction” means the merger or other consolidation of Holdings with another Person that after giving effect thereto shall hold 100% of the Capital Stock of the U.S. Borrower, or the contribution or other transfer by Holdings of 100% of the Capital Stock of the U.S. Borrower to a “shell” company, in each case, so long as, contemporaneously therewith (as applicable) (i) New Holdings delivers to the Administrative Agent any new certificate issued (if any) to evidence the contributed Capital Stock of the U.S. Borrower and grants a security interest in such Capital Stock in favor of the Administrative Agent pursuant to the U.S. Security Agreement or a joinder thereto in a form reasonably satisfactory to the Administrative Agent and (ii) New Holdings assumes the Loan Guaranty provided by Holdings and all other obligations of Holdings under this Agreement and each of the other Loan Documents to which Holdings is a party pursuant to a supplement hereto or thereto that is reasonably acceptable to the Administrative Agent.
-
-[Definition of “Initial Holdings” (Section 1.1)]
-“Initial Holdings” has the meaning assigned to such term in the preamble to this Agreement.
-
-[Definition of “New Holdings” (Section 1.1)]
-“New Holdings” means the Person that shall, immediately following the consummation of a Holdings Reorganization Transaction in accordance with the provisions of the definition thereof, hold 100% of the Capital Stock of the U.S. Borrower.
-
 [Definition of “Parent” (Section 1.1)]
 “Parent” means One Madison Group and its Subsidiaries, in each case that either directly or indirectly own Capital Stock of Holdings.
-
-[Definition of “Parent Company” (Section 1.1)]
-“Parent Company” means (a) Holdings and (b) any other Person or group of Persons that are Affiliates of Holdings, of which the U.S. Borrower is an indirect Wholly-Owned Subsidiary.
 
 [Definition of “Administrative Agent” (Section 1.1)]
 “Administrative Agent” has the meaning assigned to such term in the preamble to this Agreement.
@@ -99,14 +42,41 @@ EX-10.1 dp222355_ex1001.htm EXHIBIT 10.1 Exhibit 10.1 FIRST LIEN CREDIT AGREEMEN
 [Definition of “Closing Date” (Section 1.1)]
 “Closing Date” means the date on which the conditions specified in Section 4.01 are satisfied (or waived in accordance with Section 9.02).
 
-[Definition of “Term Commitment” (Section 1.1)]
-“Term Commitment” means any Initial Term Loan Commitment and, if applicable, any Additional Term Loan Commitment.
+[Definition of “Additional Revolving Credit Commitment” (Section 1.1)]
+“Additional Revolving Credit Commitment” means any revolving credit commitment added pursuant to Sections 2.22, 2.23 or 9.02(c)(ii).
+
+[Definition of “Extended Revolving Credit Commitment” (Section 1.1)]
+“Extended Revolving Credit Commitment” has the meaning assigned to such term in Section 2.23(a)(i).
+
+[Definition of “Initial Revolving Credit Commitment” (Section 1.1)]
+“Initial Revolving Credit Commitment” means, with respect to each Initial Revolving Lender, the commitment of such Lender to make Initial Revolving Loans (and acquire participations in Letters of Credit and Swingline Loans) hereunder as set forth on the Commitment Schedule, or in the Assignment Agreement pursuant to which such Lender assumed its Initial Revolving Credit Commitment, as applicable, as the same may be (a) reduced from time to time pursuant to Section 2.09 or 2.19, (b) reduced or increased from time to time pursuant to assignments by or to such Revolving Lender pursuant to Section 9.05 or (c) increased pursuant to Section 2.22. The aggregate amount of the Initial Revolving Credit Commitments as of the Closing Date is $50,000,000.
+
+[Definition of “Revolving Credit Commitment” (Section 1.1)]
+“Revolving Credit Commitment” means any Initial Revolving Credit Commitment and any Additional Revolving Credit Commitment.
+
+[Definition of “Total Revolving Credit Commitment” (Section 1.1)]
+“Total Revolving Credit Commitment” means, at any time, the aggregate amount of the Revolving Credit Commitments as in effect at such time. The Total Revolving Credit Commitment as of the Closing Date is $50,000,000.
 
 [Definition of “Additional Term Loan Commitment” (Section 1.1)]
 “Additional Term Loan Commitment” means any term loan commitment added pursuant to Sections 2.22, 2.23 or 9.02(c)(i).
 
+[Definition of “Initial Dutch Borrower Term Loan Commitment” (Section 1.1)]
+“Initial Dutch Borrower Term Loan Commitment” means, with respect to each Term Lender, the commitment of such Term Lender to make Initial Dutch Borrower Term Loans hereunder in an aggregate amount not to exceed the amount set forth opposite such Term Lender’s name on the Commitment Schedule, as the same may be (a) reduced from time to time pursuant to Section 2.09 or Section 2.19 and (b) reduced or increased from time to time pursuant to (x) assignments by or to such Term Lender pursuant to Section 9.05 or (y) an Additional Term Loan Commitment. The aggregate amount of the Term Lenders’ Initial Dutch Borrower Term Loan Commitments on the Closing Date is $160,000,000.
+
+[Definition of “Initial Term Loan Commitment” (Section 1.1)]
+“Initial Term Loan Commitment” means any Initial U.S. Borrower Term Loan Commitment or Initial Dutch Borrower Term Loan Commitment. The aggregate amount of the Term Lenders’ Initial Term Loan Commitments on the Closing Date is $410,000,000.
+
+[Definition of “Initial U.S. Borrower Term Loan Commitment” (Section 1.1)]
+“Initial U.S. Borrower Term Loan Commitment” means, with respect to each Term Lender, the commitment of such Term Lender to make Initial U.S. Borrower Term Loans hereunder in an aggregate amount not to exceed the amount set forth opposite such Term Lender’s name on the Commitment Schedule, as the same may be (a) reduced from time to time pursuant to Section 2.09 or Section 2.19 and (b) reduced or increased from time to time pursuant to (x) assignments by or to such Term Lender pursuant to Section 9.05 or (y) an Additional Term Loan Commitment. The aggregate amount of the Term Lenders’ Initial U.S. Borrower Term Loan Commitments on the Closing Date is $250,000,000.
+
+[Definition of “Term Commitment” (Section 1.1)]
+“Term Commitment” means any Initial Term Loan Commitment and, if applicable, any Additional Term Loan Commitment.
+
 [Definition of “Additional Term Loans” (Section 1.1)]
 “Additional Term Loans” means any term loan added pursuant to Sections 2.22, 2.23 or 9.02(c)(i).
+
+[Definition of “Customary Term A Loans” (Section 1.1)]
+“Customary Term A Loans” means any term loans that are syndicated primarily to Persons regulated as banks in the primary syndication thereof, that, when made, have scheduled amortization of at least 2.5% per year prior to maturity, and that contain other provisions customary for “term A loans,” as reasonably determined by the Borrower in consultation with the Administrative Agent.
 
 [Definition of “Extended Term Loans” (Section 1.1)]
 “Extended Term Loans” has the meaning assigned to such term in Section 2.23(a)(ii).
@@ -114,14 +84,17 @@ EX-10.1 dp222355_ex1001.htm EXHIBIT 10.1 Exhibit 10.1 FIRST LIEN CREDIT AGREEMEN
 [Definition of “Incremental Term Loans” (Section 1.1)]
 “Incremental Term Loans” has the meaning assigned to such term in Section 2.22(a).
 
-[Definition of “Initial Term Loan Commitment” (Section 1.1)]
-“Initial Term Loan Commitment” means any Initial U.S. Borrower Term Loan Commitment or Initial Dutch Borrower Term Loan Commitment. The aggregate amount of the Term Lenders’ Initial Term Loan Commitments on the Closing Date is $410,000,000.
+[Definition of “Initial Dutch Borrower Term Loans” (Section 1.1)]
+“Initial Dutch Borrower Term Loans” means the term loans made by the Initial Dutch Borrower Term Lenders to the Dutch Borrower pursuant to Section 2.01(a)(i).
 
 [Definition of “Initial Term Loan Maturity Date” (Section 1.1)]
 “Initial Term Loan Maturity Date” means the date that is seven years after the Closing Date.
 
 [Definition of “Initial Term Loans” (Section 1.1)]
 “Initial Term Loans” means the Initial U.S. Borrower Term Loans and Initial Dutch Borrower Term Loans, as applicable .
+
+[Definition of “Initial U.S. Borrower Term Loans” (Section 1.1)]
+“Initial U.S. Borrower Term Loans” means the term loans made by the Initial U.S. Borrower Term Lenders to the U.S. Borrower pursuant to Section 2.01(a)(i).
 
 [Definition of “Latest Term Loan Maturity Date” (Section 1.1)]
 “Latest Term Loan Maturity Date” means, as of any date of determination, the latest maturity or expiration date applicable to any Term Loan hereunder at such time.

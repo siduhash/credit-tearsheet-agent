@@ -23,13 +23,25 @@ export function citedSectionLabel(cited) {
 /**
  * @returns { status: 'verified' | 'verified_other_section' | 'not_found' | 'too_short' | 'no_answer', where? }
  */
+/** Every section label in a citation such as "6.10; 7.01(d)" -> ["6.10", "7.1"]. */
+export function citedSectionLabels(cited) {
+  return [...(cited || '').matchAll(/(\d{1,2})\.(\d{1,3})/g)].map((m) => `${Number(m[1])}.${Number(m[2])}`);
+}
+
 export function verifyQuote(doc, answer) {
   if (!answer.found) return { status: 'no_answer' };
   const q = normalizeForMatch(answer.quote);
   if (q.length < 15) return { status: 'too_short' };
-  const label = citedSectionLabel(answer.section);
-  const sec = label ? doc.sections.find((s) => s.label === label) : null;
-  if (sec && normalizeForMatch(sec.text).includes(q)) return { status: 'verified', where: sec.label };
+  // Verified if the quote is in any section the answer cites...
+  for (const label of citedSectionLabels(answer.section)) {
+    const sec = doc.sections.find((s) => s.label === label);
+    if (sec && normalizeForMatch(sec.text).includes(q)) return { status: 'verified', where: sec.label };
+  }
+  // ...or, for a citation to the preamble or recitals, in the text before Section 1.
+  const preBody = doc.sections.length ? doc.text.slice(0, doc.sections[0].start) : '';
+  if (/preamble|recital|title page|cover/i.test(answer.section || '') && normalizeForMatch(preBody).includes(q)) {
+    return { status: 'verified', where: 'preamble' };
+  }
   const full = normalizeForMatch(doc.text);
   const at = full.indexOf(q);
   if (at >= 0) {
