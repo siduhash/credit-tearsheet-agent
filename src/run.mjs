@@ -8,6 +8,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadAgreements, loadParsed } from './cli.mjs';
 import { buildPacks, renderPack } from './packs.mjs';
+import { callModel, parseJson } from './llm.mjs';
 import { route, verifyQuote } from './verify.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -27,61 +28,10 @@ const wanted = args.agreements ? String(args.agreements).split(',') : null;
 const agreements = loadAgreements().filter((a) => !wanted || wanted.includes(a.slug));
 const OUTPUT_TOKENS_PER_FIELD = 160; // estimate used only for dry-run costs
 const MAX_ATTEMPTS = 3;
-const ANSWER_SCHEMA = {
-  type: 'object',
-  properties: {
-    fields: {
-      type: 'array',
-      items: {
-        type: 'object',
-        properties: {
-          field_id: { type: 'string' },
-          found: { type: 'boolean' },
-          value: { type: 'string' },
-          section: { type: 'string' },
-          quote: { type: 'string' },
-          confidence: { type: 'string', enum: ['high', 'medium', 'low'] },
-          note: { type: 'string' },
-        },
-        required: ['field_id', 'found', 'value', 'section', 'quote', 'confidence', 'note'],
-        additionalProperties: false,
-      },
-    },
-  },
-  required: ['fields'],
-  additionalProperties: false,
-};
-
-function parseJson(text) {
-  const t = text.trim().replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '');
-  const start = t.indexOf('{');
-  const end = t.lastIndexOf('}');
-  return JSON.parse(t.slice(start, end + 1));
-}
-
-async function callModel(user) {
+async function callOnce(user) {
   const key = process.env.LLM_API_KEY;
   if (!key) throw new Error('Set LLM_API_KEY (or use --dry-run).');
-  const body = {
-    model: model.model_id,
-    messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
-    response_format: { type: 'json_schema', json_schema: { name: 'tearsheet_fields', strict: true, schema: ANSWER_SCHEMA } },
-    max_tokens: model.max_tokens ?? cfg.defaults?.max_tokens ?? 20000,
-  };
-  if (model.temperature != null) body.temperature = model.temperature;
-  const effort = model.reasoning_effort ?? cfg.defaults?.reasoning_effort;
-  if (effort) body.reasoning = { effort, exclude: true };
-  if (cfg.endpoint.includes('openrouter')) body.usage = { include: true };
-  const t0 = Date.now();
-  const res = await fetch(`${cfg.endpoint}/chat/completions`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify(body),
-    signal: AbortSignal.timeout(600000),
-  });
-  const data = await res.json();
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${JSON.stringify(data).slice(0, 300)}`);
-  return { text: data.choices?.[0]?.message?.content ?? '', usage: data.usage ?? {}, ms: Date.now() - t0 };
+  return callModel({ model, cfg, system, user, key });
 }
 
 const totals = { inTok: 0, outTok: 0, cost: 0, calls: 0, retries: 0 };
@@ -107,7 +57,7 @@ for (const a of agreements) {
     let parsed = null;
     for (let i = 0; i < MAX_ATTEMPTS && !parsed; i++) {
       let r;
-      try { r = await callModel(user); } catch (e) {
+      try { r = await callOnce(user); } catch (e) {
         attempts.push({ ms: 0, usage: {}, error: e.message });
         totals.retries += 1;
         if (/HTTP (429|402)/.test(e.message)) await new Promise((res) => setTimeout(res, 30000 * (i + 1))); // rate limit or credit reservation: back off
