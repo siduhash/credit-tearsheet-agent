@@ -1,10 +1,37 @@
 {
-  "notes": "One model per provider at the same tier: each provider's mid-tier 'everyday work' model, not its flagship. All three run through OpenRouter (one key covers every provider) with the same prompt, the same context packs, a strict JSON schema and medium reasoning effort. Prices are OpenRouter list prices in USD per million tokens, checked on 2026-12-01.",
+  "notes": "One model per provider at the same tier: each provider's mid-tier 'everyday work' model, not its flagship. All three run through OpenRouter (one key covers every provider) with the same prompt, the same context packs, a strict JSON schema and medium reasoning effort. Prices are OpenRouter list prices in USD per million tokens, checked on 2026-12-01. max_tokens is set per model from the largest output in the first run (Gemini's reasoning output is several times longer), so OpenRouter reserves less credit per in-flight request.",
   "endpoint": "https://openrouter.ai/api/v1",
-  "defaults": {"reasoning_effort": "medium", "max_tokens": 20000},
+  "defaults": {
+    "reasoning_effort": "medium",
+    "max_tokens": 20000
+  },
   "models": [
-    {"label": "openai", "provider": "OpenAI", "model_id": "openai/gpt-6.2-sol", "price_in_per_m": 2.0, "price_out_per_m": 10.0, "temperature": null},
-    {"label": "anthropic", "provider": "Anthropic", "model_id": "anthropic/claude-sonnet-5.5", "price_in_per_m": 2.0, "price_out_per_m": 10.0, "temperature": null},
-    {"label": "google", "provider": "Google", "model_id": "google/gemini-4-neon", "price_in_per_m": 3.0, "price_out_per_m": 15.0, "temperature": 0}
+    {
+      "label": "openai",
+      "provider": "OpenAI",
+      "model_id": "openai/gpt-6.2-sol",
+      "price_in_per_m": 2.0,
+      "price_out_per_m": 10.0,
+      "temperature": null,
+      "max_tokens": 6000
+    },
+    {
+      "label": "anthropic",
+      "provider": "Anthropic",
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "price_in_per_m": 2.0,
+      "price_out_per_m": 10.0,
+      "temperature": null,
+      "max_tokens": 6000
+    },
+    {
+      "label": "google",
+      "provider": "Google",
+      "model_id": "google/gemini-4-neon",
+      "price_in_per_m": 3.0,
+      "price_out_per_m": 15.0,
+      "temperature": 0,
+      "max_tokens": 14000
+    }
   ]
 }

@@ -140,9 +140,13 @@ def auto_verdict(field, key, ans):
         return None, "adjudicate against the agreement"
     found = bool(ans.get("found"))
     if key["present"] == "N":
-        return ("Correct", "both say not in agreement") if not found else ("Wrong", "value given, key says not in agreement")
+        if not found:
+            return "Correct", "both say not in agreement"
+        # Models sometimes mark found=true but answer "N/A" or "no call protection": a person decides.
+        return None, "key says not in agreement; does the answer also say none?"
     if not found:
-        return "Wrong", "missed: key has a value"
+        # The key's value can itself be a qualified "no" (e.g. no general free-and-clear basket): a person decides.
+        return None, "answer says not found; key has a value: check"
     if field["grading"] == "auto_number":
         # The key's first number is the headline (e.g. "1.00% p.a., quarterly (...)" -> 1.00).
         m = re.search(r"\d[\d,]*\.?\d*", key["value"] or "")

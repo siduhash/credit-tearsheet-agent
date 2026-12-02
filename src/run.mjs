@@ -66,7 +66,7 @@ async function callModel(user) {
     model: model.model_id,
     messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
     response_format: { type: 'json_schema', json_schema: { name: 'tearsheet_fields', strict: true, schema: ANSWER_SCHEMA } },
-    max_tokens: cfg.defaults?.max_tokens ?? 20000,
+    max_tokens: model.max_tokens ?? cfg.defaults?.max_tokens ?? 20000,
   };
   if (model.temperature != null) body.temperature = model.temperature;
   const effort = model.reasoning_effort ?? cfg.defaults?.reasoning_effort;
@@ -110,7 +110,7 @@ for (const a of agreements) {
       try { r = await callModel(user); } catch (e) {
         attempts.push({ ms: 0, usage: {}, error: e.message });
         totals.retries += 1;
-        if (/HTTP 429/.test(e.message)) await new Promise((res) => setTimeout(res, 30000 * (i + 1))); // rate limit: back off
+        if (/HTTP (429|402)/.test(e.message)) await new Promise((res) => setTimeout(res, 30000 * (i + 1))); // rate limit or credit reservation: back off
         continue;
       }
       attempts.push({ ms: r.ms, usage: r.usage });
