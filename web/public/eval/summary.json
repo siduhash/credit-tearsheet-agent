@@ -1,0 +1,2491 @@
+{
+ "agreements": [
+  {
+   "slug": "sinclair_2025",
+   "company": "Sinclair Television Group, Inc.",
+   "document": "Credit Agreement",
+   "dated": "2025-02-12",
+   "agent": "JPMorgan Chase Bank, N.A.",
+   "structure": "Broadly syndicated; multi-lien structure after the 2025 liability-management transaction",
+   "url": "https://www.sec.gov/Archives/edgar/data/912752/000119312525025610/d933368dex101.htm"
+  },
+  {
+   "slug": "ranpak_2024",
+   "company": "Ranpak Corp.",
+   "document": "First Lien Credit Agreement",
+   "dated": "2024-12-19",
+   "agent": "",
+   "structure": "Sponsor-style syndicated term loan and revolver; U.S. and Dutch borrowers",
+   "url": "https://www.sec.gov/Archives/edgar/data/1712463/000095010324018007/dp222355_ex1001.htm"
+  },
+  {
+   "slug": "artivion_2024",
+   "company": "Artivion, Inc.",
+   "document": "Credit and Guaranty Agreement",
+   "dated": "2024-01-18",
+   "agent": "Ares Capital Corporation",
+   "structure": "Private credit (direct lending); term loan with delayed draw and revolver",
+   "url": "https://www.sec.gov/Archives/edgar/data/784199/000095015724000061/ex10-1.htm"
+  }
+ ],
+ "fields": [
+  {
+   "id": "A1",
+   "group": "A",
+   "label": "Borrower",
+   "stretch": false
+  },
+  {
+   "id": "A2",
+   "group": "A",
+   "label": "Holdings / parent guarantor",
+   "stretch": false
+  },
+  {
+   "id": "A3",
+   "group": "A",
+   "label": "Administrative agent",
+   "stretch": false
+  },
+  {
+   "id": "A4",
+   "group": "A",
+   "label": "Agreement date",
+   "stretch": false
+  },
+  {
+   "id": "A5",
+   "group": "A",
+   "label": "Facilities at closing",
+   "stretch": false
+  },
+  {
+   "id": "B1",
+   "group": "B",
+   "label": "Term loan margin",
+   "stretch": false
+  },
+  {
+   "id": "B2",
+   "group": "B",
+   "label": "Revolver margin",
+   "stretch": false
+  },
+  {
+   "id": "B3",
+   "group": "B",
+   "label": "SOFR floor",
+   "stretch": false
+  },
+  {
+   "id": "B4",
+   "group": "B",
+   "label": "Revolver commitment fee",
+   "stretch": false
+  },
+  {
+   "id": "B5",
+   "group": "B",
+   "label": "Term loan amortization",
+   "stretch": false
+  },
+  {
+   "id": "B6",
+   "group": "B",
+   "label": "Call protection",
+   "stretch": false
+  },
+  {
+   "id": "C1",
+   "group": "C",
+   "label": "Financial covenant metric",
+   "stretch": false
+  },
+  {
+   "id": "C2",
+   "group": "C",
+   "label": "Financial covenant level",
+   "stretch": false
+  },
+  {
+   "id": "C3",
+   "group": "C",
+   "label": "Covenant scope and test condition",
+   "stretch": false
+  },
+  {
+   "id": "C4",
+   "group": "C",
+   "label": "Equity cure",
+   "stretch": false
+  },
+  {
+   "id": "D1",
+   "group": "D",
+   "label": "Cost-savings add-back cap",
+   "stretch": false
+  },
+  {
+   "id": "D2",
+   "group": "D",
+   "label": "Cost-savings realization window",
+   "stretch": false
+  },
+  {
+   "id": "E1",
+   "group": "E",
+   "label": "Incremental free-and-clear",
+   "stretch": false
+  },
+  {
+   "id": "E2",
+   "group": "E",
+   "label": "Incremental ratio test",
+   "stretch": false
+  },
+  {
+   "id": "E3",
+   "group": "E",
+   "label": "MFN protection",
+   "stretch": false
+  },
+  {
+   "id": "E4",
+   "group": "E",
+   "label": "General debt basket",
+   "stretch": false
+  },
+  {
+   "id": "F1",
+   "group": "F",
+   "label": "General RP basket",
+   "stretch": false
+  },
+  {
+   "id": "F2",
+   "group": "F",
+   "label": "Available Amount (builder)",
+   "stretch": false
+  },
+  {
+   "id": "F3",
+   "group": "F",
+   "label": "ECF sweep",
+   "stretch": false
+  },
+  {
+   "id": "F4",
+   "group": "F",
+   "label": "Asset sale sweep",
+   "stretch": false
+  },
+  {
+   "id": "G1",
+   "group": "G",
+   "label": "J.Crew-style blocker",
+   "stretch": true
+  },
+  {
+   "id": "G2",
+   "group": "G",
+   "label": "Serta-style protection",
+   "stretch": true
+  },
+  {
+   "id": "G3",
+   "group": "G",
+   "label": "Chewy-style blocker",
+   "stretch": true
+  }
+ ],
+ "groups": {
+  "A": "Parties & facilities",
+  "B": "Pricing & repayment",
+  "C": "Financial covenant",
+  "D": "EBITDA definition",
+  "E": "Debt capacity",
+  "F": "Restricted payments & sweeps",
+  "G": "Liability-management protections (stretch)"
+ },
+ "models": [
+  {
+   "id": "anthropic",
+   "name": "Claude Sonnet 5.5",
+   "provider": "Anthropic",
+   "modelId": "anthropic/claude-sonnet-5.5",
+   "answers": 84,
+   "accuracyCore": 0.993,
+   "accuracyStrict": 0.987,
+   "accuracyAll": 0.988,
+   "partials": 2,
+   "wrong": 0,
+   "invented": 0,
+   "missed": 0,
+   "quotesVerified": 1.0,
+   "sectionMatch": 0.944,
+   "autoAccepted": 61,
+   "autoShare": 0.726,
+   "autoErrors": 0,
+   "costTotal": 0.9343,
+   "costPerAgreement": 0.3114,
+   "secondsTotal": 142.2,
+   "secondsPerAgreement": 47.4,
+   "calls": 24,
+   "retries": 3,
+   "inputTokens": 362714,
+   "outputTokens": 20881,
+   "accuracyByGroup": {
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0,
+    "D": 1.0,
+    "E": 1.0,
+    "F": 0.958,
+    "G": 0.944
+   }
+  },
+  {
+   "id": "openai",
+   "name": "GPT-6.2 Sol",
+   "provider": "OpenAI",
+   "modelId": "openai/gpt-6.2-sol",
+   "answers": 84,
+   "accuracyCore": 0.98,
+   "accuracyStrict": 0.96,
+   "accuracyAll": 0.982,
+   "partials": 3,
+   "wrong": 0,
+   "invented": 0,
+   "missed": 0,
+   "quotesVerified": 1.0,
+   "sectionMatch": 0.943,
+   "autoAccepted": 38,
+   "autoShare": 0.452,
+   "autoErrors": 0,
+   "costTotal": 0.6068,
+   "costPerAgreement": 0.2023,
+   "secondsTotal": 243.1,
+   "secondsPerAgreement": 81.0,
+   "calls": 25,
+   "retries": 4,
+   "inputTokens": 219343,
+   "outputTokens": 18091,
+   "accuracyByGroup": {
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0,
+    "D": 0.833,
+    "E": 1.0,
+    "F": 0.958,
+    "G": 1.0
+   }
+  },
+  {
+   "id": "google",
+   "name": "Gemini 4 Neon",
+   "provider": "Google",
+   "modelId": "google/gemini-4-neon",
+   "answers": 84,
+   "accuracyCore": 0.993,
+   "accuracyStrict": 0.987,
+   "accuracyAll": 0.988,
+   "partials": 2,
+   "wrong": 0,
+   "invented": 0,
+   "missed": 0,
+   "quotesVerified": 1.0,
+   "sectionMatch": 0.971,
+   "autoAccepted": 72,
+   "autoShare": 0.857,
+   "autoErrors": 0,
+   "costTotal": 2.1825,
+   "costPerAgreement": 0.7275,
+   "secondsTotal": 1339.0,
+   "secondsPerAgreement": 446.3,
+   "calls": 21,
+   "retries": 0,
+   "inputTokens": 216687,
+   "outputTokens": 102161,
+   "accuracyByGroup": {
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0,
+    "D": 1.0,
+    "E": 1.0,
+    "F": 0.958,
+    "G": 0.944
+   }
+  }
+ ],
+ "grid": [
+  {
+   "slug": "sinclair_2025",
+   "fid": "A1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A5",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A5",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "A5",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B5",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B5",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B5",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B6",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B6",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "B6",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "C4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "D1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "D1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "D1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "D2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "D2",
+   "model": "openai",
+   "verdict": "Partial",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "D2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "E4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "F4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "sinclair_2025",
+   "fid": "G3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A5",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A5",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "A5",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B5",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B5",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B5",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B6",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B6",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "B6",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "C4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "D1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "D1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "D1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "D2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "D2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "D2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "E4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F2",
+   "model": "anthropic",
+   "verdict": "Partial",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F2",
+   "model": "openai",
+   "verdict": "Partial",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F2",
+   "model": "google",
+   "verdict": "Partial",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "F4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "ranpak_2024",
+   "fid": "G3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A5",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A5",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "A5",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B5",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B5",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B5",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B6",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B6",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "B6",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "C4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "D1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "D1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "D1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "D2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "D2",
+   "model": "openai",
+   "verdict": "Partial",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "D2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "E4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F3",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F3",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F4",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F4",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "F4",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G1",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G1",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G1",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G2",
+   "model": "anthropic",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G2",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G2",
+   "model": "google",
+   "verdict": "Correct",
+   "route": "auto",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G3",
+   "model": "anthropic",
+   "verdict": "Partial",
+   "route": "review",
+   "found": false
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G3",
+   "model": "openai",
+   "verdict": "Correct",
+   "route": "review",
+   "found": true
+  },
+  {
+   "slug": "artivion_2024",
+   "fid": "G3",
+   "model": "google",
+   "verdict": "Partial",
+   "route": "review",
+   "found": false
+  }
+ ],
+ "partials": [
+  {
+   "slug": "sinclair_2025",
+   "company": "Sinclair Television Group, Inc.",
+   "fid": "D2",
+   "field": "Cost-savings realization window",
+   "model": "openai",
+   "keyValue": "12 months",
+   "keySection": "1.01 \"Consolidated EBITDA\" (clause (b))",
+   "keyNotes": "Drafted as an action window, not a realization window: actions must be taken/initiated, or expected to be taken/initiated, within 12 full months after final consummation of the Specified Event. Savings can then be added \"until fully realized\".",
+   "found": false,
+   "value": "",
+   "section": "",
+   "quote": "",
+   "confidence": "medium",
+   "route": "review",
+   "note": "Partial: key = 12 months. Agreement (Consolidated EBITDA cl. (b)) gives a 12-full-month window for actions after final consummation of the Specified Event, with savings added 'until fully realized'. The answer's note describes exactly this but the structured answer is Found=N / no value, so the 12-month figure is not given as the answer. Judgment call (arguably more precise than key).",
+   "modelNote": "Clause (b)\u2019s 12-full-month window after final consummation governs which actions qualify, not when the projected savings must be realized. Qualifying savings may be added back until fully realized, net of actual benefits."
+  },
+  {
+   "slug": "ranpak_2024",
+   "company": "Ranpak Corp.",
+   "fid": "F2",
+   "field": "Available Amount (builder)",
+   "model": "anthropic",
+   "keyValue": "starter: greater of $42.5mm and 50% EBITDA; + 50% CNI (cumulative from start of FQ of Closing Date, floored at zero) + equity proceeds + debt converted to equity + Disposition net proceeds + returns on Investments/Unrestricted Sub distributions and redesignations + Declined Proceeds + Retained Asset Sale Proceeds",
+   "keySection": "1.01 \"Available Amount\"; 1.01 \"CNI Growth Amount\"; 6.04(a)(iii)",
+   "keyNotes": "The CNI piece is unavailable for RPs while a Specified Event of Default (payment/bankruptcy) exists. RP usage has no leverage test. Builder clause (a)(v), \"net proceeds ... in connection with the Disposition to any Person\", is unusually broad as drafted; it is not limited to Dispositions of Investments. Flagged. Excluded Contributions are tracked separately (Available Excluded Contribution Amount).",
+   "found": true,
+   "value": "Starter: greater of $42.5mm and 50% of Consolidated Adjusted EBITDA; + CNI Growth Amount (floored at zero per fiscal quarter); + equity contributions/issuance proceeds; + converted debt/Disqualified Stock; + disposition proceeds; + investment returns; + Unrestricted Sub redesignations; + Declined Proceeds; + Retained Asset Sale Proceeds; minus RPs, RDPs and Investments made using the Available Amount.",
+   "section": "1.01 \"Available Amount\"",
+   "quote": "(i) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period; plus (ii) the CNI Growth Amount",
+   "confidence": "medium",
+   "route": "review",
+   "note": "Partial: same gap - lists 'CNI Growth Amount' without the 50% of CNI rate (definition says 50% of Consolidated Net Income, cumulative from first day of the FQ of the Closing Date, floored at zero). Starter and other components are right.",
+   "modelNote": "The CNI Growth Amount definition is not in the excerpts, so the percentage of CNI is not shown. The definition's section is cited as 1.1 in the excerpts. Retained ECF Amount is defined but is not listed as a component in the excerpted Available Amount text."
+  },
+  {
+   "slug": "ranpak_2024",
+   "company": "Ranpak Corp.",
+   "fid": "F2",
+   "field": "Available Amount (builder)",
+   "model": "openai",
+   "keyValue": "starter: greater of $42.5mm and 50% EBITDA; + 50% CNI (cumulative from start of FQ of Closing Date, floored at zero) + equity proceeds + debt converted to equity + Disposition net proceeds + returns on Investments/Unrestricted Sub distributions and redesignations + Declined Proceeds + Retained Asset Sale Proceeds",
+   "keySection": "1.01 \"Available Amount\"; 1.01 \"CNI Growth Amount\"; 6.04(a)(iii)",
+   "keyNotes": "The CNI piece is unavailable for RPs while a Specified Event of Default (payment/bankruptcy) exists. RP usage has no leverage test. Builder clause (a)(v), \"net proceeds ... in connection with the Disposition to any Person\", is unusually broad as drafted; it is not limited to Dispositions of Investments. Flagged. Excluded Contributions are tracked separately (Available Excluded Contribution Amount).",
+   "found": true,
+   "value": "Starter: greater of $42.5mm and 50% of Consolidated Adjusted EBITDA; + CNI Growth Amount (quarterly zero floor), eligible equity contributions/issuances, qualifying debt and Disqualified Capital Stock conversions, eligible disposition proceeds and investment returns, qualifying Unrestricted Subsidiary/JV redesignations, mergers and asset transfers, Declined Proceeds and Retained Asset Sale Proceeds; less prior or concurrent basket usage.",
+   "section": "1.01 \"Available Amount\"",
+   "quote": "(i) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period; plus (ii) the CNI Growth Amount (provided that, notwithstanding the foregoing, the amount in respect of this clause (ii) shall at no time be less than zero in any given Fiscal Quarter);",
+   "confidence": "low",
+   "route": "review",
+   "note": "Partial: same gap - 'CNI Growth Amount (quarterly zero floor)' with no 50% rate; the 1.01 definition is 50% of CNI. Everything else matches the key.",
+   "modelNote": "The CNI Growth Amount definition is omitted, so the CNI build formula cannot be verified. The quoted definition\u2019s disposition-proceeds clause does not identify the property disposed of. Retained Excess Cash Flow Amount is defined separately but is not listed as a standalone builder component."
+  },
+  {
+   "slug": "ranpak_2024",
+   "company": "Ranpak Corp.",
+   "fid": "F2",
+   "field": "Available Amount (builder)",
+   "model": "google",
+   "keyValue": "starter: greater of $42.5mm and 50% EBITDA; + 50% CNI (cumulative from start of FQ of Closing Date, floored at zero) + equity proceeds + debt converted to equity + Disposition net proceeds + returns on Investments/Unrestricted Sub distributions and redesignations + Declined Proceeds + Retained Asset Sale Proceeds",
+   "keySection": "1.01 \"Available Amount\"; 1.01 \"CNI Growth Amount\"; 6.04(a)(iii)",
+   "keyNotes": "The CNI piece is unavailable for RPs while a Specified Event of Default (payment/bankruptcy) exists. RP usage has no leverage test. Builder clause (a)(v), \"net proceeds ... in connection with the Disposition to any Person\", is unusually broad as drafted; it is not limited to Dispositions of Investments. Flagged. Excluded Contributions are tracked separately (Available Excluded Contribution Amount).",
+   "found": true,
+   "value": "starter: greater of $42.5mm and 50% Consolidated Adjusted EBITDA; + CNI Growth Amount (min 0 per quarter); + equity proceeds, debt-to-equity conversions, Disposition proceeds, Investment/Unrestricted Sub returns & redesignations, Declined Proceeds, Retained Asset Sale Proceeds",
+   "section": "1.01 \"Available Amount\"",
+   "quote": "(i) the greater of $42,500,000 and 50% of Consolidated Adjusted EBITDA as of the last day of the most recently ended Test Period; plus (ii) the CNI Growth Amount (provided that, notwithstanding the foregoing, the amount in respect of this clause (ii) shall at no time be less than zero in any given Fiscal Quarter);",
+   "confidence": "low",
+   "route": "review",
+   "note": "Partial: key = starter greater of $42.5mm / 50% EBITDA + 50% of CNI (CNI Growth Amount, floored at 0) + equity, converted debt, disposition proceeds, investment returns, Declined Proceeds, Retained Asset Sale Proceeds. Answer has the starter and all components but gives 'CNI Growth Amount' with no percentage and says the definition was not provided. The 1.01 definition of 'CNI Growth Amount' is 50% of Consolidated Net Income from the start of the FQ of the Closing Date. Missing the 50% CNI builder rate.",
+   "modelNote": "The definition of \"CNI Growth Amount\" was omitted from the provided excerpts, so its exact percentage or formula cannot be verified."
+  },
+  {
+   "slug": "artivion_2024",
+   "company": "Artivion, Inc.",
+   "fid": "D2",
+   "field": "Cost-savings realization window",
+   "model": "openai",
+   "keyValue": "18 months",
+   "keySection": "1.1 \"Consolidated Adjusted EBITDA\" (clause (b)(xxi)); 1.1 \"Pro Forma Basis\" (clause (b))",
+   "keyNotes": "Action window: actions committed or expected to be taken within 18 months after the acquisition, disposition or operational change (or after the Closing Date for the Transactions and pre-closing acquisitions). Actions already taken have no time limit.",
+   "found": false,
+   "value": "",
+   "section": "",
+   "quote": "",
+   "confidence": "medium",
+   "route": "review",
+   "note": "Partial: key = 18 months. Agreement (Consolidated Adjusted EBITDA cl. (b)(xxi); Pro Forma Basis cl. (b)) uses 18 months after the acquisition/disposition/operational change (or after Closing Date) for actions committed or expected to be taken. The answer's note says this but its structured answer is Found=N / no value, so the 18-month figure isn't given as the answer. Judgment call.",
+   "modelNote": "The 18-month window applies to when the underlying actions are expected to be taken, not when projected savings must be realized. The definition treats the savings as realized on the first day of the Test Period for calculation purposes but sets no separate realization deadline."
+  },
+  {
+   "slug": "artivion_2024",
+   "company": "Artivion, Inc.",
+   "fid": "G3",
+   "field": "Chewy-style blocker",
+   "model": "anthropic",
+   "keyValue": "Yes, structurally. Guarantors are released only on ceasing to be a Subsidiary (incl. Unrestricted designation) or a sale of all equity / substantially all assets to a non-Credit Party, so becoming non-wholly owned does not release.",
+   "keySection": "9.10(a)(i); 7.11; 1.1 \"Excluded Subsidiary\"",
+   "keyNotes": "Lower confidence than the other Group G answers: there is no express Chewy blocker. The protection comes from the narrow release triggers, and \"Excluded Subsidiary\" does not include non-wholly-owned subs. Also no release while the guarantor still guarantees IED, Permitted Ratio Debt, refinancing debt or junior Material Indebtedness (9.10(a)(i) proviso).",
+   "found": false,
+   "value": "",
+   "section": "",
+   "quote": "",
+   "confidence": "medium",
+   "route": "review",
+   "note": "Partial (uncertain): key = Yes, structurally, with low confidence. No express Chewy-style blocker exists, but 9.10(a)(i) releases a Guarantor only if it ceases to be a 'Subsidiary' (>50% owned/controlled) or via 7.11 (sale of all equity / substantially all assets), and 'Excluded Subsidiary' does not turn on non-wholly-owned status, so becoming merely non-wholly-owned does not release. Answer's N / 'no language protects' is defensible on express wording but misses the structural point its own note identifies. A sale taking the Guarantor to 50% or below would still release it.",
+   "modelNote": "Guarantor release in 9.10(a)(i) occurs if the Guarantor ceases to be a Subsidiary or per Section 7.11 (not provided). No language protects a guarantor from release solely because it becomes non-wholly owned. The only protection is for guarantors of other specified debt, which is a different test. Section 7.11 is not in the excerpts."
+  },
+  {
+   "slug": "artivion_2024",
+   "company": "Artivion, Inc.",
+   "fid": "G3",
+   "field": "Chewy-style blocker",
+   "model": "google",
+   "keyValue": "Yes, structurally. Guarantors are released only on ceasing to be a Subsidiary (incl. Unrestricted designation) or a sale of all equity / substantially all assets to a non-Credit Party, so becoming non-wholly owned does not release.",
+   "keySection": "9.10(a)(i); 7.11; 1.1 \"Excluded Subsidiary\"",
+   "keyNotes": "Lower confidence than the other Group G answers: there is no express Chewy blocker. The protection comes from the narrow release triggers, and \"Excluded Subsidiary\" does not include non-wholly-owned subs. Also no release while the guarantor still guarantees IED, Permitted Ratio Debt, refinancing debt or junior Material Indebtedness (9.10(a)(i) proviso).",
+   "found": false,
+   "value": "",
+   "section": "",
+   "quote": "",
+   "confidence": "low",
+   "route": "review",
+   "note": "Partial (uncertain): key = Yes, structurally, with low confidence. No express Chewy-style blocker exists, but 9.10(a)(i) releases a Guarantor only if it ceases to be a 'Subsidiary' (>50% owned/controlled) or via 7.11 (sale of all equity / substantially all assets), and 'Excluded Subsidiary' does not turn on non-wholly-owned status, so becoming merely non-wholly-owned does not release. Answer's N / 'no language protects' is defensible on express wording but misses the structural point its own note identifies. A sale taking the Guarantor to 50% or below would still release it.",
+   "modelNote": "No explicit Chewy-style blocker appears in the provided excerpts. Section 9.10(a)(i) provides for automatic release of a Guarantor pursuant to Section 7.11 or if it ceases to be a Subsidiary (and non-wholly-owned subsidiaries are not generally Excluded Subsidiaries under Section 1.1), but Section 7.11 is omitted from the excerpts and may contain guarantor release terms or a Chewy-style blocker."
+  }
+ ],
+ "run1": {
+  "anthropic": {
+   "answers": 84,
+   "notFound": 9,
+   "notFoundButInKey": 5
+  },
+  "google": {
+   "answers": 84,
+   "notFound": 12,
+   "notFoundButInKey": 8
+  },
+  "openai": {
+   "answers": 84,
+   "notFound": 14,
+   "notFoundButInKey": 10
+  }
+ },
+ "verdictCounts": {
+  "Correct": 212,
+  "Partial": 6,
+  "Wrong": 0
+ },
+ "rows": 218,
+ "answers": 252,
+ "byRule": 34
+}

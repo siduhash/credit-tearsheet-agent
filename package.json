@@ -7,9 +7,23 @@
   "scripts": {
     "fetch": "node scripts/fetch_agreements.mjs",
     "parse": "node src/cli.mjs parse",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "build": "vite build web",
+    "start": "node scripts/dev-server.mjs",
+    "dev:web": "vite web",
+    "eval:web": "python3 eval/export_web.py --key answer_keys/answer_key.xlsx --sheet eval/grading_sheet_graded.xlsx"
   },
   "dependencies": {
-    "cheerio": "^1.0.0"
+    "cheerio": "^1.0.0",
+    "idb-keyval": "^6.3.0",
+    "pdfjs-dist": "^6.4.299",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "linkedom": "^0.18.15",
+    "vite": "^8.4.1"
   }
 }
