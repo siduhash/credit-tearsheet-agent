@@ -52,3 +52,36 @@ test('parses all three agreements into numbered sections and definitions', { ski
     assert.equal(verifyQuote(doc, { found: true, section: s.label, quote }).status, 'verified');
   }
 });
+
+test('a document with no numbered sections parses without error', async () => {
+  const { parseLines, textToLines } = await import('../src/parse.mjs');
+  const d = parseLines(textToLines('MEMORANDUM\n\nA short note about lunch. Two turkey sandwiches.\n'));
+  assert.equal(d.sections.length, 0);
+  assert.equal(d.definitions.length, 0);
+});
+
+test('the browser HTML reader matches the Node reader', async () => {
+  const { DOMParser } = await import('linkedom');
+  const { htmlToLinesDom } = await import('../src/html-dom.mjs');
+  const { htmlToLines } = await import('../src/html-node.mjs');
+  const html = '<html><body><p>SECTION 1.01 Defined Terms. As used herein:</p><table><tr><td>Category 1</td><td>4.50%</td></tr></table><p>Page 2</p><p>“Borrower” means Acme Corp.</p></body></html>';
+  assert.deepEqual(htmlToLinesDom(html, DOMParser), htmlToLines(html));
+});
+
+test('PDF rows rebuild into paragraphs, without page numbers or running headers', async () => {
+  const { pagesToLines } = await import('../src/pdf-lines.mjs');
+  const page = (n, rows) => ({ width: 612, height: 792, items: [
+    { str: 'Execution Version', x: 250, y: 760, w: 90, h: 9 },
+    ...rows.map(([str, y, x = 72]) => ({ str, x, y, w: str.length * 5.5, h: 11 })),
+    { str: String(n), x: 300, y: 40, w: 8, h: 10 },
+  ] });
+  const pages = [1, 2, 3, 4].map((n) => page(n, [
+    [`Section ${n}.01 Priming Financing/Liability Management`, 700],
+    ['Transactions. The Borrower shall not', 686],
+    ['permit any such transaction.', 672],
+  ]));
+  const { lines, linePages } = pagesToLines(pages);
+  assert.equal(lines.length, 4);
+  assert.equal(lines[0], 'Section 1.01 Priming Financing/Liability Management Transactions. The Borrower shall not permit any such transaction.');
+  assert.deepEqual(linePages, [1, 2, 3, 4]);
+});
