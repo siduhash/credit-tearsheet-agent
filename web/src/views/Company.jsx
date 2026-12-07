@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { api } from '../lib/api.js';
-import { fmtDate, plural } from '../lib/format.js';
+import { fmtDate, plural, prettyName } from '../lib/format.js';
 import { startFromEdgar } from '../lib/jobs.js';
 import { Link, navigate } from '../lib/router.js';
 import { MODEL } from '../lib/schema.js';
@@ -42,7 +42,7 @@ export function Company({ cik, name, status, model, setModel }) {
   const pick = r?.candidates.find((c) => c.id === r.pickId) || null;
   const later = r ? r.candidates.filter((c) => r.laterAmendmentIds.includes(c.id)) : [];
   useEffect(() => { if (pick) findExisting(pick.url, model).then(setExisting); }, [pick?.url, model]);
-  const title = r?.entity?.name || name || `CIK ${cik}`;
+  const title = prettyName(r?.entity?.name || name) || `CIK ${cik}`;
   const canRun = status?.extraction;
 
   const analyze = (candidate) => {

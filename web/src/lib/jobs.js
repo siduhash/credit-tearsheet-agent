@@ -4,6 +4,7 @@
 import { buildPacks, renderPack } from '../../../src/packs.mjs';
 import { route, verifyQuote } from '../../../src/verify.mjs';
 import { api } from './api.js';
+import { prettyName } from './format.js';
 import { parseFile, parseHtml } from './parse.js';
 import { FIELD, GROUPS, SCHEMA } from './schema.js';
 import { load, newId, save } from './store.js';
@@ -19,7 +20,8 @@ function fresh({ title, source, meta, model }) {
 }
 
 /** Start from a document the EDGAR search found. Returns the new analysis id at once; work continues in the background. */
-export function startFromEdgar({ entity, candidate, search, candidates, laterAmendments, model }) {
+export function startFromEdgar({ entity: raw, candidate, search, candidates, laterAmendments, model }) {
+  const entity = { ...raw, name: prettyName(raw.name) };
   const a = fresh({
     title: entity.name,
     model,
